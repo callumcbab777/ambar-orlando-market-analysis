@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T15:27Z",
+ "generated": "2026-11-28T23:38Z",
  "max_age_days": 21,
  "source": "Google News RSS search feeds (news.google.com/rss), one query per category; headlines and links are the publishers' own.",
  "categories": [
@@ -52,22 +52,112 @@
  "errors": [],
  "items": [
   {
-   "id": "61a016a1cb35",
+   "id": "03b817361835",
+   "cat": "mco",
+   "title": "Orlando Airport Braces for 1.9 Million Holiday Travelers",
+   "source": "Wisevoter",
+   "source_site": "https://wisevoter.com",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX2ExeHVRREFoYzdKeW9VUzQwd0xqSFFkenJneWFrZXNtbVNDYWx4cGxvQjhfd0dsTWtyS1U1Y0VsdWY5cklQR3otaEp5RGZNclp4NGJXUEEyMG90OHNaOG1fbWtlems1ME1JNzhrOFE1Z0ZvQTVFM0k1M0Y3amtzalgtZGRsem1OSkh2Tmx2U2dKMWt5Tk50d29MYw?oc=5",
+   "published": "2026-11-28T22:07Z"
+  },
+  {
+   "id": "9e5191bcffe3",
+   "cat": "theme-parks",
+   "title": "Hallmark and Walt Disney World Team Up for Magical Holiday Movie Starring Lacey Chabert: All the Details on the Princess-Inspired Costumes (Exclusive)",
+   "source": "AOL.com",
+   "source_site": "https://www.aol.com",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd3k0VEluWkI1MzFZcEw1MWM5b3Fxb3daV29IMXRmbmFfWm1Tek8tYlBwczlqQldZb3RiM1VyNk1OTjhJcEUxLWhMbmpqWGo0SmZsNnhQME5DMTFjRXFuUEtCdUpNd3dneU5qa0RVbFNsOWxBbldJUHdOa2paV1lsTA?oc=5",
+   "published": "2026-11-28T22:00Z"
+  },
+  {
+   "id": "41b2618f1630",
+   "cat": "theme-parks",
+   "title": "Walt Disney World Exclusive Four Parks Pins Now Available on Disney Store",
+   "source": "WDW News Today",
+   "source_site": "https://wdwnt.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ0EwcGdjeUhnY0xRTk96ZnFSWjdSQUhvdXNVRHpIQ1lpMW13WWRHTEdEdlpYNTRkYTBHVVF6ZVJoSV95al94Tmk5MndBclN2WHA3S1QwTkVrV2lhMUVsSFN4Zy1lYTZYQWl1NzVaOHFkbVJkNE5ORmY3ekVieE1GTFR3blN3b2RYeVpTWS14TkJlSVljTzdKRmd5ajZFTXJNM3c?oc=5",
+   "published": "2026-11-28T21:30Z"
+  },
+  {
+   "id": "036b1681a027",
+   "cat": "mco",
+   "title": "MCO airport officials expect nearly 1.9 million travelers during Thanksgiving holiday",
+   "source": "Spectrum News 13",
+   "source_site": "https://mynews13.com",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOV94Y1FFQWVHTGlDVktKRi11M3NXUUpMRnlucFNQMmp3OG1VVzNsb25OWEFFSUpYT1hERmZlcFEwMEhDOTY2bVpJeUJmSVlCdUpEUi16Nnpkb2hySWVJaXhmdk8wZkN3STB3Z2psOWw3dG8ya24wWFBCUjEyM20zbFo0SnNSazBIZkVGNF9JNXU4X2RURFlLbjBUd2h0NWNvRHdCUkswNGI4ZnFvZ0YwMUJFWEdHRlBzRDA0ay0tODVXSW9qU2pHWjZJYVE?oc=5",
+   "published": "2026-11-28T20:59Z"
+  },
+  {
+   "id": "6cfc2ec47273",
+   "cat": "theme-parks",
+   "title": "AllEars TV: 17 Must-Dos During the Holidays at Universal Orlando",
+   "source": "AllEars.Net",
+   "source_site": "https://allears.net",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOW1oTG92ZmcwTDFJazZvc2NZYXlXSjVfeEp4SVlsYXdqcXl0WDdJbk5UQUtWdU44R2p4bE56Rl9RTEhMak0xVU5obzE4bHZTSHR3ZVExQl9vcmVNZEFqWk9pZXl2dDU3R1NpNkNwcDRoVElsODBJLVE5X0gwckJuNzEtU2hnb1VuMWZ4TjloVkNxR0htRGtkM08ySQ?oc=5",
+   "published": "2026-11-28T19:08Z"
+  },
+  {
+   "id": "d307c13c3f28",
+   "cat": "theme-parks",
+   "title": "Universal Orlando Parking Garage Updated with New Character Themes",
+   "source": "LaughingPlace.com",
+   "source_site": "https://www.laughingplace.com",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMnU5d2pRNjBFdHBHWV83QmtJV3p2UHRqc2Q0Y1A4eUM4aXAwNzJmUUNrRS1VTUxrU2RobE9YSWtUWlJ4Y0pQVm9ZWU9fdS1NckkwYUpZS19mUTBibkw4ODN2b0x3YjUwZmhlb2owVk9xbXBselVUQWJQTm5ObWM1V29xQ0s0SFZXeEdxQnU3V2FoZw?oc=5",
+   "published": "2026-11-28T18:46Z"
+  },
+  {
+   "id": "76b2fba2adbb",
+   "cat": "theme-parks",
+   "title": "December 2026 Pin Releases Coming to Walt Disney World",
+   "source": "WDW News Today",
+   "source_site": "https://wdwnt.com",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ05jU3dqQ296ZTY1RWRYSGtzR1E4TE5DNkFmTmR6UlZSUUZqMWQwZG9MUGdORjI4YXhGWEZfSXplZU1sa0xSc25uaXpjbEFaNWxEcUhrRVdoVzA5cHNJcnZYY0wydFFTd21zeVJpMDVWcDBERS1zaFZZbW1pZ3ZxbUxMV0kxTzh0?oc=5",
+   "published": "2026-11-28T15:45Z"
+  },
+  {
+   "id": "656509027fd0",
+   "cat": "theme-parks",
+   "title": "Universal Orlando Unveils Blumhouse Overhaul for December Reopening of 1990 Show",
+   "source": "Disney Fanatic",
+   "source_site": "https://www.disneyfanatic.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUElsYVJYNlhwbUtwZnB0MEhFdjBCYjlRcE9BVGlTTXYzWU13T0REal9DNHNOQXROdG1KcVRRMEt0bHp6MjhLRjF1RWpvNEQyMTNnYXA2WWFBQjZmeHIyMGRZTWZQUjJwQngtWjVpMGstVGNNWDYxdW5HZWtSeERwYm43cVFSX0lWMXdTREdXZGhHeGk2bkNzSk9idExCT2NGNjFjNjlMcl90ZS1VQjFENkZuYVZndw?oc=5",
+   "published": "2026-11-28T15:42Z"
+  },
+  {
+   "id": "bbe0481d23a5",
+   "cat": "theme-parks",
+   "title": "Enter for your chance to win a trip to Walt Disney World!",
+   "source": "6abc Philadelphia",
+   "source_site": "https://6abc.com",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VcXVoSXpHUjk1RnBZTXVYNEw1dkJrcFRRa0RwbnhtUHVKV29YdUx4REx0ZDdGVlNuRkoxVlVMNE9nX0VEWHp6blJWWEFZZXBiMlR2dzhPdG02YTRvOFhLSUZNeHdZazd5SGZSdTZYZVd6WERtV0ZydmdhMA?oc=5",
+   "published": "2026-11-28T15:25Z"
+  },
+  {
+   "id": "ab60ab303ede",
    "cat": "theme-parks",
    "title": "How Walt Disney World Helped Grant a 15-Year-Old Wish Kid’s Hallmark Christmas Movie Dream",
-   "source": "Parade Magazine",
-   "source_site": "https://parade.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORl84M3pqTlBMMkpUTEd3UksxblBHRnpGcVozUk1kWWxIbGQ2MldSV0pxVFI1dlJTdTVqUG9fTzktQW9US183YnV3R3dmTkw2cHF0MkNrT0pCUzBKdHhpUlc2bFJaQkozNUd2ME9WWUFOU01faURiZ2hwT2tweURQUE5aQkpoZkszclg4b2J1Xy1SQktFZGhFdnAtTHU3aWtuMTQtNFQzRDhpRkw1LUVGTFQyOA?oc=5",
+   "source": "Yahoo",
+   "source_site": "https://www.yahoo.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV1B3QWM1aGkwNVA5b0RrSGpocXlVNWgyOFVaR3ZmRnJhOXpyR185UXd1WnJ5eF9YVEhEVlpOVGxaMzVaUG9iUjlNZWRBdDRJQVRnZGhnZHNVSjRNRUphUVZFbGw2WS1Mc3FLZ19VS054bDE2VGNwRmx6RVhaLU5HcTVnMHpTa3hRQW5pei1uTjBHR2FTYWtTT1NIaFljZw?oc=5",
    "published": "2026-11-28T14:10Z"
   },
   {
-   "id": "692939225149",
+   "id": "770b40646cc0",
    "cat": "theme-parks",
-   "title": "Universal Orlando Is Making 3 Major Changes for 2027—And Fans Will Love Them",
-   "source": "Parade Magazine",
-   "source_site": "https://parade.com",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeWRKQWx6bmJ0OGxMYWFEY3BacmIxS01fblBYUW5xSEJERnFuOEZLZXFaSFdLb3IxcEhIeFVjNXlGYTViNzdVYUVEbGJHSjNSRUc3SVNyRXJfa0pDOTVqNGYwSU9FNVh3ZlBudFNIOVUydThWOWVxNmpOclVxZi1xbHpBRjZWYnl3Y2VXVl9NdF8xUkxQRXB6ZTVLZFdyMXVEQUE?oc=5",
+   "title": "Universal Orlando Announces Exciting 2027 Updates: New Coasters and Annual Pass Changes",
+   "source": "Yahoo",
+   "source_site": "https://travel.yahoo.com",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbkpYVXdPZ0pzX2ZmUkpoOXhBaEJhbTM4QjVwTkRkUi1vT3hYM1EyMTZIUmZaNUdiak9DZmNmVGVHdk5sN0J3dEdBVDk2U0JjX2VqZUh6aU0xZmkwLVFmRVFzUkx6dTd3MTJmaV9TdDUzXzRsR2RWUFhYOXR6Z25LWDZhMHZmY25uNTVDcDFzQm1YemFDVTJEZnRLcw?oc=5",
    "published": "2026-11-28T13:10Z"
+  },
+  {
+   "id": "ce0dfe8717c6",
+   "cat": "theme-parks",
+   "title": "Hallmark’s Walt Disney World Christmas Movie Premieres Tonight: Everything You Need to Know",
+   "source": "WDW News Today",
+   "source_site": "https://wdwnt.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNclN6Wmg1S0dGU0s1RWRUSm9YU0c3WTA0OVAtZXBRVU4zdG9nQlJELW5lUkxsem5zX2lFaXZLdFpldFpCMG5RM0Zadk5fbWROLTEwZWpZYXV3Y04xTFpHZVlzZFc3WE1kR2RzVjFJTkczUFhBVnNzYjhuT3l0cG9YcjhrU2k2Qmh4N0FaMTdSRExtbEdjMl9EbnI5ZVJ4Tko3dFFsbkU4RGpBWHlyT0N4UDc5cjE0UEE?oc=5",
+   "published": "2026-11-28T12:00Z"
   },
   {
    "id": "f8f1f31e1a10",
@@ -77,24 +167,6 @@
    "source_site": "https://onestowatch.com",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DeHhJYXNqQlYyZUhCWFhGR1VjWGtWSDRDRjVONnRyVFVxUmhUZkRUUWV2ZmpsQ3JWWTFleXRTd1FTQ2ZlT1FUeGtORTVYZFItQzh4NVBhQ0VWOUdYZWVEbWtpVFlSRVRiT0VrN0RNREg?oc=5",
    "published": "2026-11-28T11:05Z"
-  },
-  {
-   "id": "15ed9cabfd0f",
-   "cat": "theme-parks",
-   "title": "Universal Orlando Adding Epic Universe Annual Passes with Park Reservations Required!",
-   "source": "Disney Tourist Blog",
-   "source_site": "https://www.disneytouristblog.com",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRl9remRtMlJjcDVLZUduUW5uM3dkSk43WWJZOXJoXzlmMHE2Z2MxSVptQWJ4UTl5MktkWWR2MVU5eXZtZDhDWWt4SW1yZWxGUWZGWnBoOWlrcHBEVzUxc21VeDVEN1Y3T3NhcEdoTnFmYVplM2dsbDVoQ3gxWTBJUlZ0T283XzRxN2txT2xNRDlUVC1na1JJN0dOWTNTWDhWRlRDcHNEekFmUV9NSGs0OHk5M3ZtcmdRckFn?oc=5",
-   "published": "2026-11-28T08:46Z"
-  },
-  {
-   "id": "b874bcb3f4f9",
-   "cat": "theme-parks",
-   "title": "Walt Disney World Isn’t In Grand Theft Auto 6",
-   "source": "Disney Tourist Blog",
-   "source_site": "https://www.disneytouristblog.com",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ldnBQQ1Z4Qm8xcFFRcTh2akNWajkzU3NGWHNkb1BPZ1lhRnltSFcwbENSVnRLQnllRGt6VG9MVmhjUGpmUWNZbk1uVGpoeTNmRlZabmJyZGVGLVo3UVJYa08xbW4tVkt4Q2w3UDQxSzBocWJlVkdfQmRiamxVazg?oc=5",
-   "published": "2026-11-28T03:51Z"
   },
   {
    "id": "1619729c158e",
@@ -115,24 +187,6 @@
    "published": "2026-11-27T23:15Z"
   },
   {
-   "id": "31bb28b99eb2",
-   "cat": "theme-parks",
-   "title": "Lacey Chabert Defends Disney Adults Ahead of Walt Disney World-Set Hallmark Movie ‘Holiday Ever After’",
-   "source": "IMDb",
-   "source_site": "https://www.imdb.com",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11RWo4WVFxMVVsaEZJZ3FweXY4Q01GZ05wMV85YVhIRVlLNDh2a1BHYVRhdjVmZ01SX250YUd4cE9sV0NjMlc4ZnlDMkVPak1rTjV0aTRtbnFSMS13STZONEtn?oc=5",
-   "published": "2026-11-27T20:22Z"
-  },
-  {
-   "id": "65e85466b9a8",
-   "cat": "theme-parks",
-   "title": "Photos: New Walt Disney World Merch Collection Features Navigational Coordinates",
-   "source": "LaughingPlace.com",
-   "source_site": "https://www.laughingplace.com",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XQ3p3b3F6enhTNmZraG9OYWxKT2g5dWxJX2Y4SG1tTm9xYm0xUU00T2xfV1dWNzRyOFVsN0FwWXpYWkltcXBkWng2UGRGOW1uSTg0bFhLOF9LazNEY1p1V1QzYUszR2tCQUdnbjlkQ2xSRDZfV3NnN2dR?oc=5",
-   "published": "2026-11-27T17:40Z"
-  },
-  {
    "id": "447696c21b25",
    "cat": "development",
    "title": "Capital constraints stall major Orlando mixed-use projects as retail construction hits decade low",
@@ -140,42 +194,6 @@
    "source_site": "https://www.bizjournals.com",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWm1sZzdKdWl2OTZlRFZfRGItX0M0R3ZGZVc1c3I1ZTFvY2NOLWdnbjY1djVJeXFHYnBWbzgtQ3Y4eGJQR2RoTWFfenF4OUJYR0Zzem8wV213ZHByemVDRktnWTA3Z2dtUElZM2RBTWc5NVZ6YWw5Ymp0QVFPSGhESHd0ak4tdGdzQkVrbVVkaVYwSWxRYVBObm1PUDduSlZpVi1rZg?oc=5",
    "published": "2026-11-27T14:00Z"
-  },
-  {
-   "id": "53f1e6f43d3d",
-   "cat": "theme-parks",
-   "title": "SeaWorld Orlando reveals lineup for Seven Seas Food Festival concerts",
-   "source": "FOX 35 Orlando",
-   "source_site": "https://www.fox35orlando.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa2pSdTR5dmdfcGd6R3drdDNILW9ha01GOXlUblFLQ2JPbEhnUmJ5bk1Xb2RUUmNZV3I0dkVjeHQySXlBbGtuQ2h6czFSQUlRODVuRFY2aktUWGpEbkg4V1VLc1hmUTNfMF9aU1h0U3FEZXFMUmoteWdsZDR6eHFubmdUUUdLdGFweHJvRk05RU9vOFJJR0hob1RjNGZMTE91?oc=5",
-   "published": "2026-11-27T13:43Z"
-  },
-  {
-   "id": "398283e738ac",
-   "cat": "theme-parks",
-   "title": "Epic Universe acrobats released from ICE custody, reunited in Arizona",
-   "source": "WKMG",
-   "source_site": "https://www.clickorlando.com",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVlp5MVhoY2RYOHNFUDhUU3o4NVdZX0MzSnBSR09IZG41YnhOaTQ1YzAtdERQVjJBWTdWSVV2Y3VrR0tIYUgzWE12UnZmLU9uQlN0SzRmeGhkR1kxZVYzdkxual9saDZudkhxTG42RWtLb1k3cU9EbzNjZUtrdnREcjk4RjhCODF6VV9ydXZwTkJ6MEhxYklIN0NWQU1NT3lUUDhBRnRIcmRWdnJMQ0JIc29qV1pWbWJVVkp1QQ?oc=5",
-   "published": "2026-11-27T12:39Z"
-  },
-  {
-   "id": "72e6bb40d96e",
-   "cat": "theme-parks",
-   "title": "SeaWorld Orlando Just Shared a New Look at Its ‘World’s First’ 2027 Ride",
-   "source": "Yahoo",
-   "source_site": "https://travel.yahoo.com",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS0JxaVE2WTUwelotajRsMEhNUzQzZ2hZZHMtbkY4WnRHSUpkN0xWd2Y0eHc4bmdMNklxMXB3NTVDQzhESmJkV0JJMmZhX0syRUtXNkhNQzFzTG9tRkwzRVBVOXNwTXg1SDNMb1R1RWtzLTVkUDVPaDNQN1BVWVRTa3dEOXRZOEM4R3cySkJhSi0?oc=5",
-   "published": "2026-11-27T12:10Z"
-  },
-  {
-   "id": "069012e0d4bb",
-   "cat": "theme-parks",
-   "title": "Universal Orlando Lists 10 Weekdays for Preferred Pass Early Entry",
-   "source": "deeparrival.com",
-   "source_site": "https://deeparrival.com",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWN2a3lzOVN4b1JMNEVQdjB0ckNjZnc0WlBuME5CY2p5U1d0d3JPSDc3YS1Idm1IVmZ6SkpVazh0dFQ5VjhEMnlCQ2VGQkxMQkEyRzZHSG9oeGZic25XeWJ4N21VUVpGQjBKOVhCMThqdHBDVFd6V2FTWE9SM0dMUGluVGVRSlRxMGxuTkxoQnZfNjh0S3dYSGpmVTBkWnp3RWd3eHp3?oc=5",
-   "published": "2026-11-27T01:03Z"
   },
   {
    "id": "8cb6383637e4",
@@ -313,15 +331,6 @@
    "published": "2026-11-24T14:03Z"
   },
   {
-   "id": "d29139c5db29",
-   "cat": "dining",
-   "title": "No cooking required: These Orlando-area restaurants are open on Thanksgiving",
-   "source": "WKMG",
-   "source_site": "https://www.clickorlando.com",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOU9PVUNYemlTWTRET0ZPS3AyLVJZY2dCN0ZLT1ZuQ3RoMTBFcTN4STZBSEhLZG81MHRBQ3piUnVrdnlISlBLdDE2aWRTS3pSRUZ4bEVRZ1NHQ3hvVHhEM3Y3YzVZN0lsTW9abWxYLUM2OEowa1JoWEtZQUt4RDYzN0ttT3NJS0dPSHBkcDE1MmdvSFlkZVBObUVST2FGZUEtQnVMSWZvV3J5clRoc0tybWd3NUo2TXZhYVhNMWRn?oc=5",
-   "published": "2026-11-24T11:08Z"
-  },
-  {
    "id": "738677df1601",
    "cat": "mco",
    "title": "Orlando airport’s busiest Thanksgiving days: 1.9 million travelers",
@@ -329,24 +338,6 @@
    "source_site": "https://piratesandprincesses.net",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdy1FTzRXWF9WSGs2eHNsdlZaem1nLUMwZFFnbkt4WTgtcVc1cWRaUUV3dVZVMDVVMkJUc3YtdjVXNklNWGt4YUM2Q0JyZ1RQXzdfNU1nMFJOWkhKbmlRSUJXVVM2U0Z4ZF82aUxJNHZ4OWFEMmI2RWxYTmVfX3Q1QzNJRmxRZ2RoQ01keG1fN3A2NDVET2s0bGJsaWNuR1k?oc=5",
    "published": "2026-11-24T10:06Z"
-  },
-  {
-   "id": "56c66edbcc2c",
-   "cat": "mco",
-   "title": "Orlando International Airport (MCO) Expects 1.9 Million Travelers for Thanksgiving Holiday, Reveals Busiest Days",
-   "source": "WDW News Today",
-   "source_site": "https://wdwnt.com",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcUN5b3pTMVNrcnRTWXlGNlpxeTRZWmhBYzdmWDQyOHk1TEI1LUJWUW15OEJzVG9JQ1pKQzY2a3hnU1JXSW1jU2ZRQlczMjZsT2ktY1ZsOWFSVWtTZ1hzZmFmSUZweDYwMVN6bnFpdFJ2U0hLcWtSaU5oN1pQa3RPczVyOVAxN0Zuci1ld0hzQ1p2M2RlQnp3cnhMSEh2ZVVvcjlwamJFdE1YZ1dlVmFVQk5IcVM2eUFwT2RwY3ZHQlZFMG1CcXJ5Z0xzOVFUN1dQcVE?oc=5",
-   "published": "2026-11-23T20:40Z"
-  },
-  {
-   "id": "e408eeba4999",
-   "cat": "mco",
-   "title": "Thanksgiving Travel at Orlando International Airport: Busiest Days and Tips",
-   "source": "wdwmagic",
-   "source_site": "https://www.wdwmagic.com",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMFBvcDZWc0ZJVW9KSm0tOHNFYWhkRHc5ZUxlb1Z4enI3MkozTUdlSnF0YzktbEpnWkNTUGlVLXNlbW5rcU13UWlwT29SNlphT042VkdaazNtWEhKS0d6SzZPbXBDVFBjMGNLbDVueGxWcTVERnpzZ1FKLWNyblV4ODZhaHNXWW5NM1c1ZUtxMTkyZTBlTkR5NzJPeVBfMUZHQ3pfNG1mdDcxUWd2TGxySW1nWi10eG9ZcnVfWVZnd3RrSWVSREdSRjMtNGtsam5sN3hpOVBzbHJtLVk?oc=5",
-   "published": "2026-11-23T16:43Z"
   },
   {
    "id": "a4ed6c6b3b4a",
@@ -394,6 +385,15 @@
    "published": "2026-11-22T07:04Z"
   },
   {
+   "id": "f81693464f95",
+   "cat": "orlando",
+   "title": "Florida Flooding Emergency Halts Orlando Train Service, Threatening Disney World Holiday Vacations",
+   "source": "disneydining.com",
+   "source_site": "https://www.disneydining.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZEdfQnZaYTNZTU5ZWlloT0RzQ3A5RENOVkhMNkNPOVh0RUkzX1Z4T3F2YVJZZVpEOERBR3NiU0p5cmIyY3lJNFJRUGpYRlJaUEh3NGRxSHVMMnluMzVkNVBxbjJSaE83aXRsUjNNV19JQmtuUEhRQlVlVFhDRkdLMjZhUGZ6OW50a0xUNkQ1aG12MXNkdTVwMDhSVVNUUjAy?oc=5",
+   "published": "2026-11-21T19:11Z"
+  },
+  {
    "id": "4fa91384a263",
    "cat": "development",
    "title": "Orlando Sentinel’s former building to be demolished in 2027",
@@ -410,24 +410,6 @@
    "source_site": "https://ngscsports.com",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLTRHQ0pUTkp3X1FZdUtfb1dGUTQyY01DU0N3ZF9VdU9wSjFUWHlWdVU2TVBzazUzNVpzbkI4VGwwVHJtV1NoM3VTWlVnZzJTc2ZBejJ1T2o3cFY1MmN3QkRYaHV2OXdJWnpuZ1huQW9xQS03dTE4VkZJWFRpcUY3ZlJXZnp0OGc?oc=5",
    "published": "2026-11-21T08:00Z"
-  },
-  {
-   "id": "d00cbb7c178e",
-   "cat": "dining",
-   "title": "Universal Orlando CityWalk Guide: Dining, Shopping and Shows",
-   "source": "Park Savers",
-   "source_site": "https://www.parksavers.com",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QN3BDanFhak5Lc016emdVZFZsWTFxMk5QTGFiOWtJN3VjMG9zWnd2Sk1CUUtCSVhyU0d6RGhnMmxOdlRsdURHcjh0SDJCXzBXcUpxeWlZbld1alRTenRnSnRrZlBNMWhfeGs2aQ?oc=5",
-   "published": "2026-11-21T01:26Z"
-  },
-  {
-   "id": "3c73dbd4d264",
-   "cat": "development",
-   "title": "Orlando developer planning short-term RV park along State Road 40 in Astor",
-   "source": "GrowthSpotter",
-   "source_site": "https://www.growthspotter.com",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNakhsbWF6SW1JUWt5X3h0ZEh2YXd0YTNxdEZ1ajF4VzRyNFU5OWptaW12THMwNDdKYUlmYXRwMkJTOVZVQzA3VU1iR0NWcWJJcEtFQ0ZYRXdqR1p2NUgzNGduNlNsSnVNRGUtX3pkZXNVQUh0b2dkek1wZGdNVDhGRjJFWmpIWkFsMFFPM0Z4Q0dzT1dUem1QMkl6c0RYSTRIM3Q3U1BDb2pSdWg3NWtUSy1fcTlWcEE?oc=5",
-   "published": "2026-11-20T21:04Z"
   },
   {
    "id": "224b166c2b70",
@@ -466,6 +448,15 @@
    "published": "2026-11-20T17:23Z"
   },
   {
+   "id": "dd02138fe99c",
+   "cat": "dining",
+   "title": "Roji ramen bar to replace Foxtail Coffee in Orlando’s College Park",
+   "source": "Orlando Weekly",
+   "source_site": "https://www.orlandoweekly.com",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV0dTTHBvQUlHWkdGOFpwQzJjQ0I0WWlOcVVtWnZBLXhxWGFaU0pZcW9vU2pTTmhkaUNjekg5MW1MTFBDT0gyYkVrQmozQnJ3LTVQMVRRY29ZZW9XdThheWZSdC16dHlCbFVUN0RlUldnZGxpcXA2Ul83SEF4Y09EeGV6N3BfMzczMlpQRzg2Mk1JMjNfOTVWN2JTS3R6YjRvVE9odkp4YmZzQ2l3dkF0ZXdUVHRHVFdRUDZwNGNfYUdIbmZfVnl5VEJFdw?oc=5",
+   "published": "2026-11-20T08:00Z"
+  },
+  {
    "id": "0b6e3f1368ac",
    "cat": "events",
    "title": "IAAPA Expo returns to Orlando with largest show yet",
@@ -482,15 +473,6 @@
    "source_site": "https://www.cfpublic.org",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR0VudTRDd3RGNjhBWGpLZWJEeVJiUHJBT1BkdXNkbkVGd2pxcTR2b1ZmQTZYeTFNVkwxTy0xQlZZQm9nZWZodGllZFBnSmUwZWt6UWlISnRaLUk2bC1hcWx6ZkpQWjFxekVSYklLZVlNOUhNY1M2QVFWemZJUzNxLWFHaU4yV1NjeDlURktiWHViVGJ6Q1J3SGdwckItSnRqOVlqbm9oemlHdHhiT3YzTkdPUzRReVJCNngteTA0Vlh3UUlSaVFYT0pKdEM?oc=5",
    "published": "2026-11-20T00:24Z"
-  },
-  {
-   "id": "2b97aa91c5ec",
-   "cat": "dining",
-   "title": "New Japanese Restaurant ROJI Taking Over Foxtail Coffee Space in College Park",
-   "source": "Bungalower",
-   "source_site": "https://bungalower.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVlGcUN2MGk0U3JTY1REeUktS29WVmZSeU5yZFg0dDFTb2psZmxtbjB2RnBNeTNlOGdVb2JwbmVJd21GcGxtSTFHWklPQVZfYlNHQ0x0eHRFVFhjN2NFR1daZVl6R2hJc3dVb1lnbmdXTlZCcEdVTHBtYzhsWUM2N1BhWUoxQWlZMnZYXzRIVFVuR2NraFhJNVVKd29Fa1V2aWhMeDhFc2IzVHRTanU1RzRR?oc=5",
-   "published": "2026-11-19T22:18Z"
   },
   {
    "id": "ac92a8df214d",
@@ -529,6 +511,15 @@
    "published": "2026-11-19T08:00Z"
   },
   {
+   "id": "0ac85f1c6ce7",
+   "cat": "dining",
+   "title": "Marco’s Pizza Opens Operations Center of Excellence in Downtown Orlando",
+   "source": "Orlando Economic Partnership",
+   "source_site": "https://news.orlando.org",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdnFLc2kwREN2SEcxQTR5bW9DT0FKcWJ1YXhyUk5pZzJJWUZVNUJqNGM4M3BjUWlld0p6cHMzTjlOelJNcVZQc1BGNzd1OVZsa3JES2lib1JuOU43dlg2LURfYm9xMmZOS2V1aUpLLUZBMDNwNkYyUmJjZ3BEQUM4NmRrWUFxZTBKX3IySm9MU0ZUaWItT3UtVl81YmsxeS15NUxF?oc=5",
+   "published": "2026-11-18T19:46Z"
+  },
+  {
    "id": "1d51779d8ed7",
    "cat": "dining",
    "title": "Beth’s Burger Bar owner launches new Orlando concept",
@@ -547,6 +538,15 @@
    "published": "2026-11-18T08:00Z"
   },
   {
+   "id": "ec8cf15bc99e",
+   "cat": "development",
+   "title": "Orlando Dreamers' proposed MLB stadium site eyed for housing, other plans",
+   "source": "The Business Journals",
+   "source_site": "https://www.bizjournals.com",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUGtIZ2l4aGtZc2pIMlhUcTQ1VkJ6dHBQbE5ucjBkdkhuTS1mZzBOckFTWE1xT3hmdXpGcG1YQmZyY2tzTVhjSkQ2WjRqSmVZMXJYYXdERjhRa3lPd1cwUVlvZGppOTR6b0daU1Y5NktaVXl2M3M0MVVhcFU0cFRoQVNqZUFKaXg0UjRFaWliaVhCdm1hTHRQV1FTcHFYekRGTFVjQlY2ZHpWQQ?oc=5",
+   "published": "2026-11-18T08:00Z"
+  },
+  {
    "id": "6d9488bebf3d",
    "cat": "dining",
    "title": "Vice Restaurant & Lounge Opening on Orange Blossom Trail, Orlando",
@@ -554,6 +554,15 @@
    "source_site": "https://hoodline.com",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkZRWmhiN01seWFMNE1rUE52N1RpQ3ZWcjBNdm5ST2ZacGZlVkxHLXB6QkNycjBSc205M0ozWWtXYWNfLTcxVEF2WHd6QmVTRnhBZnhGZjRKTFlXX2tUUndST3RGcHRKTktVMGJ4Q19SN0xTUlNRYkdqTkhSNTh3SVNyNExqQ2E1RHVRX3h6aDB1d0RKcmFBZF9kazJ1Y29XREE?oc=5",
    "published": "2026-11-17T22:25Z"
+  },
+  {
+   "id": "b6c95bb7a50d",
+   "cat": "dining",
+   "title": "Vice Restaurant & Lounge Opening in Orlando. Here Are Details",
+   "source": "Business Debut",
+   "source_site": "https://www.businessdebut.com",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWkd1d3JfNVhQaGNhVzNRSVo1ckRXRkdfNzlHMU9ITjFZbjZ5Vy1kbF9xTFp4anpwaGo3X2NqY1Nsd1ZpR1ozVkpOc3RkU1J0Q1VZSDBQdkV4RjhfWFJyVUtJRUhjeXRRMnlRTDBUdnk3d0hHeXRtdDZrazRwaHNXUWpyVWgzM2g1Skdrd0UwdUh4dlE?oc=5",
+   "published": "2026-11-17T16:38Z"
   },
   {
    "id": "cc7028143b4d",
@@ -581,15 +590,6 @@
    "source_site": "https://www.manilatimes.net",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZ2l0QUM0SjJUX1oydk1Fd0NPc1dycE82NGxOTGY1TkFlbHdmUFBwUmRweHEyTWRmVmlsbkRQRjNmcDlod0NFSWFITDJCSmpncGpKRXdsX2R0ZEdaNVIwaXp6RFJnbGRfQl8wVUdadzFLa0hCNWlZZ0ZvU1g0Uno1SFEyVHJYdjB0Ukx2NWdWWnMyQ1lyVDhyWUFRM1RDYnE1YTRPeTltbFYyLVhUMWZuX2Rpd2MtX2Z0TkVMYXNxTHJNUUdqR1VkOWc0bzFLX2FMRjFYQ3RrVS1XRWdOS05ZTFdR0gHnAUFVX3lxTE1oYjlIV3NldGtLVHAzMVFnYzVlendQdlY3WC1ZTDBva0dHNU44SXllUW9pb2tjaHpIOWZuaGN3Q1prU1l4MDUwTGZFcjZNVFZnaktaYzdMRk9odjJiLU1lck5PdTA3OUlVbG5adzBpV2RUWDMydlF3Yy13OTl6dDd0TWlsOUdsVGlLXzBKNHpBMDc4aFk4TnZTeVRHRHFxb3BHUFRnZE4tWjRYdGQ4V0xYX3YzWGdjaUhBVXlJNnJJU3FjMDlFdVNJZUdVSlh0VExKdkJFMGthbF9IS09xOUFkNmFobzJOaw?oc=5",
    "published": "2026-11-16T17:10Z"
-  },
-  {
-   "id": "627eafac360c",
-   "cat": "marriott",
-   "title": "Orlando World Center Marriott's 'Twelve Nights of Wonder' Features Santa, Fireworks, and Holiday Fun",
-   "source": "Yahoo",
-   "source_site": "https://travel.yahoo.com",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSHpuaTEzZUMzcUFFQXJQX21DWk8ySkFNX3NKNDVsSmlTbWgxcXlPNmltMC1ITF9LbzZMUmpMTF9wVEtILUVtbHpiTFFwZ3h3cDFrellkc3JtRHBMNkY4cWI5UWd2M0lSbDY1d1poczRzYkVka3FrTldtYVJ4aElRV2V0eDNabEtXUmxPMG9EVTRUaTgtVV9oMw?oc=5",
-   "published": "2026-11-16T08:00Z"
   },
   {
    "id": "c9b6965d4532",
