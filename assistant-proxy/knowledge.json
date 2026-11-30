@@ -6,7 +6,7 @@
   "events/index.html": "006e834b15cec5e4",
   "visit/index.html": "539ab627d66a754a",
   "profile/index.html": "a73a59fa9111e444",
-  "data/comps.json": "f3b784d896b99259",
+  "data/comps.json": "1d53ff279209659a",
   "data/brands.json": "093da256d376b6cd",
   "assets/js/plan.js": "dbf5ee80a4653236",
   "data/visitorlando_events.json": "1178b16ea7c3299d"
@@ -529,9 +529,9 @@
    "kind": "hotel",
    "title": "Walt Disney World Swan Reserve",
    "url": "index.html#hotel-swan-reserve",
-   "text": "Walt Disney World Swan Reserve (Swan Reserve) is a Autograph Collection hotel, Premium tier, parent Marriott International; part of the Marriott set in the landscape. Area: Walt Disney World® Resort, EPCOT Resort Area. Address: 1255 Epcot Resorts Blvd, Lake Buena Vista, FL 32830. About 0.9 miles straight-line to EPCOT, on Walt Disney World property. Newest of the three Swan & Dolphin hotels (opened 2021), managed by Marriott International on Disney property. Lowest public nightly rates observed for the week of Nov 23, 2026: $337 to $599 across 7 of 7 nights (source: trivago.com U.S.). These are lowest public rates, not ADR; taxes and resort fees are generally excluded.",
+   "text": "Walt Disney World Swan Reserve (Swan Reserve) is a Autograph Collection hotel, Premium tier, parent Marriott International; part of the Marriott set in the landscape. Area: Walt Disney World® Resort, EPCOT Resort Area. Address: 1255 Epcot Resorts Blvd, Lake Buena Vista, FL 32830. About 0.9 miles straight-line to EPCOT, on Walt Disney World property. Newest of the three Swan & Dolphin hotels (opened 2021), managed by Marriott International on Disney property. Lowest public nightly rates observed for the week of Nov 30, 2026: $338 to $584 across 5 of 7 nights (source: trivago.com U.S.). These are lowest public rates, not ADR; taxes and resort fees are generally excluded.",
    "source": "swandolphin.com (Our Resorts)",
-   "as_of": "2026-11-23",
+   "as_of": "2026-11-30",
    "tags": [
     "swan-reserve",
     "Autograph Collection",
@@ -544,9 +544,9 @@
    "kind": "hotel",
    "title": "JW Marriott Orlando Bonnet Creek Resort & Spa",
    "url": "index.html#hotel-jw-bonnet-creek",
-   "text": "JW Marriott Orlando Bonnet Creek Resort & Spa (JW Bonnet Creek) is a JW Marriott hotel, Luxury tier, parent Marriott International; part of the Marriott set in the landscape. Area: Bonnet Creek, Orlando. Address: Chelonia Pkwy, Orlando, FL 32830. About 1.7 miles straight-line to EPCOT. JW Marriott resort in the Bonnet Creek resort enclave, with on-site group and conference business. Lowest public nightly rates observed for the week of Nov 23, 2026: $221 to $310 across 7 of 7 nights (source: trivago.com U.S.). These are lowest public rates, not ADR; taxes and resort fees are generally excluded.",
+   "text": "JW Marriott Orlando Bonnet Creek Resort & Spa (JW Bonnet Creek) is a JW Marriott hotel, Luxury tier, parent Marriott International; part of the Marriott set in the landscape. Area: Bonnet Creek, Orlando. Address: Chelonia Pkwy, Orlando, FL 32830. About 1.7 miles straight-line to EPCOT. JW Marriott resort in the Bonnet Creek resort enclave, with on-site group and conference business. Lowest public nightly rates observed for the week of Nov 30, 2026: $271 to $522 across 7 of 7 nights (source: trivago.com U.S.). These are lowest public rates, not ADR; taxes and resort fees are generally excluded.",
    "source": "OpenStreetMap",
-   "as_of": "2026-11-23",
+   "as_of": "2026-11-30",
    "tags": [
     "jw-bonnet-creek",
     "JW Marriott",
@@ -560,9 +560,9 @@
    "kind": "hotel",
    "title": "Walt Disney World Dolphin",
    "url": "index.html#hotel-dolphin",
-   "text": "Walt Disney World Dolphin (WDW Dolphin) is a Sheraton hotel, Premium tier, parent Marriott International; part of the Marriott set in the landscape. Area: Walt Disney World® Resort, EPCOT Resort Area. Address: 1500 Epcot Resorts Blvd, Lake Buena Vista, FL 32830. About 0.8 miles straight-line to EPCOT, on Walt Disney World property. Largest of the Swan & Dolphin hotels and home to much of the complex's meeting space. Lowest public nightly rates observed for the week of Nov 23, 2026: $259 to $519 across 7 of 7 nights (source: trivago.com U.S.). These are lowest public rates, not ADR; taxes and resort fees are generally excluded.",
+   "text": "Walt Disney World Dolphin (WDW Dolphin) is a Sheraton hotel, Premium tier, parent Marriott International; part of the Marriott set in the landscape. Area: Walt Disney World® Resort, EPCOT Resort Area. Address: 1500 Epcot Resorts Blvd, Lake Buena Vista, FL 32830. About 0.8 miles straight-line to EPCOT, on Walt Disney World property. Largest of the Swan & Dolphin hotels and home to much of the complex's meeting space. Lowest public nightly rates observed for the week of Nov 30, 2026: $358 to $579 across 4 of 7 nights (source: trivago.com U.S.). These are lowest public rates, not ADR; taxes and resort fees are generally excluded.",
    "source": "swandolphin.com (Our Resorts)",
-   "as_of": "2026-11-23",
+   "as_of": "2026-11-30",
    "tags": [
     "dolphin",
     "Sheraton",
@@ -576,9 +576,9 @@
    "kind": "hotel",
    "title": "JW Marriott Orlando Grande Lakes",
    "url": "index.html#hotel-jw-grande-lakes",
-   "text": "JW Marriott Orlando Grande Lakes (JW Grande Lakes) is a JW Marriott hotel, Luxury tier, parent Marriott International; part of the Marriott set in the landscape. Area: Grande Lakes, South Orlando. Address: 4040 Central Florida Pkwy, Orlando, FL 32837. About 7.6 miles straight-line to EPCOT. Resort shared with The Ritz-Carlton Orlando, Grande Lakes; meeting-space renovation completed Oct 2026 (West Orlando News). Lowest public nightly rates observed for the week of Nov 23, 2026: $262 to $390 across 7 of 7 nights (source: trivago.com U.S.). These are lowest public rates, not ADR; taxes and resort fees are generally excluded.",
+   "text": "JW Marriott Orlando Grande Lakes (JW Grande Lakes) is a JW Marriott hotel, Luxury tier, parent Marriott International; part of the Marriott set in the landscape. Area: Grande Lakes, South Orlando. Address: 4040 Central Florida Pkwy, Orlando, FL 32837. About 7.6 miles straight-line to EPCOT. Resort shared with The Ritz-Carlton Orlando, Grande Lakes; meeting-space renovation completed Oct 2026 (West Orlando News). Lowest public nightly rates observed for the week of Nov 30, 2026: $330 to $564 across 7 of 7 nights (source: trivago.com U.S.). These are lowest public rates, not ADR; taxes and resort fees are generally excluded.",
    "source": "OpenStreetMap",
-   "as_of": "2026-11-23",
+   "as_of": "2026-11-30",
    "tags": [
     "jw-grande-lakes",
     "JW Marriott",
@@ -591,9 +591,9 @@
    "kind": "hotel",
    "title": "Gaylord Palms Resort & Convention Center",
    "url": "index.html#hotel-gaylord-palms",
-   "text": "Gaylord Palms Resort & Convention Center (Gaylord Palms) is a Gaylord Hotels hotel, Premium tier, parent Marriott International; part of the Marriott set in the landscape. Area: Kissimmee / Celebration area, Osceola County. Address: Gaylord Way, Osceola County, FL. About 2.5 miles straight-line to EPCOT. Convention resort with a heavy group calendar; rates often move with on-site events. Lowest public nightly rates observed for the week of Nov 23, 2026: $296 to $448 across 7 of 7 nights (source: trivago.com U.S.). These are lowest public rates, not ADR; taxes and resort fees are generally excluded.",
+   "text": "Gaylord Palms Resort & Convention Center (Gaylord Palms) is a Gaylord Hotels hotel, Premium tier, parent Marriott International; part of the Marriott set in the landscape. Area: Kissimmee / Celebration area, Osceola County. Address: Gaylord Way, Osceola County, FL. About 2.5 miles straight-line to EPCOT. Convention resort with a heavy group calendar; rates often move with on-site events. Lowest public nightly rates observed for the week of Nov 30, 2026: $296 to $542 across 7 of 7 nights (source: trivago.com U.S.). These are lowest public rates, not ADR; taxes and resort fees are generally excluded.",
    "source": "OpenStreetMap",
-   "as_of": "2026-11-23",
+   "as_of": "2026-11-30",
    "tags": [
     "gaylord-palms",
     "Gaylord Hotels",
@@ -606,9 +606,9 @@
    "kind": "hotel",
    "title": "Walt Disney World Swan",
    "url": "index.html#hotel-swan",
-   "text": "Walt Disney World Swan (WDW Swan (Westin)) is a Westin hotel, Premium tier, parent Marriott International; part of the Marriott set in the landscape. Area: Walt Disney World® Resort, EPCOT Resort Area. Address: 1200 Epcot Resorts Blvd, Lake Buena Vista, FL 32830. About 0.8 miles straight-line to EPCOT, on Walt Disney World property. Westin-branded sister to the Dolphin across Crescent Lake's inlet. Lowest public nightly rates observed for the week of Nov 23, 2026: $173 to $596 across 7 of 7 nights (source: trivago.com U.S.). These are lowest public rates, not ADR; taxes and resort fees are generally excluded.",
+   "text": "Walt Disney World Swan (WDW Swan (Westin)) is a Westin hotel, Premium tier, parent Marriott International; part of the Marriott set in the landscape. Area: Walt Disney World® Resort, EPCOT Resort Area. Address: 1200 Epcot Resorts Blvd, Lake Buena Vista, FL 32830. About 0.8 miles straight-line to EPCOT, on Walt Disney World property. Westin-branded sister to the Dolphin across Crescent Lake's inlet. Lowest public nightly rates observed for the week of Nov 30, 2026: $279 to $664 across 6 of 7 nights (source: trivago.com U.S.). These are lowest public rates, not ADR; taxes and resort fees are generally excluded.",
    "source": "swandolphin.com (Our Resorts)",
-   "as_of": "2026-11-23",
+   "as_of": "2026-11-30",
    "tags": [
     "swan",
     "Westin",
@@ -622,9 +622,9 @@
    "kind": "hotel",
    "title": "The Inn at Celebration, Autograph Collection",
    "url": "index.html#hotel-inn-celebration",
-   "text": "The Inn at Celebration, Autograph Collection (Inn at Celebration) is a Autograph Collection hotel, Premium tier, parent Marriott International; part of the Marriott set in the landscape. Area: Celebration Village, Osceola County. Address: 700 Bloom St, Celebration, FL 34747. About 3.8 miles straight-line to EPCOT. Boutique Autograph Collection hotel in Celebration's town centre. Lowest public nightly rates observed for the week of Nov 23, 2026: $151 to $269 across 7 of 7 nights (source: trivago.com U.S.). These are lowest public rates, not ADR; taxes and resort fees are generally excluded.",
+   "text": "The Inn at Celebration, Autograph Collection (Inn at Celebration) is a Autograph Collection hotel, Premium tier, parent Marriott International; part of the Marriott set in the landscape. Area: Celebration Village, Osceola County. Address: 700 Bloom St, Celebration, FL 34747. About 3.8 miles straight-line to EPCOT. Boutique Autograph Collection hotel in Celebration's town centre. Lowest public nightly rates observed for the week of Nov 30, 2026: $227 to $479 across 6 of 7 nights (source: trivago.com U.S.). These are lowest public rates, not ADR; taxes and resort fees are generally excluded.",
    "source": "OpenStreetMap",
-   "as_of": "2026-11-23",
+   "as_of": "2026-11-30",
    "tags": [
     "inn-celebration",
     "Autograph Collection",
@@ -638,9 +638,9 @@
    "kind": "hotel",
    "title": "Hyatt Regency Grand Cypress Resort",
    "url": "index.html#hotel-hyatt-grand-cypress",
-   "text": "Hyatt Regency Grand Cypress Resort (Hyatt Regency Grand Cypress) is a Hyatt Regency hotel, Premium tier, parent Hyatt; a non-Marriott hotel in the landscape. Area: Lake Buena Vista area, next to Disney Springs. Address: 1 Grand Cypress Blvd, Orlando, FL 32836. About 2.5 miles straight-line to EPCOT. Large Hyatt Regency resort set on the Grand Cypress estate beside Disney Springs, with a lake, golf and extensive meeting space. 779 keys. Lowest public nightly rates observed for the week of Nov 23, 2026: $150 to $249 across 7 of 7 nights (source: trivago.com U.S.). These are lowest public rates, not ADR; taxes and resort fees are generally excluded.",
+   "text": "Hyatt Regency Grand Cypress Resort (Hyatt Regency Grand Cypress) is a Hyatt Regency hotel, Premium tier, parent Hyatt; a non-Marriott hotel in the landscape. Area: Lake Buena Vista area, next to Disney Springs. Address: 1 Grand Cypress Blvd, Orlando, FL 32836. About 2.5 miles straight-line to EPCOT. Large Hyatt Regency resort set on the Grand Cypress estate beside Disney Springs, with a lake, golf and extensive meeting space. 779 keys. Lowest public nightly rates observed for the week of Nov 30, 2026: $166 to $299 across 6 of 7 nights (source: trivago.com U.S.). These are lowest public rates, not ADR; taxes and resort fees are generally excluded.",
    "source": "Google Hotels listing / OpenStreetMap",
-   "as_of": "2026-11-23",
+   "as_of": "2026-11-30",
    "tags": [
     "hyatt-grand-cypress",
     "Hyatt Regency",
@@ -653,9 +653,9 @@
    "kind": "hotel",
    "title": "Wyndham Grand Orlando Resort Bonnet Creek",
    "url": "index.html#hotel-wyndham-grand-bonnet-creek",
-   "text": "Wyndham Grand Orlando Resort Bonnet Creek (Wyndham Grand Bonnet Creek) is a Wyndham Grand hotel, Premium tier, parent Wyndham; a non-Marriott hotel in the landscape. Area: Bonnet Creek, bordering Walt Disney World® Resort. Address: 14651 Chelonia Pkwy, Orlando, FL 32821. About 1.2 miles straight-line to EPCOT. Wyndham's upper-upscale lakeside resort in the gated Bonnet Creek enclave on the edge of Walt Disney World®, a neighbour of JW Marriott Orlando Bonnet Creek. 400 keys. Lowest public nightly rates observed for the week of Nov 23, 2026: $121 to $218 across 7 of 7 nights (source: trivago.com U.S.). These are lowest public rates, not ADR; taxes and resort fees are generally excluded.",
+   "text": "Wyndham Grand Orlando Resort Bonnet Creek (Wyndham Grand Bonnet Creek) is a Wyndham Grand hotel, Premium tier, parent Wyndham; a non-Marriott hotel in the landscape. Area: Bonnet Creek, bordering Walt Disney World® Resort. Address: 14651 Chelonia Pkwy, Orlando, FL 32821. About 1.2 miles straight-line to EPCOT. Wyndham's upper-upscale lakeside resort in the gated Bonnet Creek enclave on the edge of Walt Disney World®, a neighbour of JW Marriott Orlando Bonnet Creek. 400 keys. Lowest public nightly rates observed for the week of Nov 30, 2026: $123 to $246 across 7 of 7 nights (source: trivago.com U.S.). These are lowest public rates, not ADR; taxes and resort fees are generally excluded.",
    "source": "OpenStreetMap (location) / Wyndham Grand",
-   "as_of": "2026-11-23",
+   "as_of": "2026-11-30",
    "tags": [
     "wyndham-grand-bonnet-creek",
     "Wyndham Grand",
@@ -668,9 +668,9 @@
    "kind": "hotel",
    "title": "Conrad Orlando at Evermore Resort",
    "url": "index.html#hotel-conrad-evermore",
-   "text": "Conrad Orlando at Evermore Resort (Conrad Orlando) is a Conrad Hotels & Resorts hotel, Luxury tier, parent Hilton; a non-Marriott hotel in the landscape. Area: Evermore Orlando Resort, west of Walt Disney World® Resort. Address: 1500 Eastbeach Way, Orlando, FL 32836. About 2.9 miles straight-line to EPCOT. Hilton's luxury Conrad resort (opened 2024) inside the 1,100-acre Evermore Orlando Resort, with an 8-acre lagoon and two Jack Nicklaus golf courses. 433 keys. Lowest public nightly rates observed for the week of Nov 23, 2026: $387 to $541 across 7 of 7 nights (source: Google Hotels (google.com/travel)). These are lowest public rates, not ADR; taxes and resort fees are generally excluded.",
+   "text": "Conrad Orlando at Evermore Resort (Conrad Orlando) is a Conrad Hotels & Resorts hotel, Luxury tier, parent Hilton; a non-Marriott hotel in the landscape. Area: Evermore Orlando Resort, west of Walt Disney World® Resort. Address: 1500 Eastbeach Way, Orlando, FL 32836. About 2.9 miles straight-line to EPCOT. Hilton's luxury Conrad resort (opened 2024) inside the 1,100-acre Evermore Orlando Resort, with an 8-acre lagoon and two Jack Nicklaus golf courses. 433 keys. Lowest public nightly rates observed for the week of Nov 30, 2026: $422 to $513 across 7 of 7 nights (source: Google Hotels (google.com/travel)). These are lowest public rates, not ADR; taxes and resort fees are generally excluded.",
    "source": "Cvent venue page / Apple Maps / OpenStreetMap",
-   "as_of": "2026-11-23",
+   "as_of": "2026-11-30",
    "tags": [
     "conrad-evermore",
     "Conrad Hotels & Resorts",
@@ -683,9 +683,9 @@
    "kind": "hotel",
    "title": "ette Luxury Hotel & Spa, Orlando/Kissimmee",
    "url": "index.html#hotel-ette-orlando",
-   "text": "ette Luxury Hotel & Spa, Orlando/Kissimmee (ette Hotel) is a Independent hotel, Luxury tier, parent Independent; a non-Marriott hotel in the landscape. Area: Kissimmee (ChampionsGate side of the parks). Address: 3001 Sherberth Rd, Kissimmee, FL 34747. About 3.5 miles straight-line to EPCOT. Independent luxury boutique hotel and spa with 126 rooms and suites, positioned as an adult-leaning retreat a short drive from the parks. 126 keys. Lowest public nightly rates observed for the week of Nov 23, 2026: $345 to $365 across 7 of 7 nights (source: trivago.com U.S.). These are lowest public rates, not ADR; taxes and resort fees are generally excluded.",
+   "text": "ette Luxury Hotel & Spa, Orlando/Kissimmee (ette Hotel) is a Independent hotel, Luxury tier, parent Independent; a non-Marriott hotel in the landscape. Area: Kissimmee (ChampionsGate side of the parks). Address: 3001 Sherberth Rd, Kissimmee, FL 34747. About 3.5 miles straight-line to EPCOT. Independent luxury boutique hotel and spa with 126 rooms and suites, positioned as an adult-leaning retreat a short drive from the parks. 126 keys. Lowest public nightly rates observed for the week of Nov 30, 2026: $284 to $438 across 7 of 7 nights (source: trivago.com U.S.). These are lowest public rates, not ADR; taxes and resort fees are generally excluded.",
    "source": "ettehotels.com",
-   "as_of": "2026-11-23",
+   "as_of": "2026-11-30",
    "tags": [
     "ette-orlando",
     "Independent",
@@ -743,7 +743,7 @@
    "title": "How hotel rates are gathered (methodology)",
    "url": "index.html#sources",
    "text": "Lowest public nightly rate observed: the lowest price shown for a one-night stay on a public booking site on the snapshot date. It is not ADR, it is not occupancy, and room types are often unspecified. Currency USD. Straight-line ('as the crow flies') distance from each hotel to EPCOT, computed from OpenStreetMap coordinates. It is not a driving distance. Figures are public lowest rates shown on trivago.com U.S. or Google Hotels at the time of the snapshot. Taxes are usually excluded and resort fees, parking and member-only prices can change the total. UNAVAILABLE means no offer was returned for that one-night search. It is a scarcity signal, not a confirmed hotel sell-out. NOT COLLECTED means the rate calendar returned no prices for that hotel and week. Weekly means are simple arithmetic means of the nights that showed a price. They are illustrative and are not ADR. Occupancy for individual hotels is not publicly available. Market occupancy shown in Demand Context is metro-wide (CoStar), not for these hotels. Rates are dynamic. Prices moved between page loads on some snapshot mornings (noted where the brief recorded it). Hyatt Regency Grand Cypress, Wyndham Grand Bonnet Creek, Conrad Orlando and ette were added on Oct 14, 2026. They have no rates for weeks before Oct 12, and nights before the add date (Oct 12–13) were not collected; their Oct 14–18 rates are Google Hotels lowest shown one-night prices captured on Oct 14. Key counts for Hyatt Regency Grand Cypress (779) and Wyndham Grand Bonnet Creek (400) are as provided by Callum Brown; Conrad Orlando (433) and ette (126) match their official fact sheets. Key counts for the Marriott hotels are not shown.",
-   "as_of": "2026-11-23"
+   "as_of": "2026-11-30"
   },
   {
    "id": "demand:2026-09-21",
@@ -890,11 +890,27 @@
    "as_of": "2026-11-23"
   },
   {
+   "id": "demand:2026-11-30",
+   "kind": "demand",
+   "title": "Demand context · week of Nov 30, 2026",
+   "url": "index.html#demand",
+   "text": "Mon 30 Nov – Thu 3 Dec: I/ITSEC 2026 at OCCC (Convention). 60th year of the military training and simulation conference, OCCC South Concourse; exhibit hall opens Mon 30 Nov. Mostly I-Drive and Convention Center hotels, but several Disney/Bonnet Creek comps show a Tue–Thu lift. Source: iitsec.org / Orlando Citizen; Mon 30 Nov Marriott Orlando brief. Tue 1, Thu 3, Fri 4 and Sun 6 Dec: Mickey's Very Merry Christmas Party (Theme park). Party nights at Magic Kingdom on Tue 1, Thu 3, Fri 4 and Sun 6 Dec (none Mon 30, Wed 2 or Sat 5); tickets $189–$229. Source: Disney World; Mon 30 Nov Marriott Orlando brief. 13 Nov 2026 – 3 Jan 2027: ice! featuring The Polar Express at Gaylord Palms (Group). Gaylord Palms ICE! is open for the holiday season. Source: Mon 30 Nov Marriott Orlando brief. Through Mon 30 Nov: Post-Thanksgiving return travel (Holiday). AAA's Thanksgiving travel window ends Mon 30 Nov, so the return flow tails off early in the week. Source: AAA; Mon 30 Nov Marriott Orlando brief. Tue 1 Dec and nightly: Dr. Phillips Center: Death Becomes Her and Frontyard Holiday Festival (Other). Death Becomes Her on Tue 1 Dec; Frontyard Holiday Festival runs nightly.",
+   "as_of": "2026-11-30"
+  },
+  {
+   "id": "demand:2026-11-30:2",
+   "kind": "demand",
+   "title": "Demand context · week of Nov 30, 2026",
+   "url": "index.html#demand",
+   "text": "OCCC events for 4–6 Dec, Universal, Kia Center, Camping World Stadium and weather were not checked this week. Source: Dr. Phillips Center listings; Mon 30 Nov Marriott Orlando brief.",
+   "as_of": "2026-11-30"
+  },
+  {
    "id": "demand:looking-ahead",
    "kind": "demand",
    "title": "Demand context · looking ahead",
    "url": "index.html#demand",
-   "text": "Mon 30 Nov – Thu 3 Dec: I/ITSEC at OCCC. I/ITSEC at OCCC 30 Nov–3 Dec. Exhibitor move-in is this week (Wed 25 and Fri 27–Sun 29; closed Thanksgiving Day). Source: iitsec.org; Mon 23 Nov Marriott Orlando brief. 13 Nov 2026 – 3 Jan 2027: ice! featuring The Polar Express at Gaylord Palms. Holiday demand driver for Gaylord Palms; Coca-Cola Holiday Caravan 23–26 Nov. Source: news.marriott.com (19 and 29 Oct 2026 releases); Mon 23 Nov brief confirms ICE! is open. 14 Nov 2026 – 3 Jan 2027: Holidays at Universal Orlando. Holiday season starts after the HHN-to-holidays gap week. Universal calendars were not checked in the Mon 23 Nov brief. Source: universalfamilyvacations.com / Universal Orlando news."
+   "text": "13 Nov 2026 – 3 Jan 2027: ice! featuring The Polar Express at Gaylord Palms. Holiday demand driver for Gaylord Palms through the holiday season. Source: news.marriott.com (19 and 29 Oct 2026 releases); Mon 30 Nov brief confirms ICE! is open. 14 Nov 2026 – 3 Jan 2027: Holidays at Universal Orlando. Universal holiday season runs through 3 Jan. Universal calendars were not checked in the Mon 30 Nov brief. Source: universalfamilyvacations.com / Universal Orlando news."
   },
   {
    "id": "demand:market",
