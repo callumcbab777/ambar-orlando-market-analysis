@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T20:28Z",
+ "generated": "2026-11-30T08:11Z",
  "max_age_days": 21,
  "source": "Google News RSS search feeds (news.google.com/rss), one query per category; headlines and links are the publishers' own.",
  "categories": [
@@ -52,6 +52,60 @@
  "errors": [],
  "items": [
   {
+   "id": "45e127526419",
+   "cat": "theme-parks",
+   "title": "You Could Win A Walt Disney World Vacation From US 96.5!",
+   "source": "Audacy",
+   "source_site": "https://www.audacy.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1ZKU2g5ekVPdDIzelltRUZ3ellsNDg0SHJGSUpncGo0d0p4cjNXNnVIRnc1RWxpMG9obTgwWFJZZlRVMjZCZkVVMk41UXNhcWVIMmRFbGFqVkRBV1d3OHBFWWlPOVg3bmdhYm5YYUdYbjV3M3lpZUpnNnJreWdJNnRqZ3hyM0lMSHgzQ2VQZ3p3VS1PN1RLc3VTY2JCMEIyTlNkSnJDY0k1ejlVQmM0?oc=5",
+   "published": "2026-11-30T05:38Z"
+  },
+  {
+   "id": "4df616b55223",
+   "cat": "theme-parks",
+   "title": "Y100.7 wants to send you to Universal Orlando Resort!",
+   "source": "Y100.7",
+   "source_site": "https://y100.iheart.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaUdLQVFEQ2lTY1dhN1EzUDdCMG5TbmtSUTc2SHliUnNYUjdiaFlKVF9tRkpyTkN1YzhNaTdka1pQZ2FCMm5FZWx5akhXUnJ1UC11ZTQtaTR4RDNucEVGVlN1Yk1haUoxbzJOMW1QV1JBS2JRbzV1aThpN3VqX0FjWi1XWVZnc3BYLXhOMnV3eTFQWFBBQ0ZhZTNn?oc=5",
+   "published": "2026-11-30T05:09Z"
+  },
+  {
+   "id": "8cab23ea3057",
+   "cat": "theme-parks",
+   "title": "WHYI Holidays at Universal Orlando Resort Online Sweepstakes",
+   "source": "Y100.7",
+   "source_site": "https://y100.iheart.com",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVEp2czlKWXFWeVYyYkdfM1ZOR3ZPbk1oVlNCY29BenkyZ3VkWWpEYjRvY2VzeDgwUnlNQl9kR3NqMXUyYkQ1UnRyYzI2UTlDSXE2ZkMxanRiOFZRVTM0cUFBTjdNSzlqMmExYUIweFBjbjh0ZG9PYnB4aHZtYWxPdUdPUV9NQ0V0WmV3Wk5qYi1faHU0Y1dZbHc0bXpSNWfSAacBQVVfeXFMTlgweG93ZmVEUWZjNDlqczdSUG8tRlJhV2toQnkzbURKb1I2dGR6OEtYdm1WODg4aWliNURuUFljMkFtMG5BUmRXdVlHOG9ESVhwYXFGR2NNa1hDREpRa0lQbUJ3N0VFVFJqU0VtZlJSVUdKaS1NbXpiV3NUZnB1anBxcTdYaHFnb0ZMcTFpZWdfZm5tcjVRVkJyTl9OMXRxYVdFSHVHMU0?oc=5",
+   "published": "2026-11-30T05:00Z"
+  },
+  {
+   "id": "ee240601308d",
+   "cat": "theme-parks",
+   "title": "Universal Orlando team members pack holiday meals",
+   "source": "WFTV",
+   "source_site": "https://www.wftv.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUZSMDlFU3Y0SGlNQ0tKVlBZM0NxRlNRV085ek01SHM0WFVGREMxMHQ2UjNXVXpfQWh1dGJfUXVManRmMHIyZldGVmttVjJFLXRnX3FCaFV3QzFaRS1zbEVUY0ZaOFF6Y0ZOUksySVV5SUhEMmxjV1FkTU9hNUJnSkQteVlza2tQVXZoV2FXUTNqU05pdnhGZGNWSFVLNENGRFJJdEtfT0VfQVM1SWJ1N2hKZw?oc=5",
+   "published": "2026-11-30T04:56Z"
+  },
+  {
+   "id": "e72e209edc9f",
+   "cat": "events",
+   "title": "Latin GRAMMY winners Rawayana play Orlando’s Kia Center Thursday",
+   "source": "Orlando Shine",
+   "source_site": "https://orlandoshine.com",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcUZvTnFGWTVtZWFQMXNWbGhLbDllLXc5VGE0aHg4dFptTXBfVFhVMkFvazRJU0YxRmFSQXc4a2M2T1k0UTdBX05SeFN6YkNuMlpwM1FXY1lXcFlCNGpBQmV5X2M2Q3Z2cXBhd0xGTXREQl93NHJ6S1A5SDlJVDR2clllQWdQM2dqM0kwOU01TGZLOTQ?oc=5",
+   "published": "2026-11-30T03:30Z"
+  },
+  {
+   "id": "7a000f3b4919",
+   "cat": "theme-parks",
+   "title": "Walt Disney World Golf Adds New Apparel to Online Merchandise Catalog",
+   "source": "LaughingPlace.com",
+   "source_site": "https://www.laughingplace.com",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS1RNRWR4WkJfMkt4c1ZmUUIybkV4clRVdkNuRFpvRWlfRlUzUjlra1drRjlOLXhjSkhybFBpREVzYVF3bnhFbGlsdDFPbklxUENDYlFPbU9VblVUMHVBRnpSaTRIS2RDaTY2YlRlclItZGw1VkxQY01Ua0hURzVmV19vc3RGSlpOSjd0UDhFRnItdVRJUU5oTzQ4Yw?oc=5",
+   "published": "2026-11-29T18:58Z"
+  },
+  {
    "id": "638322939e35",
    "cat": "theme-parks",
    "title": "Disney Springs Announces Free Cookies and Milk From Santa, Plus More Holiday Experiences",
@@ -64,7 +118,7 @@
    "id": "48db17818489",
    "cat": "theme-parks",
    "title": "Every Universal Orlando Refurbishment Through Early 2027, Including Epic Universe",
-   "source": "Blog Mickey",
+   "source": "BlogMickey.com",
    "source_site": "https://blogmickey.com",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdkQyZE55eVlhQURUcWVDT3VjaGxCNC1HbWMxQUdPZFJKT1NEZXJZYkc5R0I2Z1JjVDRMaFRsd212alg5aVREeXZCVDVlWjZJajE0SDdvajU2YmgxYU81WkZNVVcwR1RxeTFlRU5kc2dGV053X1VTS1VYTnRlTHpucjBSV3BaSWFvYXlUeWZDUV9HQ0h5UW8zNTRERC1iWGwwbnZ3bjlQa1R5LXlRMUQzeTV3?oc=5",
    "published": "2026-11-29T15:13Z"
@@ -97,15 +151,6 @@
    "published": "2026-11-29T12:54Z"
   },
   {
-   "id": "228c68865b24",
-   "cat": "theme-parks",
-   "title": "Universal Orlando Reopens 1990 Horror Show After 7-Month Shutdown",
-   "source": "Yahoo",
-   "source_site": "https://travel.yahoo.com",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa0MzeGRoZDJPa2xpbi1DWC1XUVVqbWpyeGxfNklDNTZfV3V3YVVSa0d1TDBJOG4zVjlQVjNCNTdfOXRzLUtTSmlIQTBiYWk5QlpJdUJmVW1WTVNyLWRLS0dsSlVPUk1WaVdfaFlkdVlBMGNsSmE2QVNBdnRHcHhrRnppMTZQc1hTZWl5S3NDZjNnMExJMWc?oc=5",
-   "published": "2026-11-29T12:37Z"
-  },
-  {
    "id": "6efe48194712",
    "cat": "theme-parks",
    "title": "Walt Disney World Update: Pirates Closure, Monstropolis & Candlelight",
@@ -115,42 +160,6 @@
    "published": "2026-11-29T09:16Z"
   },
   {
-   "id": "a36d8af1a55a",
-   "cat": "theme-parks",
-   "title": "Epic Universe guide: tickets, hours, worlds and what’s coming",
-   "source": "IMDb",
-   "source_site": "https://www.imdb.com",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83TWhubFdKZmxjdFBmRmZrekU0X1hmb0ZoekNDWE0xVjBLZm82cWZMMTRqeVhXRndReWo2SUVFb0ZJS2hLZGF6QVEwbkdiZklSMWJhSTFaMVgwSHR4V0VJSg?oc=5",
-   "published": "2026-11-29T06:36Z"
-  },
-  {
-   "id": "10d303603396",
-   "cat": "theme-parks",
-   "title": "101.5 LITE FM WANTS TO SEND YOU TO UNIVERSAL ORLANDO RESORT!",
-   "source": "Audacy",
-   "source_site": "https://www.audacy.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOUxIUDBmWEtram1GekRENlRhNkotRWVlNUJmbkpLTzY5S05pakhIM0pRdFVsRU9TQUhtNVN5MGxMU19tQ3RiOXFRUnIyNEhfaE9PX3BINkl3RFIzQ2ZWa1dwN0VfcmI0Umh5SVY2c25raVBRQUI1SU1qM090M1B0X2pFdWYxanFVX00yT2hmVWQ4MVJmVi1uMnBvTjluYzZNUnJWcEthajhQYUtoc3dHN2NB?oc=5",
-   "published": "2026-11-29T05:17Z"
-  },
-  {
-   "id": "2ea340c2ace8",
-   "cat": "theme-parks",
-   "title": "Lacey Chabert teases Hallmark and Walt Disney World's new 'Holiday Ever After' movie as \"the ultimate Christmas magic\"",
-   "source": "Decider",
-   "source_site": "https://decider.com",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOXlHVllVckx6T1Zlb2ZHTU5BdURVZVNlci1zcnBVZkN1amNDMVlTWmhSLVNONE8waHlUeFUwcktvRmZlTC1RMENPS0lYbmN2amRrYWd4elB1ajNsZVZXM3NQQ19fd0dORk1PaHRYM0JOc2k3dFFfWkVqanhZeTdGRE01dG0wQWpfV01sTHRZSWhYaDIyZmxXYzJKVi12S3Zxb0JfaXJnM2xva0JYeHRyZm9lN3JMd3RIU0YxT2VWcGUzYUhjcWFNSHZQWDZwVDBxcjk5aGt3ampJZVJIbUE?oc=5",
-   "published": "2026-11-29T03:00Z"
-  },
-  {
-   "id": "34ce6321ed1f",
-   "cat": "lake-nona",
-   "title": "In 1997, Lou Holtz paid $254,000 for his home at Orlando's Lake Nona Golf & Country Club; in 2021, he sold it for $4 million",
-   "source": "Athlon Sports",
-   "source_site": "https://athlonsports.com",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcWtNcHY4M3FWblA3b2FRellSeHFmb1I0c0FKd1hpQmt0Sk5QdW9mcXBLU0g3ckQ0S0FPZW1DZEM5dXNJT2FYWnlTZXowa3RGNy1sdC1yUDhyRUUxSWs0OEZNTjdsYzk4dkFCdDRaT2ltRFMybW9wNU84ZlBUSU1GY0Rha0lfXzA?oc=5",
-   "published": "2026-11-28T23:31Z"
-  },
-  {
    "id": "03b817361835",
    "cat": "mco",
    "title": "Orlando Airport Braces for 1.9 Million Holiday Travelers",
@@ -158,15 +167,6 @@
    "source_site": "https://wisevoter.com",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX2ExeHVRREFoYzdKeW9VUzQwd0xqSFFkenJneWFrZXNtbVNDYWx4cGxvQjhfd0dsTWtyS1U1Y0VsdWY5cklQR3otaEp5RGZNclp4NGJXUEEyMG90OHNaOG1fbWtlems1ME1JNzhrOFE1Z0ZvQTVFM0k1M0Y3amtzalgtZGRsem1OSkh2Tmx2U2dKMWt5Tk50d29MYw?oc=5",
    "published": "2026-11-28T22:07Z"
-  },
-  {
-   "id": "f2574128baaa",
-   "cat": "theme-parks",
-   "title": "Hallmark and Walt Disney World Team Up for Magical Holiday Movie Starring Lacey Chabert: All the Details on the Princess-Inspired Costumes (Exclusive)",
-   "source": "Yahoo",
-   "source_site": "https://www.yahoo.com",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZWVHR0JhdUkycUdadVdUc2F0QmFuX3ZPb3A5blNLR1dzVmdfNFhtY2JBd21XVlllMWt4Vnk0WjVKYk5zYTVVTTFJY1prSWs0NXpoSkphNWRjZUx4OFFrWG9zMWpDdUxVU3VIemxjV0toZXBZYkRfUEEwNUtQcUJ0R0lVazMwN0VyV3dFQjRnUXpVTmk1WWFFMjBtaGVmWHBxMHRtdzJ5UnhoSjRXb3c?oc=5",
-   "published": "2026-11-28T22:00Z"
   },
   {
    "id": "036b1681a027",
@@ -223,13 +223,13 @@
    "published": "2026-11-27T14:00Z"
   },
   {
-   "id": "d04f273de7bd",
+   "id": "8ea46054d8fd",
    "cat": "lake-nona",
-   "title": "Lake Nona Holiday Parade Closes Streets at 6 P.M. Dec. 12",
-   "source": "deeparrival.com",
-   "source_site": "https://deeparrival.com",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV2dyNk4ySVZKUmRDS0ZJMHBYZy03c09zYjI5akZJck84OVJwQzBvNEh6alI5TEZHYlU4VzN3TWVwN0c4NmdlQ3JoYUV5ZFdqakYybUFKZ0JKYWw3bjlEU0NtMFBMcElHUDJkZFdMcFVwSXpDZXNoaXI3Z0tfamdxRW84MWRjVTdtY191YzF1NWhFbmM?oc=5",
-   "published": "2026-11-27T03:23Z"
+   "title": "Sebastian Lora, Lake Nona , Wide Receiver",
+   "source": "247Sports",
+   "source_site": "https://247sports.com",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDU3hIOTVpVUhlWmJYNVV0aFBwYWZEb0twMFpOUW4xbnVfS1lZVDBqY01fXzZzNkRVTFJ2QmNiaXRwa3pPaWl6WDNfalNiNEt3YldLZGc0UmVmcFN3eFRZUXFZSQ?oc=5",
+   "published": "2026-11-27T08:00Z"
   },
   {
    "id": "8cb6383637e4",
@@ -268,13 +268,13 @@
    "published": "2026-11-26T16:00Z"
   },
   {
-   "id": "91a5260ce6bc",
-   "cat": "hospitality",
-   "title": "Universal Orlando Resort announces a new indoor roller coaster at Epic Universe",
-   "source": "Travel2Latam",
-   "source_site": "https://en.travel2latam.com",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUW5iN1J5MThTenkwOE1KUU9aOXozRlNyeGVJT3lWN3R1V3ZfbXZUYksyVXJTZHRKT1puOGRNcWlaUjZrRHRWd0FBQ29DN0cyZHZheTcyYWxFaXRWcnZteVBuUGtKc0xnWmpOZnJ5d1puSmFLSGJOQWhmTmRxNmRsbWNRQV9lMElPemZ6TmdKOVdnU0FHNGJRc29qM1diYmZZN2o1Y28zNkVVX0d6VFZleWhkek9HQjdld2h3Yi1BU1dUZw?oc=5",
-   "published": "2026-11-25T18:44Z"
+   "id": "309c8dc41e3f",
+   "cat": "orlando",
+   "title": "Best Black Friday, Cyber Monday deals at Central Florida attractions",
+   "source": "WKMG",
+   "source_site": "https://www.clickorlando.com",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZXllZWs3TjZNYUJ5UGd5NWgzNV81Vlp1b1hWQjFZblhjYnhFRUc4Z0hIa20ySGVzT1ZoeHJxZnk2ZDladUwtNUgxOFhJUnJaaXFMU21JemZzQXF6Tk9pRUJQcXlESlRqSmJfdF8zbzhiNDNDOW5xVFlwYXFEbjRyYXhnd0huY2tCOHJGQjBiSWdjUVA2R0Y2ZmJxUEJ4eFpOd2RNenhCSVV3bUNyN3lXOVFQWDFma3NsNkhtVg?oc=5",
+   "published": "2026-11-25T18:47Z"
   },
   {
    "id": "dde92927abb4",
@@ -302,33 +302,6 @@
    "source_site": "https://www.orlandosentinel.com",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZWtNVGxhTVJCcFR2eldqS3UyajFkbTdFS0NlRTlidjd3UXNkUjZqVldOZEE0bXl2Rk9Nc20ta21MN05IeURIM2hKM0ZNc0hFVVVnaGE4dm9hb1d6OUc1SDRJU2lkZy1NVU1pcVZwTGRZZWtwOGpYdGlPMlVWNGlXOWpxVlJjd29ZY0JRV3BIYTcybThEbmx1ZnpNbVNnM0tGcFJfLWlSa2JhUU9zUWRPeVI1OERvMjFQRElTNlFlUW9ydVczRjdJT1JNTGVjUQ?oc=5",
    "published": "2026-11-25T12:43Z"
-  },
-  {
-   "id": "578494c1261b",
-   "cat": "mco",
-   "title": "Orlando Airport Sees Thanksgiving Travel Ramp Up",
-   "source": "Wisevoter",
-   "source_site": "https://wisevoter.com",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRnI4bXk0eDg2c0NOeFJmUk5rSlI1aHo2RHI2UVo4Umx5SE1mSjlMUld6WHZNY3U3UnJ4azNmWXVvT253c0VMbGp0Njl5N2ZBNmtfQTFZRWJfS0pkSzdwWG4tWllrWnF6SnBTMkNZaGtQNWthVDRiUlZKYzhEQXB1VEY0S0pIOFJYcjZ0Z3RrYmhDLTB0Q09MSw?oc=5",
-   "published": "2026-11-25T08:00Z"
-  },
-  {
-   "id": "5c3f604bdc9c",
-   "cat": "lake-nona",
-   "title": "Lake Nona wins Tavistock Cup, now let the real games begin",
-   "source": "GolfWRX",
-   "source_site": "https://golfwrx.com",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeDg5ZmlLeWtTMGJSLTFiSUppekxHc0VqRTFTZHMyUE1FUzR1N0l1M2pXUFZmTERieEJ4OHFqa0FIcnJjb3FVenlNMUZTeUZkXzRGN2h5WHJYZ2RtSGVVNmZnNnk0ZXNvaVE3LVJTTHBpVWhUUndVbEwySnZzaEpWc19wWDVfc1ZETVRHRA?oc=5",
-   "published": "2026-11-25T07:34Z"
-  },
-  {
-   "id": "750e50f1c94f",
-   "cat": "hospitality",
-   "title": "The Grove Resort Orlando Deal Saves 35%, Adds a Fun Pass",
-   "source": "https://deeparrival.com/",
-   "source_site": "https://deeparrival.com",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONTNlbGFPd1F1b2hYZGhMN0xySzR1STd3WEVEci16MmJQWmlJVDM5X1dxbnlpR3Q3akFWUWdpbHNRYksyTkp3NHprdWtITVpUZElHV3J4ZlMxdnNlVk1LdjNkcmg2cmlBeUVVTVl6aWFmOWUwVWdocVhkZVFmeDdNNHIzWThES3BTZzNncg?oc=5",
-   "published": "2026-11-25T01:15Z"
   },
   {
    "id": "890d2af41d2e",
@@ -376,6 +349,15 @@
    "published": "2026-11-24T16:14Z"
   },
   {
+   "id": "5a163044a725",
+   "cat": "mco",
+   "title": "Orlando Airport Shares Tips for a Smoother Thanksgiving Trip, Reveals Busiest Days",
+   "source": "BlogMickey.com",
+   "source_site": "https://blogmickey.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVFJZT1lOY2JWMUN3QkNYMV9lYmNpcHBBVWQzejlUZXNNbXlIbnFtRlgwaVdvdkM2WGpGN3hBN01qdGpGWG02eHREUDQ1cm5FNC1qbXRBa3pFNDZvSnJoSm5kVHZET2VnNmRuRTBoTkZMS0lYeGdoZlJ1ZXJHMWhneEtYaVhWTE83enoyUXAzc3BtX3ltWTRhYXhwVzBSaklmLXktekVqVGZ5a2ZVUnNHR3VEQQ?oc=5",
+   "published": "2026-11-24T14:03Z"
+  },
+  {
    "id": "d29139c5db29",
    "cat": "dining",
    "title": "No cooking required: These Orlando-area restaurants are open on Thanksgiving",
@@ -383,6 +365,15 @@
    "source_site": "https://www.clickorlando.com",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOU9PVUNYemlTWTRET0ZPS3AyLVJZY2dCN0ZLT1ZuQ3RoMTBFcTN4STZBSEhLZG81MHRBQ3piUnVrdnlISlBLdDE2aWRTS3pSRUZ4bEVRZ1NHQ3hvVHhEM3Y3YzVZN0lsTW9abWxYLUM2OEowa1JoWEtZQUt4RDYzN0ttT3NJS0dPSHBkcDE1MmdvSFlkZVBObUVST2FGZUEtQnVMSWZvV3J5clRoc0tybWd3NUo2TXZhYVhNMWRn?oc=5",
    "published": "2026-11-24T11:08Z"
+  },
+  {
+   "id": "03bac7ddfd98",
+   "cat": "dining",
+   "title": "Health inspectors shut down 1 Central Florida restaurant last week",
+   "source": "Orlando Sentinel",
+   "source_site": "https://www.orlandosentinel.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdlhMdXktaTFPZmVOUmNjSHBQTXhqOGVHNVlEUGZ0NlVxc2pWSkdxYmZxLWtlLWdZdUVsNGVvdjRWOEV3dFFTdl9Db0VDWFdxYmdiWGlzNHdrbkc4UVlnTDdib2dwa1A2Z1JWcU1USzgzNlpId29DeDhxbnIyc3JVODBpT1J3bHJPZzB1bjdXWGJpa3Z2RDF5RURLdjJ0S2pIWWtnM1FaWW9wbVNxNFRN?oc=5",
+   "published": "2026-11-24T11:04Z"
   },
   {
    "id": "a4ed6c6b3b4a",
@@ -403,13 +394,13 @@
    "published": "2026-11-23T08:00Z"
   },
   {
-   "id": "61f7df8cd7e4",
-   "cat": "development",
-   "title": "Orlando-area developer's related entities file for bankruptcy after $323M judgment",
-   "source": "The Business Journals",
-   "source_site": "https://www.bizjournals.com",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRk5heWRJeEswR3pod2FLOEZEU25JN3RQalpqcmI4QjB1VmdPVlFYcXpEclFseGhNQzdvMC1CWGgxWEJDaTJlY3FMU1FGWUtGLTltZm9PdThveGczT0VmaGhtSHQ5ZHo4NHFock1mb2N1MnpZZWhfSWdaVmlXZEV2cXk5NHUxQk1feW9WTlR4QzRRVjIyVUE?oc=5",
-   "published": "2026-11-22T11:00Z"
+   "id": "c35d7b07fd4c",
+   "cat": "dining",
+   "title": "Kosher Restaurant & Travel Guide to Orlando, FL",
+   "source": "YeahThatsKosher",
+   "source_site": "https://yeahthatskosher.com",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU2prNGk0NEtMdW51Y2VaTUZMY2s3U2NZTmVHUmtnNy00enVnTUFkcWg3d2c3VXVuTHdDLXJualpvQ2ZpSXhoWUg3VWoxbVAzcl9BWnlKd3F3V2NVNTNLaGtnZTNCZURhemx6Q0lKNTRrbHRIUzVWbFVTRDlwUmJ5VEJpX1dkTHhx?oc=5",
+   "published": "2026-11-22T08:00Z"
   },
   {
    "id": "634b3807c3db",
@@ -445,7 +436,7 @@
    "source": "Orlando Sentinel",
    "source_site": "https://www.orlandosentinel.com",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZVdIU0FfZnJKZmJZWk9HcWRmSGROa2wyaXNTRTY5eERIQTZMeEpHbHVBVVNNOE1iTE9YLTRrSGVxVzQ1akRybGhNam95RV9tSy1CaFNDRHhZRTlyaXdScDF4RnQ5NDZid0szUU9MeXpDck40YTlwaG1BWHlNNXpUcXdCaEFrc01lZ2VlZVdvUWo4Yl9EdHV5QjNKelNydnJobDc1Yg?oc=5",
-   "published": "2026-11-21T12:00Z"
+   "published": "2026-11-21T08:00Z"
   },
   {
    "id": "29b7d94e7d30",
@@ -457,13 +448,13 @@
    "published": "2026-11-21T08:00Z"
   },
   {
-   "id": "224b166c2b70",
+   "id": "d00cbb7c178e",
    "cat": "dining",
-   "title": "Orlando restaurant openings: Jinya owners open After5; Mavi Turkish Kitchen coming near Lake Eola",
-   "source": "Orlando Weekly",
-   "source_site": "https://www.orlandoweekly.com",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN2ZWSzJKODh5ck9yMXk4UGVxTTViaWxqSUJOc3E2QVVZZ0p4NUxPMkdFdXN1QV9JeDdKUFlReTdrWFlKOVI2YnZRbmN0dHFncWU4MDFBaUVlQjZ2UXNja3dnZ2NKcUhHSFhzWEl3cUJFS1J2bEllRDV5Tm5pN09sZFMyaGltem9Qa21JcEwzZDVMUDlfMGRnRVJlbVVYMDVoSkxiZGJ4WUVKenZWV3g4NkVmUkM5NTdjdXdVWHl6RG1QeV9Ka0dwQTdkeFNiN0pTYkJxb2dabnhkWjNPRmc?oc=5",
-   "published": "2026-11-20T20:44Z"
+   "title": "Universal Orlando CityWalk Guide: Dining, Shopping and Shows",
+   "source": "Park Savers",
+   "source_site": "https://www.parksavers.com",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QN3BDanFhak5Lc016emdVZFZsWTFxMk5QTGFiOWtJN3VjMG9zWnd2Sk1CUUtCSVhyU0d6RGhnMmxOdlRsdURHcjh0SDJCXzBXcUpxeWlZbld1alRTenRnSnRrZlBNMWhfeGs2aQ?oc=5",
+   "published": "2026-11-21T01:26Z"
   },
   {
    "id": "ff3159a7ad59",
@@ -475,21 +466,21 @@
    "published": "2026-11-20T19:26Z"
   },
   {
+   "id": "224b166c2b70",
+   "cat": "dining",
+   "title": "Orlando restaurant openings: Jinya owners open After5; Mavi Turkish Kitchen coming near Lake Eola",
+   "source": "Orlando Weekly",
+   "source_site": "https://www.orlandoweekly.com",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN2ZWSzJKODh5ck9yMXk4UGVxTTViaWxqSUJOc3E2QVVZZ0p4NUxPMkdFdXN1QV9JeDdKUFlReTdrWFlKOVI2YnZRbmN0dHFncWU4MDFBaUVlQjZ2UXNja3dnZ2NKcUhHSFhzWEl3cUJFS1J2bEllRDV5Tm5pN09sZFMyaGltem9Qa21JcEwzZDVMUDlfMGRnRVJlbVVYMDVoSkxiZGJ4WUVKenZWV3g4NkVmUkM5NTdjdXdVWHl6RG1QeV9Ka0dwQTdkeFNiN0pTYkJxb2dabnhkWjNPRmc?oc=5",
+   "published": "2026-11-20T08:00Z"
+  },
+  {
    "id": "0e82f06f2509",
    "cat": "dining",
    "title": "Foxtail Coffee Opens New Downtown Orlando Location at Citrus Center",
    "source": "Bungalower",
    "source_site": "https://bungalower.com",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYlU4S0s3MkUyWkhfelVQTE1CNnZPbGMxRlJGTjQ0TWx3Z3plcWlsb05BbnY0QlZOeUtmQ19RVHFnLVByTThMWGRvbHcyUmV6bW5RcGpNb3ZfWE9Ka1RLSUJ4MEF5YUhtQ244Vll1aXp4MzNxejhPRVhyYTdsRHNkN095bW9kU2hoeVBwTzBpakk3YkdBb1l5c0N5V2tVSUtjMG5NbA?oc=5",
-   "published": "2026-11-20T08:00Z"
-  },
-  {
-   "id": "dd02138fe99c",
-   "cat": "dining",
-   "title": "Roji ramen bar to replace Foxtail Coffee in Orlando’s College Park",
-   "source": "Orlando Weekly",
-   "source_site": "https://www.orlandoweekly.com",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV0dTTHBvQUlHWkdGOFpwQzJjQ0I0WWlOcVVtWnZBLXhxWGFaU0pZcW9vU2pTTmhkaUNjekg5MW1MTFBDT0gyYkVrQmozQnJ3LTVQMVRRY29ZZW9XdThheWZSdC16dHlCbFVUN0RlUldnZGxpcXA2Ul83SEF4Y09EeGV6N3BfMzczMlpQRzg2Mk1JMjNfOTVWN2JTS3R6YjRvVE9odkp4YmZzQ2l3dkF0ZXdUVHRHVFdRUDZwNGNfYUdIbmZfVnl5VEJFdw?oc=5",
    "published": "2026-11-20T08:00Z"
   },
   {
@@ -556,15 +547,6 @@
    "published": "2026-11-19T08:00Z"
   },
   {
-   "id": "0ac85f1c6ce7",
-   "cat": "dining",
-   "title": "Marco’s Pizza Opens Operations Center of Excellence in Downtown Orlando",
-   "source": "Orlando Economic Partnership",
-   "source_site": "https://news.orlando.org",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdnFLc2kwREN2SEcxQTR5bW9DT0FKcWJ1YXhyUk5pZzJJWUZVNUJqNGM4M3BjUWlld0p6cHMzTjlOelJNcVZQc1BGNzd1OVZsa3JES2lib1JuOU43dlg2LURfYm9xMmZOS2V1aUpLLUZBMDNwNkYyUmJjZ3BEQUM4NmRrWUFxZTBKX3IySm9MU0ZUaWItT3UtVl81YmsxeS15NUxF?oc=5",
-   "published": "2026-11-18T19:46Z"
-  },
-  {
    "id": "1d51779d8ed7",
    "cat": "dining",
    "title": "Beth’s Burger Bar owner launches new Orlando concept",
@@ -592,22 +574,13 @@
    "published": "2026-11-18T08:00Z"
   },
   {
-   "id": "4b810cadcf1e",
-   "cat": "events",
-   "title": "IAAPA Expo Expands Into West Building in Orlando",
-   "source": "Wisevoter",
-   "source_site": "https://wisevoter.com",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNk40dWNSZTJGQnNEcXU5Sm9UZFdQV25FNzRCX2kzY1dnd3JlUVF1QXlKQllLWlVMN2V2YnFJSl91NkZtVEt2OHlpbHl4U2Z5Tk5yMjRid19QRmZWZlJSZ0JCaDZMbkJDMk5VenhvSVI4Z1RvU2ZBY2tmeWtMU0Z6QzZLNGdVaVJRcjU5Ml8ydDA5dGx2UGNfMQ?oc=5",
-   "published": "2026-11-17T23:36Z"
-  },
-  {
-   "id": "6d9488bebf3d",
-   "cat": "dining",
-   "title": "Vice Restaurant & Lounge Opening on Orange Blossom Trail, Orlando",
-   "source": "Hoodline",
-   "source_site": "https://hoodline.com",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkZRWmhiN01seWFMNE1rUE52N1RpQ3ZWcjBNdm5ST2ZacGZlVkxHLXB6QkNycjBSc205M0ozWWtXYWNfLTcxVEF2WHd6QmVTRnhBZnhGZjRKTFlXX2tUUndST3RGcHRKTktVMGJ4Q19SN0xTUlNRYkdqTkhSNTh3SVNyNExqQ2E1RHVRX3h6aDB1d0RKcmFBZF9kazJ1Y29XREE?oc=5",
-   "published": "2026-11-17T22:25Z"
+   "id": "4ed833a2001d",
+   "cat": "development",
+   "title": "Voyance Real Estate Now Offers Residential and Commercial Property Management in Central Florida",
+   "source": "WBOC TV",
+   "source_site": "https://www.wboc.com",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPaDR3a0lkaXYtTnBGUlQxcWpWdlhkMmZWOFpWVVJKQV9MRWRRdUZQLVVXYld0LUxROFZJNW83bFMtSUtIeldiWTlEam1YUzM4X3N4YXBmR2huRXB5R3YtR3JtTUMxYkJuLXFEdWpMbHV5OWJTa1JhVnFfRk9Ya0V5SW5qVk1TTGFGS21EMi1CZW1BR1h0V3hMZzgyYVpZclFNcjZXYW1tYjFVMnRzc2ZPV0ZLaUs2TjJ4eGpjRERLSUIwQ2NLSXc3NjVlQW56M0g3SzVidGpfUUNUQjlhblp6eEhzUXVrMVJLQWNpSTVFamFEcnFLVE1FWFpGQnFLZC03d245OW9Uc1JlWW5MLWc3ZE1jaHdIbUpFYzFiNVFxalVlTXE2?oc=5",
+   "published": "2026-11-18T06:50Z"
   },
   {
    "id": "cc7028143b4d",
@@ -626,24 +599,6 @@
    "source_site": "https://www.orlandoweekly.com",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeDFLN3NDRmlNaHFIeDJMVFZhS29MLXpqa081OHVrdEdzZjZuTXA3NnhNbEZSbnNuR0dSOFZrUnFhUnNDd0ZlMzZCM1FlZEw2TlotWFQ0TFBQUHF1cnFOa19UQkE2SlVpalY3ZS1RcUxaUjd1Q05PVkIyc1hDNXROR3NiZEFEREUtXzdaTmM1VkZHRTZyRGxHbHJndGFPNjA5MDk0Mi1IM051UkpDbTVEZVpB?oc=5",
    "published": "2026-11-17T08:00Z"
-  },
-  {
-   "id": "f26aba403e38",
-   "cat": "hospitality",
-   "title": "Orlando Hotels Without EV Chargers Risk Losing Guests to Nearby Properties",
-   "source": "The Manila Times",
-   "source_site": "https://www.manilatimes.net",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZ2l0QUM0SjJUX1oydk1Fd0NPc1dycE82NGxOTGY1TkFlbHdmUFBwUmRweHEyTWRmVmlsbkRQRjNmcDlod0NFSWFITDJCSmpncGpKRXdsX2R0ZEdaNVIwaXp6RFJnbGRfQl8wVUdadzFLa0hCNWlZZ0ZvU1g0Uno1SFEyVHJYdjB0Ukx2NWdWWnMyQ1lyVDhyWUFRM1RDYnE1YTRPeTltbFYyLVhUMWZuX2Rpd2MtX2Z0TkVMYXNxTHJNUUdqR1VkOWc0bzFLX2FMRjFYQ3RrVS1XRWdOS05ZTFdR0gHnAUFVX3lxTE1oYjlIV3NldGtLVHAzMVFnYzVlendQdlY3WC1ZTDBva0dHNU44SXllUW9pb2tjaHpIOWZuaGN3Q1prU1l4MDUwTGZFcjZNVFZnaktaYzdMRk9odjJiLU1lck5PdTA3OUlVbG5adzBpV2RUWDMydlF3Yy13OTl6dDd0TWlsOUdsVGlLXzBKNHpBMDc4aFk4TnZTeVRHRHFxb3BHUFRnZE4tWjRYdGQ4V0xYX3YzWGdjaUhBVXlJNnJJU3FjMDlFdVNJZUdVSlh0VExKdkJFMGthbF9IS09xOUFkNmFobzJOaw?oc=5",
-   "published": "2026-11-16T17:10Z"
-  },
-  {
-   "id": "341765d78fdf",
-   "cat": "events",
-   "title": "Review and setlist: Olivia Rodrigo blossoms in sold-out Orlando concert",
-   "source": "Tampa Bay Times",
-   "source_site": "https://www.tampabay.com",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZUdJVmRBT0JRRUxJS0drOGtYaTNhUlBxWlp2VVdjMW5jcmlrTWVzWUxnSGRWNjg3aDdLWkJTb2x6cnlId09wbWI2VW1qb2taZ0J1TUU1U3JnVmtOVlFyejhuMkRqZl9CeWYzamNwNDZDUmd2MmJoS2VwTEtlTWI0ZnBKdVFDTkxadTZjaVN3Y0tkQ3VVdFVxcGl2R2M0LWI0WUhrQ2E1QjFGRGxjczZoRHdwcVk5d1ZmYkFtQjlxMHJUTy0zeXlWcm55S3pqUQ?oc=5",
-   "published": "2026-11-16T08:00Z"
   }
  ]
 }
