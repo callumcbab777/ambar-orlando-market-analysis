@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T20:26Z",
+ "generated": "2026-12-06T07:26Z",
  "max_age_days": 21,
  "source": "Google News RSS search feeds (news.google.com/rss), one query per category; headlines and links are the publishers' own.",
  "categories": [
@@ -52,6 +52,42 @@
  "errors": [],
  "items": [
   {
+   "id": "0ac8002aee8b",
+   "cat": "development",
+   "title": "State Bank of Orlando building development",
+   "source": "Yahoo",
+   "source_site": "https://www.yahoo.com",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQakZTWmZtcEVLYnpsSDVEMVRUN0xvS2E1YTFwTEhUcGpSYlV5RTZENWZ4N2FOeWdkT0pnbFczMTJpSWNOVThSX0J5MklTNGdmdEpvV3B6T192VUlKbnM3YWJLR0lxSEtkbGkyNGxubDBmX0d2eC03V1oxR3ZGM3AzZU54Wnc5ZmMycW53Tm52TG9jdw?oc=5",
+   "published": "2026-12-06T05:34Z"
+  },
+  {
+   "id": "a292a5fbeb21",
+   "cat": "mco",
+   "title": "Orlando Airport Lists 30 United Flights a Week to San Francisco in December",
+   "source": "deeparrival.com",
+   "source_site": "https://deeparrival.com",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTElpUTFDakc4VEt2a2JpdWVUSzlSNHJnRUV2blFmY1lJQ3VzOGRkRFJiVXRYV2dyRjFSX3FTNmxaVDNEZWI4cFQ1LVgzYkJ5a2luM0xXOWppYnlJZ2JWbWZQZWpaVW9NdlptUU40WXVaeWpUZXNiVndBUzV5VWNHdHg0ZTZfUVVsRU5KMTczSkZSUQ?oc=5",
+   "published": "2026-12-06T02:59Z"
+  },
+  {
+   "id": "f222983cbd58",
+   "cat": "theme-parks",
+   "title": "Snowball Express Program takes families from CLT to Walt Disney World in Florida",
+   "source": "WCNC",
+   "source_site": "https://www.wcnc.com",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZ3JweVJvQlZwcVNBTnRCc2dXdldyVzg5ZS1VQnE3Y2p3Sm5kTHo2dzY5R1F2ZWhJcnlacV9rTlJ6ZkJ4Y3g5Q21zRWFrWGV1SjVMTFNldE5oNHR0SG5UaUxHZlg3N3RvYmsyMVB1OFpIbjRYN1pjRGlYVFZjNmZsS1RxTTNXTFhST3ZJMllBRXBrWUpDZ2VIX3Q4WXZaNlc3WHpSN3ZHdkNPYkMtZGdFLWhtTFE3N0l3UEkxalFqQUhzODFjX21DSGNnWEUwNV9XR3ZHMEtZRHVRODNib3JLQm1UMzB6QWZPbDhKZkwtN2MwNlRualMyVF9aMFFJTXFiY2E1T080VQ?oc=5",
+   "published": "2026-12-06T00:56Z"
+  },
+  {
+   "id": "5fd747e3142f",
+   "cat": "theme-parks",
+   "title": "Photos: New \"Avengers: Doomsday\" Photo Booth Appears at Disney Springs",
+   "source": "LaughingPlace.com",
+   "source_site": "https://www.laughingplace.com",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlM1NSdGdWNW15aEhfWlVEYkRXdTc3My1hODhsdUhrQ21ZQk5UV0dvSFoxWWVWdHdwZ0NWSjlRSFVSU2dqNVJRY1FzdUpweFUwYzVKcHhyYzQwaHhINjFsRUlNQ1R5Mng4OEVfMlBCUjhQeTNTekwzdm92eHY2QQ?oc=5",
+   "published": "2026-12-05T22:07Z"
+  },
+  {
    "id": "4cbbde6f5f67",
    "cat": "theme-parks",
    "title": "Construction UPDATE For Epic Universe’s NEW Roller Coaster",
@@ -59,15 +95,6 @@
    "source_site": "https://www.disneyfoodblog.com",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeFZqdk1ldEc4Slo0blBNTWtYZTJyOTFyenluRG5pUW94VGpybjNiQk14R0ppZnpxbEF3bGo3NGtxc19IMFhZcVVpVko2Vm9HVEFEalJOaW1sYlNWamtUdEU5OHJaUjR3cnhnTzRBQ0dJTmFGTDIxdlcxalYxNVRiVDN2X1NnVkJRWjJHeEkydTBPc1AwbHJGT0tiY2M0aVVHN3c?oc=5",
    "published": "2026-12-05T20:02Z"
-  },
-  {
-   "id": "e0c81b0fc2da",
-   "cat": "theme-parks",
-   "title": "Universal Orlando Pushes Water Ride Into 2027 as Closures Stack Up",
-   "source": "Yahoo",
-   "source_site": "https://travel.yahoo.com",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaXQxWk8weEN0amFQY2gyQ3UtSXE5ZFVPX3BhcmNQSEd6cnZjWXEyc2hqVDl1bTZvelBBV2V1OTZVdVdSSzlqZjZVYi1LTnlXc0hTZTFZNzNVNmdqc0dMWFFzS2E5d3R0bFVYMHRyekRCSXNid1FQTFFISTQyczh3WElBc2ZIWjh2N3ZFNmpyaUlSTlk?oc=5",
-   "published": "2026-12-05T17:37Z"
   },
   {
    "id": "165c53bd8c76",
@@ -86,6 +113,15 @@
    "source_site": "https://allears.net",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQm16dTFzaDdPRC0tSE9YWkxmOGE0MWxzSDBhWng0SUp5ajM4a2ltclNoeExmSk1lTHpWRFFHR3FyOHdXM1NHSlNnd1ZnMmNwcDlDZUx4TGhXbGptbTFELV9jbUtDcWlrTHR3YkVwZmdsdVQ1VFFQWDNlSk1DeTl2SmhEYw?oc=5",
    "published": "2026-12-05T16:56Z"
+  },
+  {
+   "id": "5db8a074e60f",
+   "cat": "theme-parks",
+   "title": "Universal Orlando's 36-Year-Old Horror Attraction Returns With a Stunning New Lobby and Modern Movie Monsters",
+   "source": "Parade Magazine",
+   "source_site": "https://parade.com",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ3BlZGZYMkxmc0lkUHNEdzVEOFIzNDJobzhkc3ppQ1djTXg3VjVrUlhuZm9XdExpX21oTEpRbEY0SEs5dEFRZ29mRXpWcjRJaE5Kc2s5ZDB2ZGVBQnFXXzRLT3RGOTM4T0NkSGtrcTBzTG1OamZOZkJyT0hYWDNfZ05NRmVCdGF4ODhmeGlXUzdwdXFRVUtqcTcyOXN3WTVYQUl3Z09Gckx2Smg4SDEtQk1CVjdPczRka1o0c3hUSkpvQk5MWFJEU3RDQmdMUFFTd1lIdDZUN2k?oc=5",
+   "published": "2026-12-05T16:46Z"
   },
   {
    "id": "5e6f25a20d7f",
@@ -122,24 +158,6 @@
    "source_site": "https://www.laughingplace.com",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSkw0YnhQYnQ4VURndEFKTG00TldVZk5yMnJlN25VWkd0bmsyS1BOYW1NMi11NTlabTdXYXAzb2tuYmZXX0o2Q0lkRzRMQnlMaFpySVBPR21LNi1hdVVPZmhGUzZXbFpUNGs3UDRId2xnajJxSXhlSWxoVmhfeWFDX2VIN2hTdWpOYnlFZzZVaw?oc=5",
    "published": "2026-12-05T14:56Z"
-  },
-  {
-   "id": "975fa224afef",
-   "cat": "theme-parks",
-   "title": "NEWS: Epic Universe Annual Pass Upgrade Delayed for 3 Tiers",
-   "source": "AllEars.Net",
-   "source_site": "https://allears.net",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHlqZ0Z2RlpiOXdwaUtBUHg2U04ySWUwX0lzb3Zyc1phUlZzdmNoYVZ1Tnl2MFhVbWQxMi1wc1dxcVEtZXE4NE1pbjFYY3pMV1FnZWVhTGY4d0NaM2V3dXpYNUxHYnM5RzVFQTFOSDI0dVVReEc2QS1wRkwxM0w4cE1JOVNDOXpaeFl6T2F4SjRickxZ?oc=5",
-   "published": "2026-12-05T14:54Z"
-  },
-  {
-   "id": "40f1a9090bf8",
-   "cat": "theme-parks",
-   "title": "NEWS: Universal POSTPONES Upgrades of Epic Universe Annual Passes",
-   "source": "Disney Food Blog",
-   "source_site": "https://www.disneyfoodblog.com",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMEJOMFBIMWVDbmpkbWV0MTN0WENmVDlqWkRGbUFkTHdlVHdtYXhUY1E5U1hsLWZQQUoydnVpME41QUFROXZ1UlFxZnV1cGtNSTFXZm9wS0ZLZlNhbk5COU5kUWFRTGMweHp1cktZRU5JYi13RnlIZ1hVSU8zeU1NX2k1bmJBR0d0eTB5NklqejExVl9BNWJRMFdtLTMzY0piWlA2VQ?oc=5",
-   "published": "2026-12-05T14:42Z"
   },
   {
    "id": "88e535a9356a",
@@ -223,13 +241,13 @@
    "published": "2026-12-03T18:34Z"
   },
   {
-   "id": "29b7d94e7d30",
+   "id": "9c8adcf4e037",
    "cat": "development",
-   "title": "WWE Eyes $100 Million Orlando Headquarters and NXT Center",
-   "source": "NGSC Sports -",
-   "source_site": "https://ngscsports.com",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLTRHQ0pUTkp3X1FZdUtfb1dGUTQyY01DU0N3ZF9VdU9wSjFUWHlWdVU2TVBzazUzNVpzbkI4VGwwVHJtV1NoM3VTWlVnZzJTc2ZBejJ1T2o3cFY1MmN3QkRYaHV2OXdJWnpuZ1huQW9xQS03dTE4VkZJWFRpcUY3ZlJXZnp0OGc?oc=5",
-   "published": "2026-12-03T08:00Z"
+   "title": "Titusville plans Broad Street overhaul as businesses raise parking, construction concerns - Orlando Business Journal",
+   "source": "The Business Journals",
+   "source_site": "https://www.bizjournals.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWUY5MzBUNVhFb0RTb3JTQjdfNk9ZOFZ1WVhfbEdHcFdrcThjMlllUnR5Z0FHYm9NTnFYZXI0SlFfalMtMllUaDlGbVBZUkk5NHJzX1RReEZ5eXUtOE85UGcwNmp6Y3QybHZoTnVSV1N2WFladFpSMHgtOFV5QTVCWWkwOWtTbjVvYzJSVGJzcEpjRkpkOXZ3Y0JlMWotdFdaaVRuU21WaEFkNDA?oc=5",
+   "published": "2026-12-03T14:44Z"
   },
   {
    "id": "9b4a7111fb2b",
@@ -358,6 +376,15 @@
    "published": "2026-11-30T17:08Z"
   },
   {
+   "id": "961c2b34e051",
+   "cat": "dining",
+   "title": "Chick-fil-A Expands Central Florida Footprint with Four New Restaurants by Spring 2027",
+   "source": "Chick-fil-A",
+   "source_site": "https://www.chick-fil-a.com",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtbUk1TFNuTTFHaUlZSkh5TlRQTFlVbnNRUHB5QU9OMlc4TTlYWWRlb2RCRENzVDAxTWFHR1pEQ0tSdTRkWWtvdG5UUHpjQWNFcW5lR0lQTlJaZ0Z5bnlBNXZZTEtXZFU0R3paRDVyckdHeXlwVTUxXw?oc=5",
+   "published": "2026-11-30T13:52Z"
+  },
+  {
    "id": "3cb5f3f4ebea",
    "cat": "mco",
    "title": "Orlando airport expects busiest travel day of Thanksgiving holiday",
@@ -374,15 +401,6 @@
    "source_site": "https://www.wesh.com",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHRYZUpuMnJrUTBCR3FnMDMwcDJZSV8zRDJGYm4xU09ZNFBZWDBZcnI3MklyWjBPWHVlVEdLQklNaUhwR2k2Z1lIeFVDdERMR2NFTEdnNmd1WHhuaVI5ZnZ4aEEtaGt5d25LVEUxYk1NOWYwVEJyeU9VSWUwaEI3dWJFXzRwcHVuV1pqTzlSU2hfNjlSeGx6QkRJV1A?oc=5",
    "published": "2026-11-30T11:15Z"
-  },
-  {
-   "id": "e72e209edc9f",
-   "cat": "events",
-   "title": "Latin GRAMMY winners Rawayana play Orlando’s Kia Center Thursday",
-   "source": "Orlando Shine",
-   "source_site": "https://orlandoshine.com",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcUZvTnFGWTVtZWFQMXNWbGhLbDllLXc5VGE0aHg4dFptTXBfVFhVMkFvazRJU0YxRmFSQXc4a2M2T1k0UTdBX05SeFN6YkNuMlpwM1FXY1lXcFlCNGpBQmV5X2M2Q3Z2cXBhd0xGTXREQl93NHJ6S1A5SDlJVDR2clllQWdQM2dqM0kwOU01TGZLOTQ?oc=5",
-   "published": "2026-11-30T03:30Z"
   },
   {
    "id": "3936652bd0af",
@@ -412,22 +430,13 @@
    "published": "2026-11-29T13:29Z"
   },
   {
-   "id": "34ce6321ed1f",
+   "id": "1958091ec238",
    "cat": "lake-nona",
    "title": "In 1997, Lou Holtz paid $254,000 for his home at Orlando's Lake Nona Golf & Country Club; in 2021, he sold it for $4 million",
-   "source": "Athlon Sports",
-   "source_site": "https://athlonsports.com",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcWtNcHY4M3FWblA3b2FRellSeHFmb1I0c0FKd1hpQmt0Sk5QdW9mcXBLU0g3ckQ0S0FPZW1DZEM5dXNJT2FYWnlTZXowa3RGNy1sdC1yUDhyRUUxSWs0OEZNTjdsYzk4dkFCdDRaT2ltRFMybW9wNU84ZlBUSU1GY0Rha0lfXzA?oc=5",
+   "source": "Yahoo",
+   "source_site": "https://www.yahoo.com",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZmdIS2Q2dUlRbWIzTjB0UFM0T3VmTlNWY04zOFpCV0lSbEROS184ejFZcXpVN3JKR1QyRUZaQnpaa25uYWdSUTg4X0xWUC1iRXl6cFJkZ3U0NUhSajhQYnpFUVE2c2NRWnN3SkpEZE1QdGZ3cUh1dmdZZ09mREhaMWNNaXRhUQ?oc=5",
    "published": "2026-11-28T23:31Z"
-  },
-  {
-   "id": "036b1681a027",
-   "cat": "mco",
-   "title": "MCO airport officials expect nearly 1.9 million travelers during Thanks­giving holiday",
-   "source": "Spectrum News 13",
-   "source_site": "https://mynews13.com",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOV94Y1FFQWVHTGlDVktKRi11M3NXUUpMRnlucFNQMmp3OG1VVzNsb25OWEFFSUpYT1hERmZlcFEwMEhDOTY2bVpJeUJmSVlCdUpEUi16Nnpkb2hySWVJaXhmdk8wZkN3STB3Z2psOWw3dG8ya24wWFBCUjEyM20zbFo0SnNSazBIZkVGNF9JNXU4X2RURFlLbjBUd2h0NWNvRHdCUkswNGI4ZnFvZ0YwMUJFWEdHRlBzRDA0ay0tODVXSW9qU2pHWjZJYVE?oc=5",
-   "published": "2026-11-28T15:47Z"
   },
   {
    "id": "e56115c9d4d1",
@@ -529,15 +538,6 @@
    "published": "2026-11-23T08:00Z"
   },
   {
-   "id": "e6a1899c4b4e",
-   "cat": "events",
-   "title": "Bethune-Cookman interim head coach Alvin \"Shine\" Wyatt coaches during the Florida Classic against Florida A&M at Camping World Stadium in Orlando on Nov. 21, 2026.",
-   "source": "The Lufkin Daily News",
-   "source_site": "https://lufkindailynews.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNUGZOOVlmX1AxZXZLLThLS3ZVRUk0TnlKOEdMWk8wSUpob2Rwd3pSWVg3WlVSX0ZDRDlZQVpuSzdobHo3Tzk2Z1RKbWd4SmU4YWdwTVRGSjJkNjJwNkFfLVV2VGdBQ250Z0taLUxBWU1YZ3A5eEQ0UVJpYWFqX2ZUem13S00yaEFpa2V4VTBBeWk0b25KaGlBN19mLTJxamd2WjlhaWx4ZWJ3WkJyLUpVVW5RRU9kemlEU1ZiZzlZb01LTy1xdHJCNWx4aldnNXN4TTFLM0JZbmJwWDMzTENlWWRUdEVZcGFNYWFhN2pSd18tNzktdV9SZVk5YzBzSUdMMG1HcHF1VmNncU5DcXpaX0lmZkJhSkRCOXlGNm9ULVF1bG45b0I1cA?oc=5",
-   "published": "2026-11-22T18:23Z"
-  },
-  {
    "id": "61f7df8cd7e4",
    "cat": "development",
    "title": "Orlando-area developer's related entities file for bankruptcy after $323M judgment",
@@ -554,15 +554,6 @@
    "source_site": "https://westorlandonews.com",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUmdJcjBXeENCVS00djFZTkZFX0NMQmtmbVRKc1N2cENMOGRnTmdmb2NNQTZzQmtlNXl0SE9jRm9vQ2k2b3BRZ19rXzByNnVfSVdpTEVONjFIZmlZaU8zS1o5Q3FYMldSOGdzQm1aVU9LLWlzR0Q0c1psUmh5UFR5RmNoUDlTZ1RZT1FIeWlFNGJ6c3M?oc=5",
    "published": "2026-11-22T08:00Z"
-  },
-  {
-   "id": "c604d299ed8c",
-   "cat": "marriott",
-   "title": "Gaylord Palms has a single Coca-Cola Christmas Suite near Disney World",
-   "source": "Pirates and Princesses",
-   "source_site": "https://piratesandprincesses.net",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV2F4RkFDWGhtcHRueXJuNHpjTXdraVZTbEl1TEZBVjhrUzN2Mmp4eHVHQ2owSHh6RnpTUm1uVjMtaGtCRkE4SWNKSlhuRlBPTWl4TUlJeW45TUM4RTdRLXBDYXRrXzVCRVl4WVZXNW9OVzFaRkM4MXBLNDBPMUxxYk15LVRBeUh3NjRQMms3Z0VaN1VuMy1mbEVhSmlhM2tsbmxRdHpjVQ?oc=5",
-   "published": "2026-11-22T07:04Z"
   }
  ]
 }
