@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T07:26Z",
+ "generated": "2026-12-06T20:27Z",
  "max_age_days": 21,
  "source": "Google News RSS search feeds (news.google.com/rss), one query per category; headlines and links are the publishers' own.",
  "categories": [
@@ -51,6 +51,51 @@
  ],
  "errors": [],
  "items": [
+  {
+   "id": "39fdae8ef565",
+   "cat": "theme-parks",
+   "title": "Fourth January Date Sells Out for Epic Universe Passes",
+   "source": "BlogMickey.com",
+   "source_site": "https://blogmickey.com",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ18zZ2RMNExIdEUzUl9rOVpiLXBTWml0OEpTaThEdU4tN1FjZWIwb1Y3c0syS1VNd3FRZm5EcFJ0d1hDQjdja2F0VWpTLWtSamc2SzVtRWtDZzFtblBBbnVOLU9zNndnVUN5UU5CbFlPbTl6LVE5WXBWb1h1TFVkSy1zWmUwQk5jODhZYlJFQQ?oc=5",
+   "published": "2026-12-06T16:18Z"
+  },
+  {
+   "id": "055541f2cd33",
+   "cat": "theme-parks",
+   "title": "Is the Viral Summer House Cookie Dough Scoop Sundae at Disney Springs Worth the Hype?",
+   "source": "WDWMagic",
+   "source_site": "https://www.wdwmagic.com",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNXzBjMlN2TW9OclNKUWRHd3lMZjJyMkl6dGhSWXJEd1JQTzNrMnlreGk2NjUyNDRjYjBDU0F0cnUyTmZHeWp1a251enBJZnR3dkxGSFBIQllxMGp3MzFHaTNaWGpub213YzM4SmtkYjZKbWl0akljcEZHVndvTGFBQzZ6U29RLXlrY3B3SzUybVVhWjdtOW51S3RlbUU1TlVqbWx0b2F4Z3Fseml5OUdpVWFZeTE3eFltZmhWRHc1NzJEc2tGQ2MtY2YtQy1lSy1wcmpuQVFzVy00aFV5b19FdGNZNDVZRjdFM1lEaTNTMmZsZw?oc=5",
+   "published": "2026-12-06T14:35Z"
+  },
+  {
+   "id": "290ffd205466",
+   "cat": "mco",
+   "title": "Fog Prompts Brief Ground Stop at Orlando Airport",
+   "source": "Wisevoter",
+   "source_site": "https://wisevoter.com",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQck9sa1ZybWl2cWFIakI5YWp4T25EcWpJN0tsM1c2RnFQT0xIZEVsU3ZDbG5jcm1SYnI0N1l4UDRVZmw4bmdSZFN4aUhVTVQ4ODBiUjJuZ3JfQWpHOTIzVWFGdUQ1bGdRTlZVcnJBMnhmN3M0d0NNSFd4bGxkM2RGbDA4cTJQS1dhUzZlSg?oc=5",
+   "published": "2026-12-06T14:33Z"
+  },
+  {
+   "id": "cb27d0aa5d23",
+   "cat": "mco",
+   "title": "Fog causes brief ground stop at Orlando International Airport",
+   "source": "WKMG",
+   "source_site": "https://www.clickorlando.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOWRIbDNBY3VDYjhFQmlrSUlIRXB3UXpRbHRKd2Fad05wMkhjR1dKMDNpTFJJaFdTbnM4N2RZYzJ1MXJQZDhIaklmdm5tdDMtdWlhLUtHS2JLSm9KeWxOSTJLRGxfbldJVWlYbVJlS05TREY2aTBxcEJqbGh3NmlYNFN1djdLb1Jtdk9WNFAydXAwNnVpS3pwVlBQLUJBODV5UHo5RW5uZ3AwcXVwclpjaVRIRQ?oc=5",
+   "published": "2026-12-06T14:19Z"
+  },
+  {
+   "id": "cbb5359b9c91",
+   "cat": "development",
+   "title": "Historic Central Florida flooding threatens to reshape residential real estate market",
+   "source": "The Business Journals",
+   "source_site": "https://www.bizjournals.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR1YxeURDNE40NUU3dXp3U2VPdHFIOFRGVExSdkpLY0xmQlF1aG9IMXRWZENIOWxrZ1V0WlctU3cxV1NrLS1QY0FHaUtZZkw5aDh2VGJyQW5XZHhpQnpJZ3NSMEtPYXZHZThETnFjdnBlT0FWWWpKWDBfMWRHMDhvUDlqbGJvemRjZTVIdHZUMjItWGxRczZDTmNrRHVBVWp5UHhlR1FMOHRrWk0?oc=5",
+   "published": "2026-12-06T11:00Z"
+  },
   {
    "id": "0ac8002aee8b",
    "cat": "development",
@@ -142,24 +187,6 @@
    "published": "2026-12-05T15:12Z"
   },
   {
-   "id": "3e222701767e",
-   "cat": "theme-parks",
-   "title": "Disney World Just Released AI Planning. Is Universal Orlando Next?",
-   "source": "AllEars.Net",
-   "source_site": "https://allears.net",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdktHVU4tQWpyUDlBVnZLOGFacHlROU84NHlnUTZtYnZfaVY4LXowdVNvYzl6MU1GVWtVMHRKVC1tNm1LTHNkOHl0VnhhLVZvX3ZqSkxtVl9pV1o2UUI5dlZodTRjT0tqZzZlSXhZenVPNVo1cGRUMVlQdUs3TDM1WG13OUx5ZGNqSzh1ZFphY294WEdkMnpXQ0RkNkY?oc=5",
-   "published": "2026-12-05T15:00Z"
-  },
-  {
-   "id": "fe6d88157db5",
-   "cat": "theme-parks",
-   "title": "Explore and Watch Highlights from Universal Orlando's Updated Horror Make-Up Show Featuring Blumhouse",
-   "source": "LaughingPlace.com",
-   "source_site": "https://www.laughingplace.com",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSkw0YnhQYnQ4VURndEFKTG00TldVZk5yMnJlN25VWkd0bmsyS1BOYW1NMi11NTlabTdXYXAzb2tuYmZXX0o2Q0lkRzRMQnlMaFpySVBPR21LNi1hdVVPZmhGUzZXbFpUNGs3UDRId2xnajJxSXhlSWxoVmhfeWFDX2VIN2hTdWpOYnlFZzZVaw?oc=5",
-   "published": "2026-12-05T14:56Z"
-  },
-  {
    "id": "88e535a9356a",
    "cat": "development",
    "title": "Second child passes away after apartment fire in Orlando, Florida",
@@ -205,6 +232,15 @@
    "published": "2026-12-04T14:32Z"
   },
   {
+   "id": "3fc3f2708376",
+   "cat": "lake-nona",
+   "title": "New SR-534 expressway plans could bring major traffic changes to Lake Nona",
+   "source": "NewsBreak: Local News & Alerts",
+   "source_site": "https://www.newsbreak.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWGNzM2ZSamZKUWhETlR4V0NISGl4Ym9fcXZuZ3VjNEVJWHJGcTZUZ1JOZUp2Mnd6aTJBRjdjc2hkeXU2RENuMGZZUjNScHhPNG5DcmtBV3h2aEhta2F1OVF6TmlGb01hSVB1NF9sREZSZV9FNVlOQ0Q4RDhXV1pHLWtYM2pFODUxY1VueEtFODVjbUZaSWo2cVdxVWdKd0U1czBCQ1lRYkhaNE1uQnZ2TWdPdk1oYVNIRG1F?oc=5",
+   "published": "2026-12-04T13:57Z"
+  },
+  {
    "id": "b726cfe9a13a",
    "cat": "dining",
    "title": "200-year-old NYC steakhouse opens second restaurant in Orlando area",
@@ -212,15 +248,6 @@
    "source_site": "https://www.orlando-news.com",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUWNrMVlybkYzMi0xbFFjNVVCQ0JEX2VjamU5bXhnaG80TGNjSmhMeHhxb0VDYk9NUEkyUmV5RW5MR1V3VUFMRGdKNmpDcXlmVGxzdU84c0VXRTRjaXhja0JQMjV5andBV21nMExFWFFEUURqZEhNVnA0QnF4MFdET3VKYkd5VFhXblA2MU1ZWWNObVU1VnhRZktMQUNDNGU4SElZdUhYUEJEaU9a?oc=5",
    "published": "2026-12-04T12:55Z"
-  },
-  {
-   "id": "56f5d970b7c4",
-   "cat": "lake-nona",
-   "title": "New SR-534 expressway plans could bring major traffic changes to Lake Nona",
-   "source": "Yahoo",
-   "source_site": "https://www.yahoo.com",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV2Q3bDhiM0R2bmhtN2FUUk90Tk5OWDZYYWZmMWpQX3Vsdm5TMExhNm01RF9jR3NYMlJJandsRS1Nb2haV2RMVVVTbDBnNm9ncEJ3NWJtOFpfUXk3WkdTUUpwRGU3SWFIaUdFdFVkemNWemtyUk1xUTZtMkRVbU80aXJFVy0?oc=5",
-   "published": "2026-12-04T01:45Z"
   },
   {
    "id": "2fc55e0b01e6",
@@ -248,6 +275,15 @@
    "source_site": "https://www.bizjournals.com",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWUY5MzBUNVhFb0RTb3JTQjdfNk9ZOFZ1WVhfbEdHcFdrcThjMlllUnR5Z0FHYm9NTnFYZXI0SlFfalMtMllUaDlGbVBZUkk5NHJzX1RReEZ5eXUtOE85UGcwNmp6Y3QybHZoTnVSV1N2WFladFpSMHgtOFV5QTVCWWkwOWtTbjVvYzJSVGJzcEpjRkpkOXZ3Y0JlMWotdFdaaVRuU21WaEFkNDA?oc=5",
    "published": "2026-12-03T14:44Z"
+  },
+  {
+   "id": "29b7d94e7d30",
+   "cat": "development",
+   "title": "WWE Eyes $100 Million Orlando Headquarters and NXT Center",
+   "source": "NGSC Sports -",
+   "source_site": "https://ngscsports.com",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLTRHQ0pUTkp3X1FZdUtfb1dGUTQyY01DU0N3ZF9VdU9wSjFUWHlWdVU2TVBzazUzNVpzbkI4VGwwVHJtV1NoM3VTWlVnZzJTc2ZBejJ1T2o3cFY1MmN3QkRYaHV2OXdJWnpuZ1huQW9xQS03dTE4VkZJWFRpcUY3ZlJXZnp0OGc?oc=5",
+   "published": "2026-12-03T08:00Z"
   },
   {
    "id": "9b4a7111fb2b",
@@ -286,21 +322,21 @@
    "published": "2026-12-02T08:00Z"
   },
   {
+   "id": "1757fefc42e0",
+   "cat": "lake-nona",
+   "title": "Darren White, Lake Nona , Defensive Lineman",
+   "source": "247Sports",
+   "source_site": "https://247sports.com",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZWm5RZkhFdnl3WGhidkxjM1lnQVd4OUpHZWpLd3A4ZFI2VWZ3N2ppcVpBSk5Sc2UxaUp1S0RKNjdUbFRwUkdTZHFCdnZtNEpud29nVHdSTFZhSmZJQUZwWA?oc=5",
+   "published": "2026-12-02T08:00Z"
+  },
+  {
    "id": "a36ebc4d2c7e",
    "cat": "lake-nona",
    "title": "Charles Woodson Jr., Lake Nona , Safety",
    "source": "247Sports",
    "source_site": "https://247sports.com",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Kd01kdmttUU1fREVOdnJMMi1NVEdKdURTcHVBU3djZGIxRlhneXRBNTBZZHJtWUhBVUxWTThqRjJMejhQY1Z4Q0g5SkNKMV9PcHZzMldhWHRyejNDNmtwTGV1bXlQNllf?oc=5",
-   "published": "2026-12-02T08:00Z"
-  },
-  {
-   "id": "33056198e6b6",
-   "cat": "lake-nona",
-   "title": "Darren White, Lake Nona , Defensive Lineman",
-   "source": "247Sports",
-   "source_site": "https://247sports.com",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MYnFmejJVTkgyQk4yT2poam8zTmFJdGVJaDZiS2wyUFFxaU1OVWpGNVJ0RnlHZzBQZnBUOWppU1N3MDBXZEFNTjJaU2VHUktfdFVyRThrdU1ZUm43YUc0TktLSVdrb2V2UmNhVzBrRGVLbVdfVnVqT01R?oc=5",
    "published": "2026-12-02T08:00Z"
   },
   {
@@ -320,15 +356,6 @@
    "source_site": "https://talksport.com",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM3cyYmlMa3FvUzkyTHpTdHVzOGdRZ0IxVWRjS3A1N2JGN0Y1NWI4WkJtVGpCWTJURnV1MVpQbVN4bDF4RmhDdndjX1lBcFY2bHZwN0JrVy1oemo2b0lmZTExNjBaTjF6YVNqbFVrd0hEVzNuUkktSEhweU15bF9aMWVTTW1IQnZKZEFkQ1FZa3ZLNkx4M05WWlVwcWRIcmpORVdRdFlZR2w5QmtQYzdnbHNDQmxsUm1NZk5mMmRLbVBzN3M?oc=5",
    "published": "2026-12-01T17:08Z"
-  },
-  {
-   "id": "3ebb8ebfaf08",
-   "cat": "dining",
-   "title": "Company behind Wolfgang Puck's closed Disney Springs restaurant files for bankruptcy",
-   "source": "The Business Journals",
-   "source_site": "https://www.bizjournals.com",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQjVtS2xITklESzJFOUgwS01QR01sOUNENXl1MUJSd2Z6bDJiSUlTMHFZbWhiX0hCUG1sSThBUG1oZ1Z4WnhRb1RpNmI2cWp4UEFFRWJhdTVtZlM5amZDcWFmU0dTdDJCSHZRLVlKYkg5dndud3ZUTk1PM00xQTMxQVB5UmdEb3RYNUw2aHdLZTNFUDZGWHBodnZWbWxSWjFUSlh5UlF3?oc=5",
-   "published": "2026-12-01T17:01Z"
   },
   {
    "id": "83c2315673bb",
@@ -412,24 +439,6 @@
    "published": "2026-11-29T18:59Z"
   },
   {
-   "id": "81f14e1b6a76",
-   "cat": "mco",
-   "title": "Travelers Say MCO Moving Smoothly Despite Busy Thanksgiving",
-   "source": "WKMG",
-   "source_site": "https://www.clickorlando.com",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOV9QWER0dTF5aTdEeW56bjhGcEtyS3JLRS1zVDNBMXVQelRWXzJWY3huQ1NKcUt1eXBPejNmSTN2VTNObHZrQi1raDNaVWVHWTZ6a0Itb24zbXlEUGVZdTVXTFhLbkN2VXlQNThKRUg2c08xcHVFa3RwWm5jRGNvT2J1VG9JUGsyc0UxamQ2bmc4Nm96MmhUc29qNnNNdTJEMkM1SW4tem9EOEVlc0RWNQ?oc=5",
-   "published": "2026-11-29T18:58Z"
-  },
-  {
-   "id": "2a3cdc78e289",
-   "cat": "mco",
-   "title": "Post-Thanksgiving travel rush at Orlando International Airport",
-   "source": "FOX 35 Orlando",
-   "source_site": "https://www.fox35orlando.com",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFWjVvX0ttdVplVkJ1UUlVUmhoYlRmbUhnRXRYRVdGRUd5SVpFbVlFSUw1UFhwenJqMWZWcENWZGN1VHN4eEcyZ0NKVG53ZnJuVnpzODFaXy1HaFMzYXQ2M2JxM2h5UdIBa0FVX3lxTE0xdTNkYnEwcTVlUk80dDJuRHpSdkdUdlJiRnpHSEVybzNhN1JKNFlMdnNHQkI3VXBLcVRGNTU3TVgyanp0aXZqbExxTF93OWZfd202Vk9VNzhLZHlyOEdpbXNzY2Jmc3AzX3dn?oc=5",
-   "published": "2026-11-29T13:29Z"
-  },
-  {
    "id": "1958091ec238",
    "cat": "lake-nona",
    "title": "In 1997, Lou Holtz paid $254,000 for his home at Orlando's Lake Nona Golf & Country Club; in 2021, he sold it for $4 million",
@@ -437,6 +446,15 @@
    "source_site": "https://www.yahoo.com",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZmdIS2Q2dUlRbWIzTjB0UFM0T3VmTlNWY04zOFpCV0lSbEROS184ejFZcXpVN3JKR1QyRUZaQnpaa25uYWdSUTg4X0xWUC1iRXl6cFJkZ3U0NUhSajhQYnpFUVE2c2NRWnN3SkpEZE1QdGZ3cUh1dmdZZ09mREhaMWNNaXRhUQ?oc=5",
    "published": "2026-11-28T23:31Z"
+  },
+  {
+   "id": "4f7f0ff84117",
+   "cat": "hospitality",
+   "title": "Hopper’s Dec. 1 Orlando Hotel Deal Tops Out at $120",
+   "source": "https://deeparrival.com/",
+   "source_site": "https://deeparrival.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdmdiT2tOOVdVVjZGQV9oM2tkOGI4TV81QWRWOUtKWi03OXdlTHlWMncxbWh2eWc2S2F6a0M5NDJNc1lFelkxOUlPa3poZ3E2aHdqQUFINHZHUnlSSHplcXRqMi1qOWhDNm5iRVRKUlhzdDJHVEhsc04wdGdXRnItcm9uTXY0ZzdVRXQwOWRudkFkaV92V1U0V0lB?oc=5",
+   "published": "2026-11-28T18:44Z"
   },
   {
    "id": "e56115c9d4d1",
@@ -536,24 +554,6 @@
    "source_site": "https://www.visitorlando.com",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQQ0hXeG5DUDlfSDZyUGhENzl4QVJjR0ZNM1RON3o2RjJ4SXlUa1ptRjRYQU1OTnJOdkl6QV96NFk1TF9nMFlOc3VRTU0zWU1VZ1FIUm5QM1ZER0Z3Y2R2RWt4X1htUV94UEJUbEhMYXBUWGp2ODhGTjVUUHA?oc=5",
    "published": "2026-11-23T08:00Z"
-  },
-  {
-   "id": "61f7df8cd7e4",
-   "cat": "development",
-   "title": "Orlando-area developer's related entities file for bankruptcy after $323M judgment",
-   "source": "The Business Journals",
-   "source_site": "https://www.bizjournals.com",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRk5heWRJeEswR3pod2FLOEZEU25JN3RQalpqcmI4QjB1VmdPVlFYcXpEclFseGhNQzdvMC1CWGgxWEJDaTJlY3FMU1FGWUtGLTltZm9PdThveGczT0VmaGhtSHQ5ZHo4NHFock1mb2N1MnpZZWhfSWdaVmlXZEV2cXk5NHUxQk1feW9WTlR4QzRRVjIyVUE?oc=5",
-   "published": "2026-11-22T08:00Z"
-  },
-  {
-   "id": "634b3807c3db",
-   "cat": "orlando",
-   "title": "Film Commission to Promote Filming Locations, Tourism in Kissimmee",
-   "source": "West Orlando News",
-   "source_site": "https://westorlandonews.com",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUmdJcjBXeENCVS00djFZTkZFX0NMQmtmbVRKc1N2cENMOGRnTmdmb2NNQTZzQmtlNXl0SE9jRm9vQ2k2b3BRZ19rXzByNnVfSVdpTEVONjFIZmlZaU8zS1o5Q3FYMldSOGdzQm1aVU9LLWlzR0Q0c1psUmh5UFR5RmNoUDlTZ1RZT1FIeWlFNGJ6c3M?oc=5",
-   "published": "2026-11-22T08:00Z"
   }
  ]
 }
