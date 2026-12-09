@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T18:16Z",
+ "generated": "2026-12-09T03:47Z",
  "max_age_days": 21,
  "source": "Google News RSS search feeds (news.google.com/rss), one query per category; headlines and links are the publishers' own.",
  "categories": [
@@ -52,6 +52,78 @@
  "errors": [],
  "items": [
   {
+   "id": "89f86897f3ef",
+   "cat": "dining",
+   "title": "Orlando Chinese restaurant closes 7th time this year over health issues",
+   "source": "WKMG",
+   "source_site": "https://www.clickorlando.com",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa2VUOUdtTV96VjdnbW9ad21OckZ5N1NtNnNpU3UxMmpkTFY4SENjWF9xY3hnMWJxQWg4VE9xMkJobmV1ZzFmZkJDSlpkamRsbEFNc25ycXlER1pONXB1ekY1M1RVaWhhcHBCM2Z1YktDMkNEMTVqdXpsR0tKX09qYWhWSHRzUFpTcDJjMHZGdWx1ek9qdjlNRUVuZkJJS0M5T3lCRlpEc2FVZURzSFpTRWpmTGM1WG9Na3ZsWElfVlY?oc=5",
+   "published": "2026-12-09T02:35Z"
+  },
+  {
+   "id": "ca724edbd877",
+   "cat": "theme-parks",
+   "title": "5 things to know about Holidays at Universal Orlando Resort",
+   "source": "Spectrum News 13",
+   "source_site": "https://mynews13.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWtWYU4zQk12R1lJRnBsclViNTA5SE04QVRRdlJQZ2wxUktCUmttVHdTTHRKWjFfa3BmQVo3MjFqd2txMDZXVXNHY2d3MmdXMFh0U3Y2N1hMNnhEMGVoT0x5TXdhX1ZuRnpLb20tR2lKZzltcmNLRHJ4Mk9WQzhPbUJmTEJOSzJQVjd2dmxhel9HYXZEeFdsNE13WnlsY2VNY1BtdUR4M1ZHeTg?oc=5",
+   "published": "2026-12-09T01:26Z"
+  },
+  {
+   "id": "08db467b9443",
+   "cat": "theme-parks",
+   "title": "12 Disney World Restaurants We Avoid, Including Tony's, Le Cellier, Chef Mickey's & Fan-Favorites",
+   "source": "Disney Tourist Blog",
+   "source_site": "https://www.disneytouristblog.com",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZlNmWHh6YmZEQWRpRmJZNnI5aEF0cXZnQkp1WWV5bGFzeWQ2bERxdkhFdzY2MF9Bd2tmVHNPN3pKQTZoTzg2bGJxR1JyT2VzaFQzU1UtZ0dpMDh1OFNoeElQMVlaYjBfTy1mZFFwQUM5X1FFX0tkVWdrTVRob2VkcUNwRC0?oc=5",
+   "published": "2026-12-09T00:23Z"
+  },
+  {
+   "id": "32b9a1791030",
+   "cat": "hospitality",
+   "title": "Universal Orlando Resort Closures This Week: Monsters Unchained, Volcano Bay, and More",
+   "source": "disneydining.com",
+   "source_site": "https://www.disneydining.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZXRqbUZkWk5WeXhKRWlUd0RXLUhyR0hmN2xpYWtvOGpCc3ZWWXJWSjVDTlFKeG1iWHVBUUdiSm5xWEdSZjltU2ZJUlQ5YUZJbF9UX0hwMjVxSFdLeVoyNHo2MXZpN3paRlhVeXhSSVZqVDJpRnpaMl8tZGlLNnUyM0djSTlMR2tJbkRVdkx0VGlUVU4yeWpEVnJlZzdaeV83MDBDS0pCWlNYQkhKX1JZcTEtaXg0RnhW?oc=5",
+   "published": "2026-12-08T20:42Z"
+  },
+  {
+   "id": "f768fe50bb0a",
+   "cat": "theme-parks",
+   "title": "Men in Black Adds Face Unlock to Its Universal Orlando Lockers",
+   "source": "deeparrival.com",
+   "source_site": "https://deeparrival.com",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTk9MbWtRNmFVb19SdkRLeGREWmg1eGh6UFRKaXZLVXM1QTBRMll6X3UwU0JoOHU4UHZ6cTltcE84MGJtVkY4Tm9UNXIxSDhZMkU3S2dNN3dQOGNnRkxOQ3lGX1FBVXIxS21PWjI5bWpxaV8yN3lZUFVPcDVUZ3BhWFltRTd6cl81QzgycA?oc=5",
+   "published": "2026-12-08T20:25Z"
+  },
+  {
+   "id": "902fca065c92",
+   "cat": "theme-parks",
+   "title": "DFB Video: The BEST Universal Orlando Hotels in 2027 (and Which to AVOID)",
+   "source": "Disney Food Blog",
+   "source_site": "https://www.disneyfoodblog.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcENORjF3UFZtWGExNENiVFQ4bHltX2lUZGlRVnBNYjFBSFhOQmdXUHFWNUVKelRMT1JhTlB3Vjd3TS1mdjhVN0hRaHFWVFJuNTUzcTlkS3pGQjcxMzNxSUxhOVh5YUQ0RVFweUE3a1ZCT21aOE5rNm5MeFhvLWowYlBoNTlBX1F1ZWsyVHd5NGxoUDRWdXkxLWZ3cS1sVmJMSWY0U1hmajdxQWc5dThrc2RSOA?oc=5",
+   "published": "2026-12-08T19:50Z"
+  },
+  {
+   "id": "0c99962cd163",
+   "cat": "theme-parks",
+   "title": "Must-Try New Drinks & Dishes at Disney Springs",
+   "source": "The DIS",
+   "source_site": "https://www.wdwinfo.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQllVT19FZFVzWVRBb0FOd3JONENBbmV4WVdkaWR5clk0OGpOMDRNTEs5SllXYl9fNV91MEZZWjNOUVBqSGZNa0Z6enZrME9ucnJTaWFjNUFXWUdvRU01V3JwT0VFY1hnUkxnLXVSV0MydklHTGVPOVhsVlJFYmdBbE1YSE54MWZLUjhzXzBMcC1qMFgwcEZqZVM2WGFSSHhoMUwtVA?oc=5",
+   "published": "2026-12-08T19:14Z"
+  },
+  {
+   "id": "b2124dd282e1",
+   "cat": "theme-parks",
+   "title": "AllEars TV: Why Should Disney Fans Care About the Epic Universe Pass?",
+   "source": "AllEars.Net",
+   "source_site": "https://allears.net",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNnJQRUJTVUd0OXhvNVFVUzhtbFFEZHBoMmgza1E4ekdVUmdLcnRxRXhad3RVUVhZMy1rT3FfaXItTXlDUlVPajlyOXJSR2ZpcE82Y2NJMnkteVdOWlVCY0xUWWRlX01VeVNrbzI5UkRidzNTTVpVaWpLdG4yakt3NHgxRUt2T1VwdDBBVkRCUVF2Q1ZXNEl2dnlLQ1Z5RHBn?oc=5",
+   "published": "2026-12-08T18:33Z"
+  },
+  {
    "id": "574c06429386",
    "cat": "theme-parks",
    "title": "runDisney 2026-27 Season Includes Walt Disney World Marathon & 4 Race Weekends",
@@ -88,15 +160,6 @@
    "published": "2026-12-08T14:51Z"
   },
   {
-   "id": "32b9a1791030",
-   "cat": "hospitality",
-   "title": "Universal Orlando Resort Closures This Week: Monsters Unchained, Volcano Bay, and More",
-   "source": "www.disneydining.com",
-   "source_site": "https://www.disneydining.com",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZXRqbUZkWk5WeXhKRWlUd0RXLUhyR0hmN2xpYWtvOGpCc3ZWWXJWSjVDTlFKeG1iWHVBUUdiSm5xWEdSZjltU2ZJUlQ5YUZJbF9UX0hwMjVxSFdLeVoyNHo2MXZpN3paRlhVeXhSSVZqVDJpRnpaMl8tZGlLNnUyM0djSTlMR2tJbkRVdkx0VGlUVU4yeWpEVnJlZzdaeV83MDBDS0pCWlNYQkhKX1JZcTEtaXg0RnhW?oc=5",
-   "published": "2026-12-08T13:54Z"
-  },
-  {
    "id": "d60252250cdd",
    "cat": "mco",
    "title": "Frontier flights to Colombia among several new routes at Orlando International Airport",
@@ -104,24 +167,6 @@
    "source_site": "https://www.orlando-news.com",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU1hFTnNZeUFkb2pLTVB4dEhSQ1pmZmhNYmM3OS1tYXpQSVRCTUpMRkMyQ1ZBenBLeWpmOWtpV0h4UlV4X2tfcGdHbjcxUXV5TGEwR0VJZVhRdm01cHV1Z21rY1k3ZnRmS0RQR2JPc1lMTlVaaVA3TDhFTV9vQ25LZzhXSC1KVDFiZU9oam43eFlySDIxbUhNZzhsT3BEbWR6bDYtRk9sZm9mY2RLZXl4M0FaSzZjZUhTempBaVp0MWRaOFMzMUE?oc=5",
    "published": "2026-12-08T12:55Z"
-  },
-  {
-   "id": "38d910c8ad04",
-   "cat": "theme-parks",
-   "title": "Universal Orlando adds facial verification to Men in Black ride lockers",
-   "source": "Kiosk Marketplace",
-   "source_site": "https://www.kioskmarketplace.com",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUEVoVU9zUXZsekhMOFNTbFk3YnlUSVFCZTZET3F2Vk1pZEQxMldoQWNmQjNDdzNxeW16eDdkSjN3anFkZl9EbjFxVU5CdDlQV1RqdVotaVN1TFRKeTBHb3NPZlhHek9JZUo2NFM5T2NocWk5VGhhWWpGampVSHJnbXl3SThXdktkeTVVWXRmTVRta0FLa0ZrdDlrMGhsa3dQVlRQWEVtRVpiNnh6cTY0?oc=5",
-   "published": "2026-12-08T11:15Z"
-  },
-  {
-   "id": "3140a29985d4",
-   "cat": "theme-parks",
-   "title": "Epic Universe’s Monsters Unchained ride closes Dec. 11 to 16",
-   "source": "IMDb",
-   "source_site": "https://www.imdb.com",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81c08zQ1U4bGlpMl9TdUhHbDdydzVPSmVYMUZ6dXh1LW43NzB2SnBuS28yaVNmcVBOeWphMFpUUG5yYWYybXF3V2hselhTMWRvb21vOW9wZG5ILXFEZ3FLQXo1ckhpWGc?oc=5",
-   "published": "2026-12-08T10:04Z"
   },
   {
    "id": "4fb9401dbc4d",
@@ -140,42 +185,6 @@
    "source_site": "https://deeparrival.com",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWxkZjFaUUdQQ1lGcXZTdGZMMTRocExxdF9DVmNjY19JV0FrRlN6dzMxdU1YWUV4V0d1VWpfQ1pyT1QzOVhFa0lEV0xxbDB0b1ZOUGhUYlB6UGJkNXhhbW1abG9Ub19ObmozS1hReFpLU1pVczZYRFUwdVpxUUROZURPN1FDUFE?oc=5",
    "published": "2026-12-08T02:51Z"
-  },
-  {
-   "id": "d9ed6c5313eb",
-   "cat": "theme-parks",
-   "title": "Walt Disney World's Hilton Orlando Buena Vista Palace Holiday Events Include a Disco-Themed New Year's Eve Party",
-   "source": "LaughingPlace.com",
-   "source_site": "https://www.laughingplace.com",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNamd6STVVbUNncGdoOFZCRmVmaFBLMTZZV0RNUHh3M0VabHY4bFhwWm4wUVFHell1aWh1R1h6Y1Q2MnFhcEdqWTMxdzZpWHIzd1ZzMkFOSWxYVWlyblREdWtwSkE3YkJEcVVldUF5aGhBUGVzLTVYYjU0TEVkZ2NBVnNULS1CSmIwQTZZMm1SLXdNdmhBNU91T25iTDNoak0?oc=5",
-   "published": "2026-12-08T00:29Z"
-  },
-  {
-   "id": "9ccd0664476d",
-   "cat": "theme-parks",
-   "title": "Festive Holiday Drinks & Souvenir Cups at House of Blues in Disney Springs",
-   "source": "The DIS",
-   "source_site": "https://www.wdwinfo.com",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdEdobnpYSEZfb3UyNTRPNnVzVzUyeDFQY1NTUkZPT0Fndllkblh6WHpRVC1FQkJQXzgwRFBDUGJSZ3lpT0JIS1JkZ2RYSUpLb0Q3VlNSVzRjSU9JbUFsX0ZUNzhWVjUxYS00ZUdIb2Z6b21kcW96QUdGVU5xSXZ2cnNwcmlxZVZ6ejVCVERzTEFvZktLQU1yU2pZLV9EZ3h6RnNyaHR1Q1R4YmlLbmNF?oc=5",
-   "published": "2026-12-08T00:08Z"
-  },
-  {
-   "id": "9feb3baab580",
-   "cat": "theme-parks",
-   "title": "Rhino Keeper at Walt Disney World Reveals Her Favorite Yet ‘Weird’ Part of the Job (Exclusive)",
-   "source": "People.com",
-   "source_site": "https://people.com",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNnl6S1NMRXNTQXRDVWtQSHJhcW1pNWJ6VVRKRVFqNGZxZ2FkMkJSZkJjUUtfS1FoTUlZVXZCWVhJNHpQUVZWWlM2SlZNcjF3LWxLM3JJbHo4YllJWXZNUC0zazFzR2dEYW5HSC1vLTVHVXBCSWszN3RZZTV3czdyTnNXb1dac3lNU1FPWGJwczNqSHdPaW1VOHBBLUFkbF95b1ZFVTROcjlDWmZaN25iN1RJMlZQdkpfR0E?oc=5",
-   "published": "2026-12-08T00:00Z"
-  },
-  {
-   "id": "c1717c6df961",
-   "cat": "theme-parks",
-   "title": "Where To Meet Santa At Disney Springs And EPCOT, And Where To Eat Nearby",
-   "source": "World Of Walt",
-   "source_site": "https://worldofwalt.com",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTG1XdjZQaTZpTktRZnZHTDJNdnpjeXRLMnBvcFZ2eGtVY1F1dHVGOTZJZ2pGY094d3hPUFJsYjVFOGwxMkRvbThuWWE2U1gxNjlUVEtVY0NHdDJjUGNWUEk0ckRWVEczX0lCOGNyTDN1OExxQVVPZENSNE94SEg2RTdMZUp5anFYQUtrcExyNEM?oc=5",
-   "published": "2026-12-07T23:23Z"
   },
   {
    "id": "9f2f91cff568",
@@ -358,8 +367,17 @@
    "published": "2026-12-04T01:45Z"
   },
   {
+   "id": "2fc55e0b01e6",
+   "cat": "mco",
+   "title": "Orlando International Airport Remains a Point-to-Point Leisure Market Rather Than a Major US Airline Hub",
+   "source": "Avi-Go",
+   "source_site": "https://avi-go.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lRmpyVlJQT1RtWWJWT1NmNGM3WW5SOS1iUTVkaGEtZzVvQUJpajMwZEJxZmhvRkV1cWRSZ0h5Q2NGa24tbEVySjdPVHFKSWtsVkdYb0JvdFNnbHJtbWlUaFRfUDVDMnd5YWtFQlRmZkhuYm8?oc=5",
+   "published": "2026-12-03T22:48Z"
+  },
+  {
    "id": "7f1bcfb5fcf9",
-   "cat": "orlando",
+   "cat": "hospitality",
    "title": "Orlando’s Tourism Boom Is Creating New Opportunities for Online Entertainment",
    "source": "Orlando Magazine",
    "source_site": "https://www.orlandomagazine.com",
@@ -392,15 +410,6 @@
    "source_site": "https://www.bizjournals.com",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMmFzR3FFdXYxeFhwVDBMNlBzalpKVi1fNmUtS1g4M2xSeHdkeU1yUElaakFYNGJzMWdoVUN1ZW5HeU5adVBSM1BpQTZWZ3FWTkJydmJTRkhjTDVXRDBfVjlpWWlIUXVTUEVHRXktbWRUZ3VaRFNodW1qaGV5U21palR6bC16Vm40c3NFbndCSS1yVC03VXpPV0dBSHd4R2VvODBpbGdoUQ?oc=5",
    "published": "2026-12-02T15:00Z"
-  },
-  {
-   "id": "e1e522e2dbe0",
-   "cat": "mco",
-   "title": "The Orlando International Airport (MCO) Guide",
-   "source": "NerdWallet",
-   "source_site": "https://www.nerdwallet.com",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IN3ZpOE5kdkNpNk1JbG1wWHVJSVZrWV91S1JyamtqVFJZQnVfV3MxWEoweUs0NEpCTTg2dlJvSVJ6YlFCMWZrSmJSQ0xPTVRLazlWVnJCRHJMSk9tNjk3Q1U2bTlXeHJYdi1B?oc=5",
-   "published": "2026-12-02T08:00Z"
   },
   {
    "id": "1757fefc42e0",
@@ -536,15 +545,6 @@
    "source_site": "https://www.fox35orlando.com",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTklmWDNNb2w3OHM5eDFDSG9SYjZjNWRvOWJ0ZURXYWRxSHpaaXc2cmFlMzRlUTg4b1JpVWhVbnBZNzdrSVA2QWpVakNaaHBUUEltNVNrT1JHWTBtSUpNM0lEMjJoRW9aWUU1OWRoZGtCQnhQdVFaWUVvNnZQallUS0xSZTVPcXplVnBwdnZCT2VLX2JmcXJleXRacm0?oc=5",
    "published": "2026-11-25T08:00Z"
-  },
-  {
-   "id": "8a89d734b79f",
-   "cat": "development",
-   "title": "Remembering Trevor Hall Jr., a giant of Central Florida real estate",
-   "source": "The Business Journals",
-   "source_site": "https://www.bizjournals.com",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSDdZRFU5Y25UOWxacmlCTGI0d2JPRlBvT1pFMU82VURpZlhNNnBoVWM0SklySEdLQURIV2d2UmtDamV6cDRFZVRMd0FWbW4ydXh5VTQ3S3AxMkJ5RjF2dV9CRVNZWFJuc01mYmVHd0V1VFVJZU53eFo5V0dGdFdLNmNNSWNIcFFzVmVsR09uX1lfWk9EWlE3ODItbFJxSVpuem1aRzRpVQ?oc=5",
-   "published": "2026-11-24T21:53Z"
   }
  ]
 }
