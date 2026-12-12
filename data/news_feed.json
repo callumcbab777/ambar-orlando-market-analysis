@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T05:50Z",
+ "generated": "2026-12-12T22:04Z",
  "max_age_days": 21,
  "source": "Google News RSS search feeds (news.google.com/rss), one query per category; headlines and links are the publishers' own.",
  "categories": [
@@ -52,22 +52,112 @@
  "errors": [],
  "items": [
   {
-   "id": "934bfea11081",
-   "cat": "theme-parks",
-   "title": "Disney Springs Christmas Tree Stroll adds a Hallmark tree for 2026",
-   "source": "IMDb",
-   "source_site": "https://www.imdb.com",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42NDJwRVBHNkZxWndCaEJ1b1laa2hKckc0Nl9lNEdPamd4cFpIMEpxZG5WZ0F3aVU5bG9McGJZWW5BNFViRXVkbjJfR2hPci1TZTJveDYyZHNZS3dUWFNaMlIyeXNiUDQ?oc=5",
-   "published": "2026-12-12T04:07Z"
+   "id": "035a5939835c",
+   "cat": "mco",
+   "title": "Orlando International Airport Renovates Its West Food Court",
+   "source": "deeparrival.com",
+   "source_site": "https://deeparrival.com",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa0RIXzViTWFtQVkyX1Ric09ZVFk1MXRMT19DZ0NLOVlreTJSVmljZnFJVHF0VGtSQ0ZYLXo5T1FFNkRtQ3U1WTNYQ05XVTl5N1NpMGJiS3hzbkphLU5FazUyMXZZdnRYMFJXUTUwRnMybVhrMGdjZE9hdUhGT2VPa0RsVFFqRmZxdjltRWNjTQ?oc=5",
+   "published": "2026-12-12T21:08Z"
   },
   {
-   "id": "33a78d3e4992",
+   "id": "30ace72bb2e7",
+   "cat": "events",
+   "title": "VCU Faces Florida Atlantic at Kia Center in Orlando",
+   "source": "bsinews.id",
+   "source_site": "https://bsinews.id",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HVmdaMDdQc0dDRjVscmhsTWlRcXNGdElzN3AtcFAtZ091djdlTm1ZUklaa19OeFJ3dTJXMEpVNko1V3huUzVsUVdMRklOMFdUcWlTNE1WMEh3WjJNNkRr?oc=5",
+   "published": "2026-12-12T20:22Z"
+  },
+  {
+   "id": "fe9874bb9e89",
    "cat": "theme-parks",
-   "title": "Universal Orlando Update: Hollywood Drift Testing Prep, Mythos Demolition, & New Ride Construction",
-   "source": "Orlando ParkStop",
-   "source_site": "https://orlandoparkstop.com",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWi1IZzdId3o5Ui1NTFFEbjhyMnBydTNRcDBZNURVYXJ2Z2pzMk5OMkRYRWdoN3lncUpaT0JPc0dXcHZEX0RUOElkZGRFdndSYWFxQ3NjMXNyLWtPMWFaaG1QQ05qZjBnbW10Y0VreGFadUtwT2lzZ3FVVW9yOHppUnByWVFoMDNFMzZfVGFvR1U3SjB3MFhqT0RVbEFqVFR4b01VbEtFT3Nyd0ptdmFMcDNyWWVUOEhxSC1zVlNILTVIWnZtQWh6NXVLSm1SOFppRl8zZlFVb1h3S0U?oc=5",
-   "published": "2026-12-12T03:29Z"
+   "title": "December Monsters Unchained Closure Canceled at Epic Universe",
+   "source": "BlogMickey.com",
+   "source_site": "https://blogmickey.com",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ2xuLW45azUycWVneFlFdmxheGVGelZHOHAwUnVEcHA3X2FNYlNfQ3FOWjRQaUJVeU1iaWROTXNMemN0YnZTSWozX0M3d1ZhWE55UGJCMEVXVzlEYWxPc2lCd21jM3JvYnhWY3NXYWROVUdEVmlubVMxR1JRZmpVeFNtYzJ1U1pwTFV0MlZhU2pYVnI2ajdTRg?oc=5",
+   "published": "2026-12-12T20:20Z"
+  },
+  {
+   "id": "8d9ea4835b48",
+   "cat": "theme-parks",
+   "title": "Tiana's Bayou Adventure Reopens Ahead of Schedule After Refurbishment at Walt Disney World",
+   "source": "WDW News Today",
+   "source_site": "https://wdwnt.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONlpZUGp2Rm1JTDljamhFb3Z6d0VHVHU0NHhMbS1SdndJZm9BV0M1WEpzWkF2a0d4TVJmVHZRcFJ2LUNoNFliTFhidFJJVV9sVHF1ZDRKQW42VkVyX19JOGZuNmVtX1JfVndBUWF5UFJPaFZtUHhJbmo1NUdZRGY5Z3ZVZXZxMzVldGhqakFuZGNZZFlqWGUyeVRTdmQzdmppWmNWTW1wYjRwdGhTV0JtNXhCV0J1Mnc?oc=5",
+   "published": "2026-12-12T19:31Z"
+  },
+  {
+   "id": "02ee37863e05",
+   "cat": "theme-parks",
+   "title": "Last Call, Florida Residents: Universal's $85 a Day Epic Universe Ticket Ends December 23",
+   "source": "The Main Street Mouse",
+   "source_site": "https://themainstreetmouse.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ3hnTlhpa0NXV2NhOWV0b3FuTTFJVXZPS2NmcVFrMnRoTTBHbWxLZ01HcjQ4WXlVUHZJaEk5d0lXc1ZZeklRSUVmNEUtRGRFWEhBM2lvd0RMQU5Ya1dodDdZRHJ5dXlER3N5aHlxQk5paTZJdUY1bmNvQXk0b195blU2Y0NJMXZuRndudGZXWFZySWhzREtZUjdVX0FzYlBpMzB0ak1YaXc4VkZ0eHM2TQ?oc=5",
+   "published": "2026-12-12T19:31Z"
+  },
+  {
+   "id": "45f6dc72b7df",
+   "cat": "theme-parks",
+   "title": "Universal Orlando Resort will host 2027 New Year’s Eve celebrations",
+   "source": "WFTV",
+   "source_site": "https://www.wftv.com",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOUdVUlFSWFRELVdxT1N3TUNsdE85VzdiRjFIZDREZmpnVXFhdTA1Ui1zWjdGaXBQcjZnN0RQU0U3clZzREJCU0xXeWY2OTY4RHVrMGVZdUNGUTVCS0VZenRNS0JlMWY2MlQyUVkteWNtLWc1T2h2TEpUVU5iRVUzQ1R1a3V1T1lWYkRNOXFoVnlnRk9nRjEyalkyWGJEeXd2MGcyeXhPaGhqY05PSDB3UjFuaDdxUVBLd2VtUldIVjl0UnEy0gHYAUFVX3lxTFBqS19DVnNBdjVpOG4yTGFVTjdhS2M0VklUa1lQOFdGUlhGNDYyUU8zcHhBUmZrYUpSZy1NNnBQcXRnckRkU2VkQ1pWTDI0Q0ctdEM2NXhPSm5yRTlCamJ0T0x0cHpBbVl0NWtyNG1kYjdKZkxoU3BoRnJKSm9DVFQ5UnpRRGpNLXVPRjM0Vm9EaFdFdDVYckJxU3JsdzhDdlViTlUyT3NlZFVoOEFUSzhqMTJkeGtLVDJUOFhjYzdlRkZPY1BlMmRSNlU4N2U1RGVtQzgyQ3V1bQ?oc=5",
+   "published": "2026-12-12T18:55Z"
+  },
+  {
+   "id": "f3dd742d341b",
+   "cat": "theme-parks",
+   "title": "All Four Walt Disney World Parks Fully Booked for Annual Passholders for Second Consecutive Day",
+   "source": "WDW News Today",
+   "source_site": "https://wdwnt.com",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVHk2RTd3bUtWdThnWkI3MzN3MXdLSjMzUXBFdXdKaGREWVVUY1lTeko4OWdyRmtuQ0lXQ1hQQUxPWmsxenZ3bWJWb3VCZjl4RXJ4eWpFQzNlYVhaZUtGRzFNTmpVVlZETk1Jb0xLQXgyVXp5c0dBdzdJRExNaE9sOEp1anJhODNIWVkyTFRiaFk2Z2pWVDRHN0NxZFdOV3ByMmxWdXByeWk5dDdmTUdZZHI3Qmkwd19vMVJqYmVfcw?oc=5",
+   "published": "2026-12-12T17:00Z"
+  },
+  {
+   "id": "b2d49d93442b",
+   "cat": "theme-parks",
+   "title": "The Most Underutilized Spaces in Walt Disney World",
+   "source": "The DIS",
+   "source_site": "https://www.wdwinfo.com",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNkRmZm5lVG5VWS1KaXlaTkJOT09EMW95Z3FrV1NCWjhHNWJnNDdPeU1UMm43V1R4RVdpNjZCa21sLXpNSUs3T1lFVHV6OGhfOTg3bFVjb2RueVh5SXVVRDVIWThzRFp3M2QteHZNbjNsVkR1M3NES3ZfT0VkR2REVXlYMXJtZmhrOHVQWHYwdXA4UjZGTjk0dg?oc=5",
+   "published": "2026-12-12T15:42Z"
+  },
+  {
+   "id": "58a1feb39d68",
+   "cat": "theme-parks",
+   "title": "Limited-Time Gingerbread PhotoPass Props Now Available at All Four Walt Disney World Theme Parks",
+   "source": "WDW News Today",
+   "source_site": "https://wdwnt.com",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaC0tZE5YMFhTeDBJVElXbDIwOGU3Q1lQNXdDMjFDcVg3NjNaYUtnaUphX2dzb2EtSVFiNXBxRzRja3lLWGhrR082YVZ6RUtmYUdaSjB0Mm5rdkpLTlB5VnZOeUNpS0F6WXFIdVhNeUhDcU5BVmdmUFhrNzZxb0pISlBhMGNNb0V6X29vS3N0T1puLTdsSFFvckg2ekdBQ1hHUUQ0TnZiNlZqYnhrbnpmVmVyQmliejFjd25nSHQ3MXA?oc=5",
+   "published": "2026-12-12T15:15Z"
+  },
+  {
+   "id": "691b36cf0703",
+   "cat": "theme-parks",
+   "title": "Is Universal Orlando’s Harry Potter World Changing? The Truth Behind the Rumors",
+   "source": "AllEars.Net",
+   "source_site": "https://allears.net",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUmJoY1BDX1J4d2NDSUp3T2dKUVJHbXlaNzZxemZnNTc4eW1DalZIMk9CeHpwaTVxczJUSU8tdkhCeXlkWFpQNXVnM2d1cjE4M2NKdXMwVE91RmZUX2tjUEswRXF4U3hMLUJlY21SX2ZnYlk0UUV1X1hxZ3M2cFJkQjJZOUpRSi1VQWx0WWh5NVZQak84WHJlZEoyUTA1YWJ4ZVRqcWxGN0JiRzBCd3c?oc=5",
+   "published": "2026-12-12T15:00Z"
+  },
+  {
+   "id": "4d2ebd17ec72",
+   "cat": "theme-parks",
+   "title": "Heavy Rain, 60+ MPH Wind Gusts, & Possible Tornadoes Forecast for Walt Disney World Next Week",
+   "source": "WDW News Today",
+   "source_site": "https://wdwnt.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVGJ5djQ1N0toV3llV2ZOZHI3M2ZnR3FQUm1mamU1MHN0LXFsb2Ewb2prVkd4ekNwb3hhWU1wRUwwXzJVOHpfYkNabmRaOTc4aHFwbzVmY0JndlJwMFdkNTZ3Y1dsYWlQOFNpOGJfODhMZWlzaHQyZkdWc2tqTnhQU0pfc0QwNTF5TVBCR3pFQjlzTlJDYXlUbEMwVHo1ZV9fdzl5SnRlaWpaMWZLWXE1MVo5dFpEQQ?oc=5",
+   "published": "2026-12-12T14:58Z"
+  },
+  {
+   "id": "a5cb094f5216",
+   "cat": "theme-parks",
+   "title": "Universal Helios Grand Hotel Guest Gives Epic Universe Visitors an Unexpected Show",
+   "source": "WDW News Today",
+   "source_site": "https://wdwnt.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR1V4NlZ5NGpsUDMwRlZObXpqVnVkck1rNnJCWVQzaUdyVTB3VHJBWVlmUmxWc3BmWG9aTS1OSy1zZnBZY0U2NjdUa3F3QlBjdElOcVhpMFAxbHdtc3BYT0RiVVJnczQ3SDVOdWlxX19QUm94RWpIcUs2T29mQ2lmamt1QVVEU3QzRGFYRTZTQ2lrb0hBYXlPUHM4Wk44Wl83VkwxNDYzSy1IQnhlUno1OGI3d1c?oc=5",
+   "published": "2026-12-12T14:36Z"
   },
   {
    "id": "b198819b5537",
@@ -79,17 +169,8 @@
    "published": "2026-12-11T23:10Z"
   },
   {
-   "id": "cb7cf95123c8",
-   "cat": "theme-parks",
-   "title": "Disney's Blizzard Beach Closing Next Week Due to Stormy Walt Disney World Forecast",
-   "source": "WDW News Today",
-   "source_site": "https://wdwnt.com",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZVQ0MFFRdldaZlVoWm02ZVFEa1lIdjg5X0tjeWlYbmpyVEFwaWR1UHpENXlEZGZEZXdkaDNpQkpFNWRtTkJpaUNBWVViMWdwOVJIc2N5MWVGV1FnNzg2SzZfTnNLVDg5N1ptdUVmUDhmZHdMT3BtbHJmU1Y2RDE2RmY5TmtlQ0VSdWpNT0UwVDVqMFUwTVk1Q3NoSmlCUHAyOHhoQV9qOXVGTTk5?oc=5",
-   "published": "2026-12-11T22:00Z"
-  },
-  {
    "id": "757470b19c4c",
-   "cat": "development",
+   "cat": "dining",
    "title": "Winter Park approves West Fairbanks incentives with high bar for developers",
    "source": "GrowthSpotter",
    "source_site": "https://www.growthspotter.com",
@@ -104,24 +185,6 @@
    "source_site": "https://wisevoter.com",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOFlyRW5yVGI1LTRkdUQ4YWxWMHNLbUFDVFI0dFFnMHBRRnFWcUVldy01djZGNW9ZXzlrOU1DVE1ETjdQRk1lbVZUTnFBUUlHdGhvNDlNdTAwMWR2bVhOcjZGc0I1dnduZDlhamI4MDVMd1pPc2tFQ2hZYk9kaG5ISGhXaU9IaHQ0TDNKX0JsemZaUQ?oc=5",
    "published": "2026-12-11T21:01Z"
-  },
-  {
-   "id": "eb6fc7d288c4",
-   "cat": "theme-parks",
-   "title": "Blizzard Beach Closed for 3 Days as Strong Storms Head to Walt Disney World",
-   "source": "wdwmagic",
-   "source_site": "https://www.wdwmagic.com",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSDhxb2dacnFvVkVJclZ6bzJmQzRQS3dkcC1la0liVmlwWDNveWtoSDVDdFVOaVU4cGN1WkVMTDZ4eXNhcjMweHkzYmZqckVlRExpcWw0dnhmdTgwdDNhSV9MWS1zYk1EX1pCZ1RudmZyb3I5QnRqUzBBSUstWHVrVkJjOHNuaUxiOHl1c01manZZdkdmeUJqR3V1c3BMZkViYVd0dlFKR2FSVzlrZkVlb3pyUmtJRmdUaE1jMEVhalBUY3VuZnR4dHRRVzQyN3o3Zkdla2xR?oc=5",
-   "published": "2026-12-11T20:58Z"
-  },
-  {
-   "id": "d24610bd50f7",
-   "cat": "mco",
-   "title": "Brightline Now Offers a $17 Shuttle Add-On to Three Disney World Hotels—Here Is How It Works",
-   "source": "disneydining.com",
-   "source_site": "https://www.disneydining.com",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY1gtUFNPOU1xMlpFYXFwSmNZMHlFTlJCaHBjVWJ2ZWo4dEptdjIycWVwTUM5QWhkeHF3c0RjV2psTXRuMl90dkRZdmx4WVg2YVNFcFctZkFRcHg2cDdleHFacFQ5RUlOVFBuZlpQQk9oeElsZWt4Y0lGZkhxcU1RbU5nRUI4MzhsUUJINjEybXAwaFE0bmFzb3dfbHl0WDN6SlYycGkzbXZUcVVtNHZKd0ZZaWI0dllzNGlocg?oc=5",
-   "published": "2026-12-11T20:42Z"
   },
   {
    "id": "eaab65b5052c",
@@ -148,16 +211,7 @@
    "source": "WESH",
    "source_site": "https://www.wesh.com",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQczMxME1TeFR5dUxCcWxBdk8xU25iWnMxd19aV2diN2lDbzdMaTJXaTF2b3pIQVRHUlVHMHotVzlQQVA1ajA0alZZNzNRdGZmZEl2MnhCSnlDOGtmR2ROSUZHM2tGbUpod1M1aW1EZGVhZnJzUWtNWWpSLUJjdHBidEhwQnFhTm1RN1huNDE0Q2RoXzJydlhNSFZ3T1J3OVdRTEdnQTRzbXkyOE53MmhLTlFn?oc=5",
-   "published": "2026-12-11T20:03Z"
-  },
-  {
-   "id": "0362800f3158",
-   "cat": "theme-parks",
-   "title": "Walt Disney World Annual Passholder Reservations Gone Today, Magic Kingdom & EPCOT Booked for Tomorrow",
-   "source": "WDW News Today",
-   "source_site": "https://wdwnt.com",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTjZ6alJ0RDRoMGp5TGNER0VIN2VOOGo1NGVONjZGREEzd0g3REhkT1YxVTRTSnVKRk1iY09naHN3M3RNMmFKQlgyTlJrS20wcmxGbjVIanVmVTFwZkhtTGlmM2ZEOTF0RjN6bERQS2lOdjJVaExDeXZxZTRsNE9RQ1hBTTBiMTFYUWlNeVJvQ0pzU1FRbnprVHpWNkNwZ24wakRPWWxsdHpFalNYY3plZFhSR3hLWHZrYmZES1R3RjBqaUN0?oc=5",
-   "published": "2026-12-11T19:23Z"
+   "published": "2026-12-11T20:00Z"
   },
   {
    "id": "c946152a431e",
@@ -169,24 +223,6 @@
    "published": "2026-12-11T19:20Z"
   },
   {
-   "id": "a616859ab03e",
-   "cat": "theme-parks",
-   "title": "Walt Disney World Files Permit for Cinderella Castle Work at Magic Kingdom",
-   "source": "WDW News Today",
-   "source_site": "https://wdwnt.com",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcUlIeUUxZzg0QWh5OXdpZWRUekwycVI1X2Uxb2lqZlo5MWt6N1pEUGpnY3FYaE9BeXF4c0VRT1M3bVphMUhYTEw5NzIzZXNWUmlnRWVzcV9fTjlSXzV3Yk1Kc3hxSTN2VGVPRzdncDB5YTJCYzJuLTg5bnBFcTZTZnM5SnZlUFNibEtIVXlTU1pETTdBYzhIa1ZrVVFuRnpJWkww?oc=5",
-   "published": "2026-12-11T19:04Z"
-  },
-  {
-   "id": "26c6d83b09bf",
-   "cat": "theme-parks",
-   "title": "Festive NEW Holiday Sips & Bites to Try at Disney Springs This December",
-   "source": "The DIS",
-   "source_site": "https://www.wdwinfo.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORVBvTG8xVURlRTdnV09aa2dTRDZzaFk0MXJ5UmdPNE1fUVdPYlJxZzBzS3MxUVc3YmNkT3ZjS1RfampfbEVrU1NBbG9haThoaXowTDMyeUhlV2s5TS1pYU9lLUJvYnhNazV3dnRvQl8xUC1PSXFlb2EtNWpaSWFmU1E3UGRXY1hmUjhTYnFjZGllc0g5azI0elRvRks4WHhZSjc5bnlKbjFGSWttdXEyRXRucDlDUQ?oc=5",
-   "published": "2026-12-11T18:53Z"
-  },
-  {
    "id": "29cfb325f8cd",
    "cat": "mco",
    "title": "Orlando International Airport adds new eateries ahead of holiday travel",
@@ -194,24 +230,6 @@
    "source_site": "https://www.wftv.com",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY2tKbThrXzdEVzRoOWUtRVJqalFoVUJ6TDlEQ1NPSkNHVjR5Y2ItMzFIN2VtTVZ5WFZ5akxXSVUtLVQyd05jLUZkSUpJQUtnZjhLNW0xeUdod1BXcl82WmZCRU84Q1pKLVpuTy1rMUFiVUN5V0hTMnpHM0RHQ2xWelNZMUp3QXlfYnBJNmJUb2FqZ0l2SzJfcXM4OWFaLWRPUXNQMXdKSzljaER3Z3JLQjNyWmdjd0ttTThVR19qTUZSc3JnTUcw0gHbAUFVX3lxTFBjVXpUUW1KOWZjbFVZOGhEN0xnNThQT3pvUjNHSWJGNUtSWVlTb2tJWS1wSWRTb2pQb2xTdmtjVW0zd05ySmFVeWNrVVZNVkhQTnE2TENPd1dtajZ0ZHZWWTgweHRYeGhGdXA4M2xXbEwwUjdjYjlRaXJYcVMtb3d5bHRvNUtEbWh3V3o3Y1RNSHVUdnJhakZjVzFZN1hnd1FveWNxQUY2dGJ1U2k0cmJRdDhSTENiN3pjVG9oY1VmLTdVaVdmNWdzNFRVakh0R09zQ0VhSTh2cGxLNA?oc=5",
    "published": "2026-12-11T18:37Z"
-  },
-  {
-   "id": "6f678076230b",
-   "cat": "theme-parks",
-   "title": "Universal Orlando sets New Year’s Eve countdowns in all 3 parks",
-   "source": "IMDb",
-   "source_site": "https://www.imdb.com",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TS0RHT1FKbjh1QUFuakpDQnptMFIwVFNtZ29qSWJaZmdyeldNUVRzNXFhaHZoSHBaMFptdmloRWkyWHBPRWx2WWJMTzFYeTJKQnd5WWZBU2Rxd28tQlkzYjFBeW9kaUk?oc=5",
-   "published": "2026-12-11T17:35Z"
-  },
-  {
-   "id": "cd6f82c5b642",
-   "cat": "theme-parks",
-   "title": "Busy Friday at Walt Disney World: All Four Parks Out of Reservations",
-   "source": "WDWMagic",
-   "source_site": "https://www.wdwmagic.com",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQXNUbjdzUk9GQnBfcWduaG5pc0w5eDdMLXo5NlVocFlRbFdhb2diN1l4X0otMy1pQ2FlRkRGbGlsa19RbHFUQzk1OUxkYXhtMWJ0Q091bjVDb3NaR05rNzJ2bHlYZ0MteTlfazNhREZKb3lXY21nSElUdzZ0eGY1ajl1M080MEQwcXNvS3F5NjdLeUk2RXRUY2RDR2F0UnYzSE9RS2VZWEVGTXBDR3pDa0V3VGZobzBqalpqaEFJRHJ4RWUyajVEdHhCd1FDV2VnWnl2OWtKOXlNdDdWUkthcWxn?oc=5",
-   "published": "2026-12-11T17:29Z"
   },
   {
    "id": "656ee9cf6d9f",
@@ -223,19 +241,10 @@
    "published": "2026-12-11T17:15Z"
   },
   {
-   "id": "eb21cdff3848",
-   "cat": "theme-parks",
-   "title": "Quinta Brunson Surprises Philadelphia Students with Walt Disney World Trip for 'Abbott Elementary' 100th Episode",
-   "source": "WDW News Today",
-   "source_site": "https://wdwnt.com",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQazZ6LWp2N3FzUXlPYnlBLVdERjhjQ2Q2NGJRQzZRdVRhNFJhQXJMR1U1UUM4UzNPREJWc2R2UWRSZlhZSzVnSkVMM3RWX194VW55RzFLMHJHNUpRTm1TSFJZWnZ1dUpDUDB2bUh5cGRPd3BkQjBWV3dOQUxNOE05eUxzN1pyellxYS1MSHJYTjZYaDZENVFiS1UwTjdyZ290VFpNVEpPY2djS0FTSFhaX2V1OV8wU3dvNm5kdlV5WGFac0JFck1RdklfU2xxa1lISXdn?oc=5",
-   "published": "2026-12-11T17:01Z"
-  },
-  {
    "id": "e8918b2a370d",
    "cat": "mco",
    "title": "New Restaurants at Orlando International Airport: 4 Rivers, Otto's High Dive, BrewDog and More",
-   "source": "wdwmagic",
+   "source": "WDWMagic",
    "source_site": "https://www.wdwmagic.com",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeTd1d2RoWmdET2pYMHRtZ2xhU0hrYTY0eWdNempCYXJjNk55cEhZTDdhT2o1aVhoWmZCcVRFSTlTRTZhdW9PRl9NLWg5VmU5dlVubXRqdU9TTjFzWjByN2d3czBFd3JvVnlRX29sbV9KOFpvVXdoY0hZWGpzbWk1clhpVWxYNVNhUHNDS21KOFp5QlVBTkhYS2lQU1phc3VLZUQ0WjlEczR5OTgwWXplZjJlWG9JQVg3a0N2ZkVydE45QUFlcHpxTkh0dFZkZFItVWpXbmpWZmZkUHdXSWk5elR6a0s4N05uVEgyeXd6VFBqdw?oc=5",
    "published": "2026-12-11T16:51Z"
@@ -248,6 +257,15 @@
    "source_site": "https://insidethemagic.net",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ1ctUlNXb3lMeWQ4U0hkWU1ibXM4eHlJRm1wbTlwT3pfLWplMHBNdTVhQjNtQVREUFBLLTlyYXpiZ2FKa0ZxUFh4WG1yb1V4ZjhYb0NsLVJ4UDJYM2R6bjNJQjFkODJzY3hDSkptREV0cmxsOTZGSDRpRzd0a2R5ajJXWnVZdGtyRkFGQkdDZGEzQktiaEd1aC1YNWFlN0VWUEtmNW5OeTRuNEl1bDZqcVF0YmJNcGdzZXlOOVA0dGVfWUps?oc=5",
    "published": "2026-12-11T11:37Z"
+  },
+  {
+   "id": "db4f34c0a536",
+   "cat": "hospitality",
+   "title": "Keyshawn Davis Shoves Andy Cruz in Orlando Hotel Lobby Confrontation",
+   "source": "Wisevoter",
+   "source_site": "https://wisevoter.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS1BhOXFCUDFNQ3RMd2Nja0o1dnN1TnFxM00wYmZBNC1NVTZaRXltOWFjeVdWRDU1NTZJdjlxcVRzczBmMG1kdWJMVy1zWDNaYkFUT2ZMSnBHendldzEtQ25UcmhNOGVHNlp2a3BmRkVodERGTWJjWG9rT2p2V0Jua1ZQR2VjY3ZyZzNYc3ZlN1gzRWRLcEhz?oc=5",
+   "published": "2026-12-11T09:56Z"
   },
   {
    "id": "0db59acd5430",
@@ -277,15 +295,6 @@
    "published": "2026-12-10T20:43Z"
   },
   {
-   "id": "b6b47a5b73c8",
-   "cat": "dining",
-   "title": "New Orlando restaurants: Mangosteen, Little Dutch Bakery, Yami Cafe and more",
-   "source": "Orlando Weekly",
-   "source_site": "https://www.orlandoweekly.com",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTWlYZ293VHhnTnlISG9hVmt5WXpsNGxNZmhzOGxHZkFnaW1uVFFVVi1fM004cW1CRmZNZGVVc1JWTkJ4dWJEZ3FYWC0yUXBEZ1hDWDdUbWxsc1VycTVLNmNqcnVxdTNSZHpwMmxQTDZ4YmVCMzA2Qm5RMjFfQzVqNGZKOUc0TWktZmRuaGVGZm11d2xjX1llelNGVXRjT0JXZnY5NGRCYW05c0RiZjJ2NGY3NTBGM1pqakR6RmFJZ1g?oc=5",
-   "published": "2026-12-10T19:43Z"
-  },
-  {
    "id": "20e65778ce26",
    "cat": "dining",
    "title": "Orlando Indian restaurant fails three consecutive health inspections for roaches",
@@ -304,6 +313,15 @@
    "published": "2026-12-09T23:00Z"
   },
   {
+   "id": "22a6dc8acce1",
+   "cat": "orlando",
+   "title": "VISIT ORLANDO SEES THE SUNNY SIDE: Canadians continue to visit",
+   "source": "Travel Industry Today",
+   "source_site": "https://travelindustrytoday.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaElIWDYtQjRpdFRIbnVsamkwVk94ZlN3ZVJUb1ZWdjE4eTlMVHJHYmVXRHFDZVZnb1JUU09sTzJ1TE9BVU1maE1uNjlxeElqZm1kM3FpOTJpRzhCX1M3Zk1vZE9tZlFMYVp1YVh5M001a3N2SkRpTWFna3pnMDBGVEtRWUlhWFd2UjhYT3NyY2xRZ2Z0cERDWVFn?oc=5",
+   "published": "2026-12-09T20:37Z"
+  },
+  {
    "id": "3ab80b38788d",
    "cat": "lake-nona",
    "title": "Todd Jackson Named CEO of UCF Lake Nona Hospital in Orlando, Starting Dec. 14",
@@ -311,6 +329,15 @@
    "source_site": "https://wisevoter.com",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN2NuMmZiYXBzYlNPc0xhdkdTcVBhMy15aU1hREQzVS1jNU5CNVVCNTFWYXJsQ2NLRmlrM0FwQ1hmR1RoeUtwdVdqQjVNLUFmUFAtUVMzSEdtMjg1RURmT2hwZVlUeGpPRE9ELTlqeFhLV1pPYUl1emVUbjZvbnFJT21EZGwtN0N5dFFvVkZrUUtlaGVva3VV?oc=5",
    "published": "2026-12-09T19:51Z"
+  },
+  {
+   "id": "3e8dd836106d",
+   "cat": "lake-nona",
+   "title": "Twin Cities Hospital CEO Todd Jackson named to lead UCF Lake Nona Hospital",
+   "source": "Get The Coast",
+   "source_site": "https://getthecoast.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNejl4TnN0TG9sOWNieUZ1Nkw4b05BUWk3cVpsZG1QWjd2R1NTWktnVjFwbS15N1Vta252UnFYLWtmUFJDVE9BcnE3N2FmNUgzQ29VUy00ZmhuYlh0Snc2RmxaWjlacXcwMWNETGtNZHlwQk4xYXEzWlhELTZYaUE5SFE5alVLZzBTRkVzWWdLYWcxZ0Z6TkdpdXVoOERNV0M1?oc=5",
+   "published": "2026-12-09T19:22Z"
   },
   {
    "id": "1a8738a9790d",
@@ -394,15 +421,6 @@
    "published": "2026-12-07T13:46Z"
   },
   {
-   "id": "dc31dbe1eb68",
-   "cat": "events",
-   "title": "Watch Bowl games coming to Camping World Stadium - FOX LOCAL Orlando",
-   "source": "FOX One",
-   "source_site": "https://www.fox.com",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNblVtSWg2S0ZSa2NaSWtiU3IwSXNhRnF1RGEwTm1RT2E5dGNSdUFualFVVjg4Zk85MVhsQVNmOGdrSERIb2RqUG01VVVtVVdidWpIdHdyaE1IOUlsblplUmFnRGNmY3pUMi1ZdUtzczA1SWRpTk9pRlJZMkdPYV9GVGlwdmJvQzhsQW9LbHkzYzVpUF9YTThyTG1R?oc=5",
-   "published": "2026-12-07T08:00Z"
-  },
-  {
    "id": "0ac8002aee8b",
    "cat": "development",
    "title": "State Bank of Orlando building development",
@@ -430,13 +448,13 @@
    "published": "2026-12-04T12:55Z"
   },
   {
-   "id": "56f5d970b7c4",
+   "id": "a927f48b7a8d",
    "cat": "lake-nona",
    "title": "New SR-534 expressway plans could bring major traffic changes to Lake Nona",
-   "source": "Yahoo",
-   "source_site": "https://www.yahoo.com",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV2Q3bDhiM0R2bmhtN2FUUk90Tk5OWDZYYWZmMWpQX3Vsdm5TMExhNm01RF9jR3NYMlJJandsRS1Nb2haV2RMVVVTbDBnNm9ncEJ3NWJtOFpfUXk3WkdTUUpwRGU3SWFIaUdFdFVkemNWemtyUk1xUTZtMkRVbU80aXJFVy0?oc=5",
-   "published": "2026-12-04T01:45Z"
+   "source": "WFTV",
+   "source_site": "https://www.wftv.com",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV19mQlJiQmdCd3oya182WXRIR2dBQjV0VkZWR2Q5TTR4dnAySzdXNXIxVWJnXzdPWldFZ3RvT2dRVGNzTjd6dW9rcnJfOUlsaDA0UkFZems1MUpWdVdibGZTUUl0WWJyQ05YZzQ2M25KX1ZKZEFZT1BuNlR1Rk9NUXpBUU1LM2FUeU5WbnpvLUZrWVJOQlM1TGFiVTl5UkZ5MTNFWWZFbkRnMjNfVkRoT1NhejNRVWhEQ2J6dXFzOGo4THZVb2FFcTRFQdIB3wFBVV95cUxPNWtwbXFMdlQzbzkxSlh3QWFid29iNlQycXpFQm52NzAyZUlFNVdLSG9KWkkzSlV4b3BCLTRSY0VQUHN3TGtCSmxfNTBCS25OdDF5TG9uQ0NuUjZ2Z2VTNGFKWkV5YWtjbE05clRLY2ZxbEtKTnRXOVFQLWw3ZGV0SnZTQzBNYXpVMGotMThHQUVYdklRVThYVXR0Ukx0RU40ZWo5TlE5Y0FhcUVqbWlIVThxQkV2RGoxWUZfVjRDWFJUc2s2YWJJU1loWXJMdE9GaE9qWmxLdFNhdVlHbGFz?oc=5",
+   "published": "2026-12-03T19:50Z"
   },
   {
    "id": "7f1bcfb5fcf9",
@@ -466,21 +484,21 @@
    "published": "2026-12-02T16:00Z"
   },
   {
-   "id": "1757fefc42e0",
-   "cat": "lake-nona",
-   "title": "Darren White, Lake Nona , Defensive Lineman",
-   "source": "247Sports",
-   "source_site": "https://247sports.com",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZWm5RZkhFdnl3WGhidkxjM1lnQVd4OUpHZWpLd3A4ZFI2VWZ3N2ppcVpBSk5Sc2UxaUp1S0RKNjdUbFRwUkdTZHFCdnZtNEpud29nVHdSTFZhSmZJQUZwWA?oc=5",
-   "published": "2026-12-02T08:00Z"
-  },
-  {
    "id": "a36ebc4d2c7e",
    "cat": "lake-nona",
    "title": "Charles Woodson Jr., Lake Nona , Safety",
    "source": "247Sports",
    "source_site": "https://247sports.com",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Kd01kdmttUU1fREVOdnJMMi1NVEdKdURTcHVBU3djZGIxRlhneXRBNTBZZHJtWUhBVUxWTThqRjJMejhQY1Z4Q0g5SkNKMV9PcHZzMldhWHRyejNDNmtwTGV1bXlQNllf?oc=5",
+   "published": "2026-12-02T08:00Z"
+  },
+  {
+   "id": "1757fefc42e0",
+   "cat": "lake-nona",
+   "title": "Darren White, Lake Nona , Defensive Lineman",
+   "source": "247Sports",
+   "source_site": "https://247sports.com",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZWm5RZkhFdnl3WGhidkxjM1lnQVd4OUpHZWpLd3A4ZFI2VWZ3N2ppcVpBSk5Sc2UxaUp1S0RKNjdUbFRwUkdTZHFCdnZtNEpud29nVHdSTFZhSmZJQUZwWA?oc=5",
    "published": "2026-12-02T08:00Z"
   },
   {
@@ -527,24 +545,6 @@
    "source_site": "https://wisevoter.com",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX2ExeHVRREFoYzdKeW9VUzQwd0xqSFFkenJneWFrZXNtbVNDYWx4cGxvQjhfd0dsTWtyS1U1Y0VsdWY5cklQR3otaEp5RGZNclp4NGJXUEEyMG90OHNaOG1fbWtlems1ME1JNzhrOFE1Z0ZvQTVFM0k1M0Y3amtzalgtZGRsem1OSkh2Tmx2U2dKMWt5Tk50d29MYw?oc=5",
    "published": "2026-11-28T22:07Z"
-  },
-  {
-   "id": "34ce6321ed1f",
-   "cat": "lake-nona",
-   "title": "In 1997, Lou Holtz paid $254,000 for his home at Orlando's Lake Nona Golf & Country Club; in 2021, he sold it for $4 million",
-   "source": "Athlon Sports",
-   "source_site": "https://athlonsports.com",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcWtNcHY4M3FWblA3b2FRellSeHFmb1I0c0FKd1hpQmt0Sk5QdW9mcXBLU0g3ckQ0S0FPZW1DZEM5dXNJT2FYWnlTZXowa3RGNy1sdC1yUDhyRUUxSWs0OEZNTjdsYzk4dkFCdDRaT2ltRFMybW9wNU84ZlBUSU1GY0Rha0lfXzA?oc=5",
-   "published": "2026-11-28T08:00Z"
-  },
-  {
-   "id": "e56115c9d4d1",
-   "cat": "hospitality",
-   "title": "[Expired] Ultimate Orlando Giveaway: Enter for a Chance To Win a Trip to Universal Orlando Resort [Ends Nov. 27]",
-   "source": "Upgraded Points",
-   "source_site": "https://upgradedpoints.com",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PS2RJV0hxWThBUk5scFp4QjBHczNjMjlrbk5BanhfOEpDMUI3QWtWUW9yeVV6SjI5SWpkekNIT25OaUZ4VmQwZFkwbmFFZml4dlllRlIyQ3pfTkJvSTFkdHVUZEtBWVk?oc=5",
-   "published": "2026-11-28T08:00Z"
   }
  ]
 }
