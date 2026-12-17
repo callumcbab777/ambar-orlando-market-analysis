@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T17:09Z",
+ "generated": "2026-12-17T00:00Z",
  "max_age_days": 21,
  "source": "Google News RSS search feeds (news.google.com/rss), one query per category; headlines and links are the publishers' own.",
  "categories": [
@@ -52,13 +52,166 @@
  "errors": [],
  "items": [
   {
-   "id": "1c46f2540848",
+   "id": "e9f44ac33d4a",
    "cat": "theme-parks",
-   "title": "Sphere Entertainment and Universal Destinations & Experiences announced the intent to develop a venue at Universal Resorts adjacent to Epic Universe. \n\nRead more below.",
+   "title": "Sphere sets its sights on Universal Epic Universe with plans for Orlando venue",
+   "source": "WKMG",
+   "source_site": "https://www.clickorlando.com",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOTRKZVA1bnEyUEt0ekliaG5qTDBkTW45TlVkcjBrbGstLUJld1owdFJKcG5PUURCY1I3R0hEMFFUb2ZTLVNmNnZTQ1VEUjJROHhsLVAzVHNOM0dBN09rbVBTeE9mR1Fzak5jM3pyS1dwUEJGcVF5VW1tTXRybUp1clRHa0hJRHFnS1ZqdUlBYVBCUzZCTm9NTEJaV2p0NHh6TnVZQkZGc3l6YTZvQm5jaVk2QWdCVUVDdnNrYjUxRWZLMlRGamNSVkpn?oc=5",
+   "published": "2026-12-16T22:39Z"
+  },
+  {
+   "id": "75974eea6c2a",
+   "cat": "mco",
+   "title": "FAA plans new \"modernized\" air traffic control facility at Orlando International Airport",
+   "source": "The Business Journals",
+   "source_site": "https://www.bizjournals.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOanl2b1FWekdFck5HdHlXTEsydHZXZUYyNVNwVGlIYUhjXy13cW51YldGVWRYRkMxVjV0T3pEZW5JLTdLZ21icmhRV1RSS1ZSZ0xTd3hmcV9YZXJlb3NmREx4LVl2M3EtRDVadjlzX0Z4dUx3M2I2MjBMN2dEekF6UDdxX09EMGVreDl6RmJzLVZDQ3ZuZnMzYzRpbGp0cWlHeFNWanZJeXQ?oc=5",
+   "published": "2026-12-16T22:14Z"
+  },
+  {
+   "id": "b301683f7c6d",
+   "cat": "theme-parks",
+   "title": "Universal Orlando Plans 18,000-Seat Sphere at Epic Universe",
+   "source": "The Early Registration",
+   "source_site": "https://theearlyregistration.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb3JFQlZxa3VlVHhkYTZMQ2R4REVsaEI4M28yS3NZSHhfNkZVMUpYUnlOeGVpZlF1UEdwMWF2c3VhTkdwQXVhR0JObExsMDVhY2NZU3pxVTlhcEZLZU01SG9jWGs4U3NfV2g2SzAtOW0tVDJxNU1PZGF4ME1SYVQ4V0hMNWc4OTg0TVhyU2M1d0x5U29MZGo2T2pHQTZoeTkxRTd3M3ctZmV3TTVtLTJuNw?oc=5",
+   "published": "2026-12-16T21:57Z"
+  },
+  {
+   "id": "0f6df60d6f42",
+   "cat": "orlando",
+   "title": "News | Orlando's latest attraction may be a shining Las Vegas-style Sphere",
+   "source": "CoStar",
+   "source_site": "https://www.costar.com",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa3VrWDc3SlRlVkxrZlF5dnJqb1FxeDN0SEdiX00xc1ZfYVhRVUN3N2dVQzF0QmNvY2hPRm9jeUZhU1dNb0RVSjVpTHZvMlFDTDBxN1Y2UUpFd2NSa2VXQmN4TUJLcG92MUJtUjdYRTVnOWRaRWlvaFpOdERQS1ZCSUJaSHBNdnRLR05ySE5XVEZkM1hxMmxNbDAzMHZ4Tl9aZUsxVkdjZ25UUUtv?oc=5",
+   "published": "2026-12-16T21:53Z"
+  },
+  {
+   "id": "02071ae00d47",
+   "cat": "theme-parks",
+   "title": "VICI’s financing of Sphere at Universal Orlando has potential for non-gaming growth, analyst says",
+   "source": "CDC Gaming",
+   "source_site": "https://cdcgaming.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVWlHclNxLU1TZXhqaUl0M284ZV80RThHSFo5VXhGWmt5QUthWVQ0dXNvcHdMQ1diMU1jZzNSVnJQWXpXN1EtOU94RUlreVhBa0pPa29HY3N6OWpGbFpMR01SeUp3M3M1bGhpUVJTN0xBU09HbEZ3QjNiMkxaNkl1aUtrT3RFX1o3VEkwUjAyWlZqMW5TWFR1UWZXaFh1VFk1bDFLQUxiQ2VxSFZYalFEOTB5SEtsWmJqSFE?oc=5",
+   "published": "2026-12-16T21:50Z"
+  },
+  {
+   "id": "105215929d7c",
+   "cat": "mco",
+   "title": "Verticalsim Previews Orlando International Airport for MSFS 2024",
+   "source": "ThresholdX",
+   "source_site": "https://thresholdx.net",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMF9sajVKLXRjSVlBMzJLbnB5d0w3ZC1tR1BPSUlDejRBeFowamJyY0M4ZjNCVUdlRTA5YTJuc2xsaEE1X3g0WEFYZThwVFA5WG9nUEJTc3pxM19wLW1CMW94WjJMNWZqWEpkSFFvWi1Vd2tTdVkxMVdReTROZV9QR2tSS180Mjc0SE9mSjBoWlBkZw?oc=5",
+   "published": "2026-12-16T21:27Z"
+  },
+  {
+   "id": "ac99bf05c436",
+   "cat": "theme-parks",
+   "title": "Sphere plans immersive 18,000-seat venue near Universal Epic Universe in Orlando",
+   "source": "WESH",
+   "source_site": "https://www.wesh.com",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR0VIZ0d1OEV1dk9uOWZsc0ZTYUQtZkpNYWE2djYtM3ZGeU5rY0s4MmQ5cHg3YzM5aXZ3R2hlaUs1Wm9nWDJTLWRpd2FRTFNJbzZjTmZ2TFhvMVlFX1BIaGV1MWZqb0pEU25xSnZaQ3FIdDZCZXRhNnpmMm4tM0xYTjRfQWEtZDJVRWc?oc=5",
+   "published": "2026-12-16T21:22Z"
+  },
+  {
+   "id": "0d342b2f6862",
+   "cat": "mco",
+   "title": "Jacobs selected for major capacity expansion at Orlando International Airport",
+   "source": "https://megaproject.com/",
+   "source_site": "https://megaproject.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMWxPaWxVTTd6SWlFUndWUURFdmE0aFMxREc1aXRKN0FuSzhsSzd5azBEa3YzVGRUbmpGWHJNWlQzSUgtTTJFb1hpaWhiODRCWkt6SElzdnhfOTQxLUl0RDFuRVk2TThmMDI4Tm00WThkOERLMVp1ZE1TSTQ1VVBsZkp6THNBRGVDV3NlMkZSY1gxTVNBYmJ6U0RZOGNWemxPWlcyVWdoT082S2ptbzBjOTRaQ2E?oc=5",
+   "published": "2026-12-16T21:14Z"
+  },
+  {
+   "id": "05c59d03dc1e",
+   "cat": "theme-parks",
+   "title": "A new Sphere could be coming to Universal Orlando, near Epic Universe",
+   "source": "KTLA",
+   "source_site": "https://ktla.com",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWcjRtU0Y0bmhtYllaMDVnVU96bGszZHVfQ05zNHdXc0k1VnJIY0VSRUxxTGxhVGw1RnJUdlctTzBKQVFta1hQVExabHJDZEhDbW5sRHNQd1BUaDltcndZb0hkRFVDZ1paVmtFcXpDTF9Pd3A3d0RUZi1kZ9IBgAFBVV95cUxNYWpVbG82SVFLcjJBbnhfZ1BicTBfSV85dGNUdmJYVUFCWFhuY184d0ZtOFExZzhBVV9tOVVheVZIdVIwTHMxRWR5N21kVDVWUFBPc1g2ZkdJc3ZwQ0dmVzNwNXhNbWRTQlRSbVFvZmdRYnJUSmdxTmNIR1dPT3hvcg?oc=5",
+   "published": "2026-12-16T20:55Z"
+  },
+  {
+   "id": "8f593febd98e",
+   "cat": "theme-parks",
+   "title": "Sphere Entertainment Co. planning new venue at Epic Universe in Orlando",
+   "source": "WRIC ABC 8News",
+   "source_site": "https://www.wric.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVDFobWRnVVA4SWp5M0ExN01nVTZCanlaY2tsUm5jZEVIakJ3SDBVNXduVWttcmFZeFRtYjBUckJYR3R0NHlrclRMQUJxYVdZUWw3WWpHZUlJZDljUTREeFREUTRxVWlCa0ZtVUhYcndsb3FTcXBZc3kwbUFMdl9PaHJFMVdhNHRLcjk0VF9HSk5DVEgxV0dVeFI4OWNPN2tSNjItcEtCZllSR3fSAbABQVVfeXFMTUlLYjAybWhLdWRNQ3lEM1VZN0Q2LTFpOENhQU5CeS1mTmpQYnU3ejBpek9ncUptM0YzTk1pRHNaMzE0VllndFBCZWRzLV8xNXV4Z21OY3hMeDk3OC1DdTJpemtRRVNaWlRzbUp3d21SYVBQMXg2MVdNaXZPR20tM3JTQlppRjE5RkRwVUVYczVoSTY4aGdWLUhHYXByRGVPWUdHZm02T1g0QWtyYjN2ZzI?oc=5",
+   "published": "2026-12-16T20:55Z"
+  },
+  {
+   "id": "fe1804e006f1",
+   "cat": "theme-parks",
+   "title": "NBCUniversal wants an Orlando Sphere by Epic Universe",
+   "source": "FOX 35 Orlando",
+   "source_site": "https://www.fox35orlando.com",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90U0dRM0FPWmYwcVF5UzhOVnhmTHItbVBpNEhyUGthNE5qdFNRQzZ0WV9uZGVId1JMTUFZN2R0NTJTX1I2UzBRdTBueWlTYnRwTVVKV0M3RTJGaDFWSVNiLXUtLWxQQdIBa0FVX3lxTFB4SWRyVGVqZlBHcFZuYXpsWExkaVhRUm1fSnFTQlhBdFVVQlBMT2VfekNXU1ZiVW1GQWRqS1F0TkVQdmlSeEw0UnNRYi1HSGFLV0tDT2xZa3RHdUlVZHU3aEh0NnVWeXY5UmJR?oc=5",
+   "published": "2026-12-16T20:25Z"
+  },
+  {
+   "id": "ef928e17c76f",
+   "cat": "theme-parks",
+   "title": "Las Vegas's famous Sphere is coming to Universal Orlando. Learn about the massive new entertainment venue.",
    "source": "Facebook",
    "source_site": "https://www.facebook.com",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMUZCNDlVd1pBVFpUY0o1bFJFTnR5N0FqbHNxTkk1dE9VWUF5OHphLW1NTURVbGl0S092VFVwS1dCclBmaF9IcjJUc1BCcUxxZG93cEtjNDRaSV9TdnRYZFJTcUFwMkUyclFNOTlsTnBHQU5EbXNKVGdrNWJQUllEdVN5LXo3TFV6Tkt3YzZ4QnNNb015RkFxUmZSeFNzN1lqNkEtSkswWjE3UDNYVFFiaXpFSVkwT2pkTUN2ZEYxVHdHSkh0Q09Dc1NYZzlqb1FQSE9qbTZ3?oc=5",
-   "published": "2026-12-16T17:00Z"
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVXZESXBsZ1VRd0FCR2ZKQXVPb2Q5cGZfNUhRWDByZFFOZC1ZaW44SzdUWEZyUGp6ZzFQUE50bkRyUHBoeXdKREdVTVhOX1QxbHRYVU5qc3BvQkp3Y25KZ2d1WnpMRTZXUkFEUC1obXY4RmxuejRxbGtwZGRBTWpxVXRXWEFQSHJKMkF0NzJodFhBQVFHM2Rjc0x2M0pteTFiX3M1UEQxSHBwaWk2bFVIMmJ2dzVnOXZGYk1uZzJYSnJVSGY3WkU4OGRCS1hSbjVmWGVVWGluZWI?oc=5",
+   "published": "2026-12-16T20:20Z"
+  },
+  {
+   "id": "e621bcca04cc",
+   "cat": "theme-parks",
+   "title": "Sphere unveils plans for 18,000-seat venue near Orlando’s Epic Universe",
+   "source": "Watermark Out News",
+   "source_site": "https://watermarkoutnews.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS1JBbVJEdVhGcDZTUnV6cm5fQ1pFNkZZMXVPV293MzhGNi1jNklURzRaUUp5NFhXSE5wcEJMZmZpTjZNOHlRRXExRVlGclNuUXkzMzRrbTUtOTByVnVDbWNFaG5NMmlVbXg5VGNRTFd0M3B2LUltcUdVT2JwQjlZUDRNNTFuRVFGaEF0OUxPaHFMYmtEUEtDdTE0NUF4SEJlLXRnOTB3VE93MDhUbmpV?oc=5",
+   "published": "2026-12-16T19:24Z"
+  },
+  {
+   "id": "f05ec665a164",
+   "cat": "theme-parks",
+   "title": "Universal Orlando gets the ball rolling on 18,000-seat Sphere",
+   "source": "Pax News",
+   "source_site": "https://www.paxnews.com",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTjdOYVpKUDlIUDJ3Q0dkdjlsbkpnbUFId19aN1llREM0OFV0WS0wOGxiYXEwendIUTdXNzZOUUNpSkpTV01nTWVaWWcxRV84clpQNUV1NGFGREZKODRfM3pZVV81cTFhOWkxLVVRaTM1OF9SOWxYc1hLMmVsN0RGZ0t6all5emVNbUdkX0dMYmswejR2REdmT1VvZXJraTRjeUFfLVh2anFSYmFaM2I4a1dINVVzWDhkMWNORi1Zbw?oc=5",
+   "published": "2026-12-16T19:23Z"
+  },
+  {
+   "id": "ee5e87da148f",
+   "cat": "marriott",
+   "title": "JW Marriott Orlando Names Eric Nelson Assistant F&B Director",
+   "source": "Food & Beverage Magazine",
+   "source_site": "https://www.fb101.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPanJMR19sUjNHbXA3T0UxUmVTa2RzOWdsWk15SmNpcVVMMTBBWktLMkhIMUgzWUx0eklmNF9wVUhIeWRFRjlaNVVWemxlT1RZRVBWRjZoMXg1dGhDMVJGaC1UakJDWWpPRzlJSUYtM0ZMcTZzaVdUelhLeVlRb2s4cUlySDRqQmctRUFVSF9nM0ZHcGFqRmpKcnB0cXV3Z1Rq?oc=5",
+   "published": "2026-12-16T18:24Z"
+  },
+  {
+   "id": "d5efd4ead743",
+   "cat": "hospitality",
+   "title": "Sphere Entertainment, Universal plan Sphere venue at Universal Orlando Resort",
+   "source": "ABC7 WWSB",
+   "source_site": "https://www.mysuncoast.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY3RoUFMyUDAzOUdnQmpFYVFIckMyYldBMm93bll1Q2o3ejdBbkdFbDJ1NHNuTVNwaDBTSHQtTDJxUldDM2U0M2F3QnNQUGVpLUhHRzB2Vjg5SENBd3VrVUF6UTBuaUlzU01vVThjeEEwSnFVTEhvbG5MdlppWXA5NVk5R0hKYXBhU0dTeWszcl83Y0JYNmFjY2V3TnNOa2htWm5RVG5UVDVvVllCc2ZXZGJR0gHGAUFVX3lxTFB1WEx5b3lCNVhtXy1ZenJYMHVpeTUxQnVJRk1TQk1oYXkwYzVVTDlVMDE2bldzSl9KQlNQWDNZVnpDN2VsZWhWNWVtSDFjY193ellndWZaLXd6cDQ0RUp0dncxZ205Ym1hMDViRTJvbzJ1Q04xOUJkRmZvM1NVbVdaeHU4OWhNVk9oc0FsUUFGWkFFczJkc1lKWEVhU2p1aVhNa2pQY3lJWms4Nmd4bnpuSUZqLUc1d0FiNE5mazlJVmMyclREUQ?oc=5",
+   "published": "2026-12-16T18:11Z"
+  },
+  {
+   "id": "649df72caa1b",
+   "cat": "mco",
+   "title": "News | Dan Drummond Management acquires land near Orlando airport",
+   "source": "CoStar",
+   "source_site": "https://www.costar.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcFFvSG9qanV6RUptc0lYeWY2M2xEcGpjRFZYOXdzSlZ5QUtId2dKSFVhTm1EYnN6azJkWWFhWWVlRS1jUXFLRHpxSzRqS2xBRDRCeFpIV1d3UEhBbFVEd0dTalkzQ0tmdE5LdDBHTkVrbm9HTlV4R3JvRzd5ZmdxSFAyZm84UHRva2UzSkhOdGxnM19xR3lrXzNwOWJqbjBHMUE?oc=5",
+   "published": "2026-12-16T18:05Z"
+  },
+  {
+   "id": "a1531ac186c9",
+   "cat": "dining",
+   "title": "Latine/BIPOC drag artists offer up Sazón’s Greetings at Orlando’s Bookburn Cafe",
+   "source": "Orlando Weekly",
+   "source_site": "https://www.orlandoweekly.com",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTWRsdE9HMzFFcTNkZVp1cVF6Qk9neTVVOEdZbWxfRkQ3a0cweWRZNGJFdldscElFX0Z6Z3VNZFVVNEtpZjE2dnpqZUlzTVhfSm5wM3RDVWFfNWJ1dXlhRG1qN19kNUJOSjV0ZHg4RVJ0SHVnWnZvLS15VGE1QVdWU2ROZ0RQMFR3azd2RVFJdkE0MThTWmFDRFR4QVV1V2dfZEc5elpsZlhQcTZ3d0RaMHJTNFVrVEJudV9xTUtxTDNEdVJ5?oc=5",
+   "published": "2026-12-16T17:52Z"
   },
   {
    "id": "84b5cdce55ab",
@@ -70,103 +223,22 @@
    "published": "2026-12-16T16:50Z"
   },
   {
-   "id": "01179d08891c",
-   "cat": "theme-parks",
-   "title": "A Las Vegas-style 'Sphere' could be coming to Orlando's Epic Universe theme park",
-   "source": "wtsp.com",
-   "source_site": "https://www.wtsp.com",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdnp4cHhzVlREa19qeFU5OGh2bUlYWVcxenhxc21IVTJlNDBJSE1LUXllMGJBSlRMYm0zUWlsaFJnY2t3VjdCWEZWa3lBaEg3Q2RaY0JDNUNMOEdxdTV3UGFkcUg3WVAyQTIwbGJYVTNJeDVIX0dkd25XWXZSV3dnMVVJbUd0MTVLZXZwUGhHcWpoSjdXS0dZOEtvNXJoNFZvLWlabmFNZEhJWDN1eHFvY0MwY016YmhfN3lTekk3LUNZdjVBWHUzWTFJUmJBZEtEUjJGaFkwUFBYZkZvS3c?oc=5",
-   "published": "2026-12-16T16:48Z"
-  },
-  {
-   "id": "8017d4f3da1c",
-   "cat": "theme-parks",
-   "title": "Sphere Las Vegas to get sister venue at Epic Universe Orlando",
-   "source": "upi",
-   "source_site": "https://www.upi.com",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQakZNS0NyejlCN0xRNUNseG9EODRqT01DZkxON1o5aFpyTzJkS3h2X2ZjcjhzWDJ3ZnZJQlhxWmoyNWhtVWU1N2FXanFSdVZKVG8yX0xjVm5XY2tNa2F1WjBNZGdmNExYbU9nNERsdDlNdVVSRzZaRVBSOWNXUnUxUGI0dk9DZG9ucEFCN2luVVdydTTSAZgBQVVfeXFMTUE0X2VfWFFpUGE5bENQMVdndU00cGJLZFd0RDl0encxdk9oYnhNUnJoVEJ5UGtDSy1aVV9tWk9iWWdhbmhjMXgyakNEYkRqVjNHMkpQOEsxSlRWSGh4bUxVWWdSN3lJc0xJa3MzM001cThSaTFrZVB3RDBLMUdYUUItTHROWTh5djNUenM0T1hfeWhvS0Jwdk0?oc=5",
-   "published": "2026-12-16T16:40Z"
-  },
-  {
-   "id": "2b89b6d2265c",
-   "cat": "theme-parks",
-   "title": "Sphere Planned For Universal Orlando Resort",
-   "source": "Pollstar News",
-   "source_site": "https://news.pollstar.com",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUXBSRkdqamFSajdZOXZreDIyWlItOWpiNmxRZWNkb1NOZGt2a3dlTERDVXptTkNKUTYzWGs2TzRXRlVPbjdENjUtM0puYmMwc1lVaUJWek5IaVlOdFpvWWR6YmdGTEhraVQxbndrTnJhOE96TWZZdEI4UHlpcER6TFgzSXVSdFpH?oc=5",
-   "published": "2026-12-16T16:39Z"
-  },
-  {
-   "id": "3783fd1af31e",
-   "cat": "theme-parks",
-   "title": "The Sphere is coming to Universal Orlando",
-   "source": "Theme Park Insider",
-   "source_site": "https://www.themeparkinsider.com",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11UFJPYUVtR0RnOS1NRkxubnZqUHFUdElUT2JmLVBwTHNDc2dDOXlVeGtQQjJsZUQtbmhaVE92bmRVUVZFRzY5VndXbVJQTzA0OHVWUGxxTkVjeXdfRzBoeERB?oc=5",
-   "published": "2026-12-16T16:11Z"
-  },
-  {
-   "id": "30dd5a70e850",
-   "cat": "theme-parks",
-   "title": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
-   "source": "CNBC",
-   "source_site": "https://www.cnbc.com",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zbkRyU2tweW5OakpscWZwNXFRMWdwZmx3VlM0dWJCNmtnb0RlcXF0alBMWHB6ZkFQcm5Hb2RCWmt0aXM3VTBNVnJZM3loOFpmbXYtT1lZUENVdjQxMl9kUF95VnFfcnJOVTA4aUprRU9LbHVl0gF6QVVfeXFMT3h1bHJhbTlocWgxdTdJNzhrc3VVNjYya3FMNFhLVFcyM2JSNGJhSTUtd0tIeWhaeHM4UGNBVk1odFQyZy1xZy1ETnFGY1NRNk1tSDNsaXlGdWRPQkZVMHRKSzFwQkw1VGtSTmE3bVJoRlk3cFdLSTdvSmc?oc=5",
-   "published": "2026-12-16T16:03Z"
-  },
-  {
-   "id": "4935a0b41fbe",
-   "cat": "theme-parks",
-   "title": "Florida is getting its own version of Las Vegas' Sphere near Epic Universe theme park",
-   "source": "WNEP",
-   "source_site": "https://www.wnep.com",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPLVhqcEVmSmc0OG01TlFnVlltUWs1TTVseS12enZNQWp0UElUREdGZG9MTWczN0YyS3VjY256SUNNeFlXNDA2eDhOZHlrMmpxZTlSU3Q3TE9CLXhvbENscDVJUU14UzAwVV9iemt3eG5uYkFxUjlrblNTNkxka1FpdEJxOW15OWpZWGw3Q2VwLVA0R1FKVUZIWkI1R2NBbU1ER3hGT1padTRsWVRwVExWTUtaclJPTkJWSlFIU21mdV9jOXE4bGRQQ0ZPeWt5VVFSLThJeFozSVJkVmc?oc=5",
-   "published": "2026-12-16T16:01Z"
-  },
-  {
    "id": "0c955f9673a4",
    "cat": "development",
    "title": "Third Lake Development Lands Kissimmee Site for 246-Unit Multifamily Project",
    "source": "Connect CRE",
    "source_site": "https://www.connectcre.com",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNWw3U1FwT0JKSVdRYWZCY1R0ejFMeUxOdzEtQmdXT3dfanM3c1FjVDBfdGtWYUVwNm91aXZVNU1JNmVJVm5ZRUdIWWRhOU5ySlRVUy1tdE5vcGZXLUJkVVBDMGhLOXhna3lWX2x6OHJJVjRneFFIZ3RxT2FGS28xc1AwWjFGa0F6cnZWSE1EUDRtTGFRTDJiT1o2ZlRqbzBFU1l6bnR0cjExaUVjNW1ycWJ3?oc=5",
-   "published": "2026-12-16T16:01Z"
+   "published": "2026-12-16T16:35Z"
   },
   {
-   "id": "4277a693ccd7",
-   "cat": "theme-parks",
-   "title": "18,000-seater Sphere venue proposed near Universal Orlando’s Epic Universe",
-   "source": "WPBF",
-   "source_site": "https://www.wpbf.com",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVXBoSnV0ZGxDdE9BbXhLYnlPTGs1ZVZqaFNLbDBhMmhfb1hyWTRWWjdsUUFMckkxelJ6LW11Q0ZIcnh0RmFNQU1WYW10VGlaTDZZbDlxTFJiQl9NcnVTRVlnV0xCRF9VYlQ3dGN5SFpFbHdkdmstVUVqeW1lQmN2WmlYSzFNVExuLU10a250eVJPckQ0UXNOY2hhMA?oc=5",
-   "published": "2026-12-16T15:43Z"
-  },
-  {
-   "id": "196be49edcad",
-   "cat": "theme-parks",
-   "title": "Sphere venue planned at Universal Orlando, but deal still needs final agreements",
-   "source": "Orlando Shine",
-   "source_site": "https://orlandoshine.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRTdnOEliYVR0bkZuOHkzbVlNQUtGZzlzeTZWa25tTHR4VEhhV21DT05hNnJBaFdYS2xFRzhTbHpFY1pVVXhLZmtmU0d1UUVxaHFUcWNiM0Y2S2RFWDVaN1V1TEk5cFYzUVZUQ0V5OW93ZkpyRXNwNTVBT1RjMmZEczFNUTM2aXE3T0JuTU1pVEloc2lCNmFzWWUwUTBzZmVfRk03dUc4SWc?oc=5",
-   "published": "2026-12-16T15:29Z"
-  },
-  {
-   "id": "ac7aaa5e8e9b",
-   "cat": "theme-parks",
-   "title": "Plans revealed for a Sphere next to the Epic Universe theme park",
-   "source": "Travel Weekly",
-   "source_site": "https://www.travelweekly.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRTAybGtzd0M2UERsZksyMC0tclUtZ0FyUG9NdXdkNVkyS0FhN29UNktjOFM0YVUwNjVxcy1XWGtray10WkxrMWpfSktHeTFjLWNfQ2JMdklRNW1SUGZoMXJQaHVrb3lJNzJPc196X1VGMEt4M1J2dDZHaHVpdjBuSlQwMXpFQVlDSXUxZlRsNnJ0ck5zQTE4Q1E5cm9TcUs5?oc=5",
-   "published": "2026-12-16T15:26Z"
-  },
-  {
-   "id": "62e6161615c9",
-   "cat": "hospitality",
-   "title": "New Full-Size Sphere to Be Built at Universal Orlando Resort",
-   "source": "Consequence of Sound",
-   "source_site": "https://consequence.net",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2QWVreTl4Z1hkdllMZW5XMHVKN2RXV2VRRkNpMldxbnJpNjhMaW45LXNoQXdIYzc1NVdHUjFVdGttVklSNkNLVGRnMnMzOW52V08tYV9tQnN6eEZsU0NxQnlFN3JDY1UzeFhHYm1TN00tZw?oc=5",
-   "published": "2026-12-16T15:12Z"
+   "id": "8faef2173886",
+   "cat": "orlando",
+   "title": "Visit Orlando, New Orleans & Southwest Fly Aspiring Chefs to Disney",
+   "source": "https://www.thetraveler.org/",
+   "source_site": "https://www.thetraveler.org",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ2YzVVRqYjY4UVNiaFltd2pvZDBmSlRMZExjUjk3RzU4OGw3Vlc5SmRUWExTb0t0YlU1VlpHX0lZVDVneFNvSzRiVnJ3T1d4aUZlQTZFTnVncWw0eGFDNnF0X3dlb1FJa25VeTJYRGNTTG9BV3FVcUdFWWZjd29pQkZGX2pPMnNWbkF6NkdjaVNsdUFWRE1BMg?oc=5",
+   "published": "2026-12-16T14:23Z"
   },
   {
    "id": "4c5ddc35bb3e",
@@ -205,15 +277,6 @@
    "published": "2026-12-16T13:04Z"
   },
   {
-   "id": "97071a93e04f",
-   "cat": "development",
-   "title": "Sphere Entertainment and Universal Destinations & Experiences Announce Intent to Develop a Sphere Venue at Universal Orlando",
-   "source": "Sphere Entertainment Co.",
-   "source_site": "https://investor.sphereentertainmentco.com",
-   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNczlyeHBlZEZhNUtDN09iV1YwRHo0cFZQc281cGQwOHJJLWdwUGRRNktxX284SHRTTE56MzJHNW9kbm1IX3piZEFTbXdzazdna3cxXzYyYXk4cnF4UGwxZEJMT3FFYXkyUFFhS25qYjFDdTB6M1E1LXl6ODgwQTVaN1dGUThqZzFSbjR6bktBX1lkQ0FfNFRtX3BLUi1pYjdUNkItOWF2RFp5VVB4VkZOc0g1NFppaHNxOVZHUnMzX0h2ZjdxTDJOd1doa1RPTURxck8ybHVGZFdQT0lLMXRMT3Q0UFdZbWdHT1VFZWhHbHdSYUV6cmtqV1JrMTJTOEJVQkZpUGZoWUl0NzRmZ1h6akZ4Q0N5a29RT1M4S2JGV0huUGtPQU9yUDhZdm5fMmE3TlZGc2Uxbw?oc=5",
-   "published": "2026-12-16T13:01Z"
-  },
-  {
    "id": "1bfdd864876c",
    "cat": "mco",
    "title": "Jacobs Selected to Manage $374 Million Orlando Airport Expansion Adding Eight New Aircraft Gates",
@@ -223,22 +286,13 @@
    "published": "2026-12-16T13:00Z"
   },
   {
-   "id": "5599a74915d8",
+   "id": "968883c1e0f9",
    "cat": "mco",
    "title": "Jacobs wins Orlando airport expansion management contract By Investing.com",
-   "source": "Investing.com India",
-   "source_site": "https://in.investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZnoxWkdIdkdnRHNvVDJEMnQ3dlJIdkZIUFlRVEZva3BXanYzOGJRVjlaV3A4OFYxdTFkQkVIbjdueFNxbmJzaURaa1M1anY4aFc3TWRRWGdoY3RSSFVrRE93SG5jM2pMS1U2ZnhBZnZSUkRBb3J4VHM2WW1aUnIyakhWMzkzN3ctZlZncjMyNWtsblFGWW9BcXVyU3RVYWlESkZKWlk1VzY2WGI4SUV4OUxxQ0tJYkNtUmc?oc=5",
-   "published": "2026-12-16T12:00Z"
-  },
-  {
-   "id": "478ca0a135d4",
-   "cat": "mco",
-   "title": "Jacobs selected for major capacity expansion at Orlando International Airport",
-   "source": "Quantisnow",
-   "source_site": "https://www.quantisnow.com",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb2tPSTdPeHBFSExwUGpzaDlBLUZYNEIxSlNGQ0VXY3lYZjZZWHB4ejZjak9kRVdHSDZPWE4yLTdqZndVZ3V6TmhWRHVsSkEwUDhQa1pXUGg0S3RtTXZpU1FFWHVqVnRTRW5mbWdUNkViT01KZ1NkbWxIU1h4bU1LdlgxblRJSWhlVXFtQXd1aHNwa2NHbG1VejZVRzJGLUowakJ1SDFzRmlfaV9rbUF1anVWcGQwQ3dOZzlmWg?oc=5",
-   "published": "2026-12-16T11:57Z"
+   "source": "Investing.com Canada",
+   "source_site": "https://ca.investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRzdYZkM4ZmRFLVd3eWF1RnJXTGVWN2NsOU5ybGNqUE9aT1hNNHdaQzhSbzNDM0E2c2NJaEFQUUJ6VWFlTnBhcmJ0cXFKUk9KRFlCQ1dJRF90dXp6cWhOZkhrS1VwVDl6MzNSNzhxZ19LOFpMU0tsSmhnNnlSTDBLaUU3b1VNWTdTaXkyMzdMN1FsYUZyRW03SWdETjkyVzlKaVRxdUZhZFFSUmR6Z29PbDRIcVBMQTJBdkE?oc=5",
+   "published": "2026-12-16T12:22Z"
   },
   {
    "id": "e033f123d3f6",
@@ -247,16 +301,7 @@
    "source": "StreetInsider",
    "source_site": "https://www.streetinsider.com",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdGs3cEU3bVJOQ21WSGJYZW0wWXE1d1o2Z3J3RXpPaV9VZ3hXYzMwS3gzeF9pcldfZUdtQTN6UXJhdUtZMFZZVmR1aWhoSm5Cak8xZHFXZVJvT1J2MnRjRjZQVTZtbHZFVVZQVUhDbENLZFRPU2E2SkxlSmMyY29VdkRxQm9GVFlMSXRGUFRBcWIwWVlQMGVMcVpEMU1UUUhmQVpVdk9McEJSbExrVDlzNTBpUHZnTG8?oc=5",
-   "published": "2026-12-16T11:47Z"
-  },
-  {
-   "id": "3d5558ad3aa7",
-   "cat": "mco",
-   "title": "Jacobs Wins Orlando Airport Work on Eight-Gate Expansion",
-   "source": "StockTitan",
-   "source_site": "https://www.stocktitan.net",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHB5TmJxdWR3TUNKRkRPSktEd2lfbDhCMjVTZUdoOW1rREwyRlZhb0czYlRweElNcU0yMzM4WFAtU20zWnEySnhpVUdBM3FVSzlYN2JSaXhzZkpOTGlXTkJtT3BBVGw1Z0lYcnJLZWx3TS1STTdYbGZOYm10SVkyeDl3eUZGRzJaTmhaSW5BbWluR0J2Mk05WXdxNUhmUVBuRDNBOFdpT1lvUU0?oc=5",
-   "published": "2026-12-16T11:45Z"
+   "published": "2026-12-16T11:59Z"
   },
   {
    "id": "781c71de7ef2",
@@ -266,15 +311,6 @@
    "source_site": "https://www.bizjournals.com",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeWt4SmxoU1R4N2R1YXZjX09sZ1ZfZk1rS0pZdUlaT3pRNE15S1kzU3BvR1VVd1JvTWRDUHVqbnRKS3N0bzVMa3NvSkxVWnhIWWtTdGQ4SFRiX3RlR0w3YndvXzJWbXZOSkhGOGo3Y3hlWTg5QVhaNGVFNTFvajhBYU40X1U4UkVWMXRVV0s3VkVwTnRnaVo1OTFBS2xoVkpjYms5NjFqVmg?oc=5",
    "published": "2026-12-16T11:00Z"
-  },
-  {
-   "id": "39a068ac214b",
-   "cat": "events",
-   "title": "The Orlando Magic added to the Philadelphia 76ers’ woes by obliterating them by 32 points, 133-101, in an NBA regular-season game on Dec. 15, 2026, at Kia Center.\n\nLink to the full story in comment section.",
-   "source": "Facebook",
-   "source_site": "https://www.facebook.com",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU3VoYlVqekJYQktweHVfeXctaHRaN2RlNlRJVUQ4Q2pKdTB4R2twY0JKSnNnV1NrV1RYZGhWbXFucTRxbHdCbnZjQ3hKOXlmX0tqWEdWZlNUaGdPOW52T0xrT0xNeWpQX1ZyZlcwOS1OdHlYaEFfRzF2OGVRa2x1cUlBZkp5cHp4a2NPc0NGZjJuemNiMzI4OUlFcjV4RWRqNnVCcmNWYW50VE81OXk3aVR0ajI0MkxVQ3pUN3VoaEZ6ZGJJSlZ0XzdHY3dpTW1wd2lSTktoWVItcDNBSUE?oc=5",
-   "published": "2026-12-16T01:31Z"
   },
   {
    "id": "4eeb32054cde",
@@ -304,21 +340,12 @@
    "published": "2026-12-15T21:30Z"
   },
   {
-   "id": "1102be677e3e",
-   "cat": "mco",
-   "title": "Frontier flight told to circle for up to 4 hours due to ground stop at Orlando MCO Airport",
-   "source": "airlive",
-   "source_site": "https://airlive.net",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZzdIXzdEd21taWdBeDB1OTZIbHgwdlI3cVk0X3p5djBESnJiV2labzZjOERNOURoS252SFZTNUpVR2lRa2JmLTJjWm1kempUTEVSaGxqNWVuSHpyd3o2T2xLZWhONXJWYXZwM0czRHNxRDctWm13YzB6ZV9pdXItMHpJaE8zQXFpVFcwREZTcm5xVGJNOExyeE1WLWZLX1FVdVFob1V5NmhISC03UTdkem80R0FHOUVSLXpKa212OVBoZ0VBX1ZLa3ludw?oc=5",
-   "published": "2026-12-15T21:01Z"
-  },
-  {
-   "id": "3ea28d2a8086",
+   "id": "fb9f42f9b4ea",
    "cat": "events",
    "title": "WWE Saturday Night’s Main Event coming to Orlando’s Kia Center in March 2027",
-   "source": "Yahoo Sports",
-   "source_site": "https://sports.yahoo.com",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZDdhc05qcWF0d1RkUUFyNEJhVzZiQkJaZEZmcWYtb2RDRjFaS2tQTzdWTWlpTDNId1N0Mlk0TFhxSnRCSHlQMHJCTDRxMHRYckZNY0FlbC1XS0czTzhUSHBBU2lta1hCdnlFVFBOM2R6UWNpeGpzdWs4Yk1yTVNuVGhpVU1sNU9vaWdtM3g3UmFQQQ?oc=5",
+   "source": "WFTV",
+   "source_site": "https://www.wftv.com",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVXk0SmNURlpsQ284c041MGROSFVGUHJaNkF4QXp2YWx6eklnSmVHajZTQmp4dWZiRTNNT2pRLUxXQ1JKZ2l5XzRkQkdIdkQ3Rkt1TkZlNlJ3eUhSRktzXzIyLTlPY3lJd08wVDlGZGRVeDZJc0NzUzhJd3RTbThHUXBMT3gzdWNCUkZoYVhEQ0toc05CVlJQdm0waGlqazltM2o1MU9ZSDJqZWZabzBLV3I2N21odnV1QmN1Z1o1Vld6LXhPcGo00gHbAUFVX3lxTFBpd2Zhb19HeXlWLTJldk9PXzRpcS1NbWMzcEI2VkRMd3ZwMTdvTm00VnBZQWIxSERONG5pZi1SUXVuTkFpZ2R2akZQYXVpVkl3bVdIRHdWYm5meFBLMGZNaE9ZcWJ3NTF4SElmU0NiT012N0laaVJ0OG92SnR3cW0wenhqSnc5MUV4WTYzVHE0V1IycEE1SVZnd3VaM2NHZ1Q2OTltRnI5YUpNMlhkV0Y3NFFGbnVzVkZMUDFDT0xwX3FXSl80dFNQMDI1RjBMbGxqUUphQ1ktT2FGQQ?oc=5",
    "published": "2026-12-15T20:05Z"
   },
   {
@@ -340,15 +367,6 @@
    "published": "2026-12-15T18:27Z"
   },
   {
-   "id": "869f2712283a",
-   "cat": "mco",
-   "title": "Fresh Flavors Take Off at Orlando International Airport Concessions",
-   "source": "Airport Suppliers",
-   "source_site": "https://www.airport-suppliers.com",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObElFU2hPVm9aWW5mdFJUQ25rVERlSEJDaGZ0d1VCZ0FIQ3BuenNDRlRvYVc2bUtLWnNKVzFTM1pjdGtHTG9UMUM3WGhTNnFCamQxVFdxS0U1MVhKZUNaeW04LVZYT1hETi04eUFkVnE0YnB0bnVuVTRSeEVLZ3FNVHBiMndoTnhNZW12YmQ2cmQteFFKaU9QOGYtdDUxMllpRjhTQ2ExaURPQ3BVQzJlVTZsal9WWTUzcEZyVFJzMWpfZw?oc=5",
-   "published": "2026-12-15T17:36Z"
-  },
-  {
    "id": "0cf9e6937dc8",
    "cat": "lake-nona",
    "title": "New Year, Healthier Living: Wellness-Focused FUTURA at Nona Cove Celebrates Grand Opening in Lake Nona",
@@ -356,6 +374,15 @@
    "source_site": "https://www.globenewswire.com",
    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNM3pWWENPTXJWSjcxOFlZVDhlOFNwMm01RGVETHZvdnZUdENSeTB0VXVQOWNIS0ZrYzNBbFYzbU5tUkZKNm5PbDduWmNCcjVmYjRlVDJJV0JKdWFveFNnalJaaG5LR1pvdTNaRDFQWVk3bk96Z2xFT2JJQTdPeEZqNG9SWlBzNGJfalFpWXY2R3ZveVNTTGo1UW5TWjJZRHBfQ1pGODlwYVNPdzVxbE1oLTUxcTZtbVVJRHhXakNmMVBxV0VBU0laUU1XcmJCWFRTeW5hRWZLZmN4d1g2OEkwTzBXVk9nM04xd0VjNkVEa0d2bEs0OHBWV1Qta1diS1M2UWc?oc=5",
    "published": "2026-12-15T16:06Z"
+  },
+  {
+   "id": "5c3f604bdc9c",
+   "cat": "lake-nona",
+   "title": "Lake Nona wins Tavistock Cup, now let the real games begin",
+   "source": "GolfWRX",
+   "source_site": "https://golfwrx.com",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeDg5ZmlLeWtTMGJSLTFiSUppekxHc0VqRTFTZHMyUE1FUzR1N0l1M2pXUFZmTERieEJ4OHFqa0FIcnJjb3FVenlNMUZTeUZkXzRGN2h5WHJYZ2RtSGVVNmZnNnk0ZXNvaVE3LVJTTHBpVWhUUndVbEwySnZzaEpWc19wWDVfc1ZETVRHRA?oc=5",
+   "published": "2026-12-15T14:14Z"
   },
   {
    "id": "0e8fc4ca316e",
@@ -475,15 +502,6 @@
    "published": "2026-12-11T23:10Z"
   },
   {
-   "id": "757470b19c4c",
-   "cat": "development",
-   "title": "Winter Park approves West Fairbanks incentives with high bar for developers",
-   "source": "GrowthSpotter",
-   "source_site": "https://www.growthspotter.com",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQlRfQUlqSnlZenplSDVCbGVNcVZtQWJoYWlHMmdmMVpXSW1CVmRpR0tDY0ZWZGM4VjNsbXVxWmlCVXFRbHNMM1pEZnZxU1h0RXlTbVBTZkJUamFfWkJBeWpzV2t5UjNSRm9jMzlIN1RKRERxX2hHalBwR3FxUlFPZEVnY0oxajl1TXl6LURjN1RGZ2RKUGtkTzl4NlozR1BIaTVvQTJmSnNXbFdsNkhIYXhIU3RkYmtL?oc=5",
-   "published": "2026-12-11T21:18Z"
-  },
-  {
    "id": "2bc2a1dfe5d2",
    "cat": "orlando",
    "title": "Visit Orlando’s Magical Dining raises record $476,536 for local charities",
@@ -511,15 +529,6 @@
    "published": "2026-12-10T20:01Z"
   },
   {
-   "id": "55455ee0db61",
-   "cat": "events",
-   "title": "Dabo Swinney, Clemson's History in Orlando Bowl Game, Results",
-   "source": "Sports Illustrated",
-   "source_site": "https://www.si.com",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbjFXcWJHaTItQzE5eHNGZUZxT09CZmFEeUgxVUVwZUw2NHlnWFJTcDhJNWZOZldYMjdYODFYUmlpSi1vUVdJbTZiRnhkcjJYR2xfa2ZyRm5laWxWMjFScXAxcHNMZmNDZnQ2SUg4SDdVZjc0Wk5TNDJPOGNqOUdVb1c3YlBxVVdlb19sellmZHh0U29hQ2JLMEdLb3VBQlNmdDhZ?oc=5",
-   "published": "2026-12-09T23:00Z"
-  },
-  {
    "id": "1a8738a9790d",
    "cat": "development",
    "title": "Florida Polytechnic University and Greater Orlando Aviation Authority Partner on Aviation Technology Research and Workforce Development",
@@ -545,6 +554,15 @@
    "source_site": "https://www.yahoo.com",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRTc2dmtpcHp3alZuTnZmdi15TEFqalRRVWF4b29qV05MYS1NcjI2RWVYM1RTZTN2WnFPR3NXOElibHJnUHpiNXJhR2RING5udVl6OFFidmxnb2lXSXllUExEYVZiNUEtSmVwdDlDRm1OZVROSHlmSDh5bGRHMEpTUDVXTXZjZnN2UFFTS3V3?oc=5",
    "published": "2026-12-09T13:12Z"
+  },
+  {
+   "id": "f62704d71a37",
+   "cat": "development",
+   "title": "Firefighters evacuate residents after fire at Orlando condominium community",
+   "source": "WFTV",
+   "source_site": "https://www.wftv.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaUQtNG9pcHl3dHhERW1KZDZRelo3YTFrTF9XVGUwdEJ0NFdZUGFNdW00dU9IUk9iSTA2ZXRrVmhtTHR5OHRTVi1HWm9mLVhuc2lORXJ0a3F2TDdyTkVuei05ODVEQ2hxLU5tUFRBdm5zZ3dwVG5iQWJ4cHhvNFp4Vkx3U1BCczJqTmQ3bTRfS2JmeF9VWU5zT05MaEtHZmRETzNBaXphRjF4NDJMbTVN0gHDAUFVX3lxTE1Ra05Pa3pWSkNEWnRSNUJteDJwM3hyTW1sRG9ndEVsVHFvRFNVLWxUTkJITWd4TFI5M1NOaTZBUVFwejYzb183WGNQWWRoQ3R6M05vV0dUUDlIckVxX0pDbU1Hc05rMVA3eGY2S2l0ZDVZeFRpM3VZSTg2RzNkejdxOHB1X2c4NjNnR1RLZU1Fd1FSaVY5ZVduUUxlVFF3OG14SHp2YVRNV2V6ekNYNVpXcEtqYUJPUDIzanVsZW45ZUI1dw?oc=5",
+   "published": "2026-12-09T13:08Z"
   },
   {
    "id": "efc217a77065",
@@ -583,13 +601,13 @@
    "published": "2026-12-07T08:00Z"
   },
   {
-   "id": "a653a7c2e01c",
-   "cat": "dining",
-   "title": "Watch What’s on the menu at Winter Garden’s new Flatlands Bar and Grill - FOX LOCAL Orlando",
-   "source": "FOX One",
-   "source_site": "https://www.fox.com",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc29ubU9MV3VXblpHaGJ1QXNpR1Q4cHJZazY3WWxkZkExaHZKUU9TdENzREtsRHJwSG1fTXowal95bDAtUkExZTFlNDJBODZHU0dWMlFnQnAwT3BncEs1XzZpREJWdWhTZU5FX0ViUllhVjBvNVVjdm1YOFJtUXppZnZidFo5REZZSXEzbU84eVpsSDdaQUpPdHdaU3RaaUZreEJTT3o1bmFvS2NjSmUya2lMUVJYeGJ4?oc=5",
-   "published": "2026-12-04T08:00Z"
+   "id": "cbb5359b9c91",
+   "cat": "development",
+   "title": "Historic Central Florida flooding threatens to reshape residential real estate market",
+   "source": "The Business Journals",
+   "source_site": "https://www.bizjournals.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR1YxeURDNE40NUU3dXp3U2VPdHFIOFRGVExSdkpLY0xmQlF1aG9IMXRWZENIOWxrZ1V0WlctU3cxV1NrLS1QY0FHaUtZZkw5aDh2VGJyQW5XZHhpQnpJZ3NSMEtPYXZHZThETnFjdnBlT0FWWWpKWDBfMWRHMDhvUDlqbGJvemRjZTVIdHZUMjItWGxRczZDTmNrRHVBVWp5UHhlR1FMOHRrWk0?oc=5",
+   "published": "2026-12-06T08:00Z"
   },
   {
    "id": "b726cfe9a13a",
@@ -610,13 +628,13 @@
    "published": "2026-12-04T08:00Z"
   },
   {
-   "id": "e37e3bbdedbc",
+   "id": "a927f48b7a8d",
    "cat": "lake-nona",
    "title": "New SR-534 expressway plans could bring major traffic changes to Lake Nona",
-   "source": "Yahoo",
-   "source_site": "https://www.yahoo.com",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS3lFcW0xT0VzNERYNjRBNF9aSUxxMkRGZ19iSnlGZXVsUE5GM1duNDN5TW82Ym5vNzhIdU5aZmZMWHlJLThidUFmZjhMSWRBZGdIWFV2c0x0YlQ5Rjc2MmlpZ1NMLTdzVG9QQ3BiVlNkWXRVY1czRkp4ZTh6UHpNWmt2VVh1U1VBUll3?oc=5",
-   "published": "2026-12-03T08:00Z"
+   "source": "WFTV",
+   "source_site": "https://www.wftv.com",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV19mQlJiQmdCd3oya182WXRIR2dBQjV0VkZWR2Q5TTR4dnAySzdXNXIxVWJnXzdPWldFZ3RvT2dRVGNzTjd6dW9rcnJfOUlsaDA0UkFZems1MUpWdVdibGZTUUl0WWJyQ05YZzQ2M25KX1ZKZEFZT1BuNlR1Rk9NUXpBUU1LM2FUeU5WbnpvLUZrWVJOQlM1TGFiVTl5UkZ5MTNFWWZFbkRnMjNfVkRoT1NhejNRVWhEQ2J6dXFzOGo4THZVb2FFcTRFQdIB3wFBVV95cUxPNWtwbXFMdlQzbzkxSlh3QWFid29iNlQycXpFQm52NzAyZUlFNVdLSG9KWkkzSlV4b3BCLTRSY0VQUHN3TGtCSmxfNTBCS25OdDF5TG9uQ0NuUjZ2Z2VTNGFKWkV5YWtjbE05clRLY2ZxbEtKTnRXOVFQLWw3ZGV0SnZTQzBNYXpVMGotMThHQUVYdklRVThYVXR0Ukx0RU40ZWo5TlE5Y0FhcUVqbWlIVThxQkV2RGoxWUZfVjRDWFJUc2s2YWJJU1loWXJMdE9GaE9qWmxLdFNhdVlHbGFz?oc=5",
+   "published": "2026-12-03T19:50Z"
   }
  ]
 }
