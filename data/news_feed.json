@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T05:14Z",
+ "generated": "2026-12-18T12:38Z",
  "max_age_days": 21,
  "source": "Google News RSS search feeds (news.google.com/rss), one query per category; headlines and links are the publishers' own.",
  "categories": [
@@ -52,6 +52,69 @@
  "errors": [],
  "items": [
   {
+   "id": "f7fbed9ebc88",
+   "cat": "mco",
+   "title": "Orlando airport expects 3.3 million travelers for Christmas, New Year's﻿",
+   "source": "WESH",
+   "source_site": "https://www.wesh.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcW5veHlUUGhqV19vdktCcURXT3NwdHlMNEc4S1g4bEh0d0RLSmR1Q3FXaWpkNkoxOWlHd1k3T1IyYk40WllOSmZKd3gybnd6Vkx5bEpvdVU2YjRmT3ZTU0pKN2Z4cW5YZ25HYkt3LWhaZmxLQnVDT2d1VTNYV1hoU0ZCaG1fRkFEaDdrdWFvSUYtOUlsM2M0a2hn?oc=5",
+   "published": "2026-12-18T12:33Z"
+  },
+  {
+   "id": "8d5e9d224f2c",
+   "cat": "mco",
+   "title": "Holiday travel rush underway at Orlando International Airport as millions prepare to fly",
+   "source": "WKMG",
+   "source_site": "https://www.clickorlando.com",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOV1AxelZ4WTNUM3cyX2FEejQtYTFaWGtkXzNWSk4wRWdfMXN4YzhMMWhuUmo5REl0cmJEN0VpTHdvNDA4R1FTcGFsWlpCYVgxMGlaSDRPZGhzanlZV21xenphTzY3WlJHM2FxYmF5MFYwLU90Tkp1eUdqS3JpbDFYc253Ty1SOHNpbVc5aWRncm45bktnUERPRzlkdjNpaFJXQWZIQ3NhLWFuei11M1ZqR1piRXY3SHdJRktUYmUwREVUWUc4NTdRY2Z0dUx2ZTZGOUJxYmMzNA?oc=5",
+   "published": "2026-12-18T11:51Z"
+  },
+  {
+   "id": "37eafa7477b1",
+   "cat": "theme-parks",
+   "title": "Universal Orlando Announces Massive ‘Sphere’ Concert Venue Located at Epic Universe",
+   "source": "Disney Tourist Blog",
+   "source_site": "https://www.disneytouristblog.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON1JTbjBEWUhlZUUyS3NCZHZJUVNNZlJzeGpmczh6WHhpR1V6N2lKSmZEbVA2RTZDMmQ0TzEyR3Q5R2VJeWJiSUtRSGxKbGI1TGtqdGdLY3VXNXA4NUtWSjU5aEhyeXZMcUJxYTU5Uy1VM3k0SGNLeFU4ajdadnRQS1cwX05wblMyRHBpMnlhNlZxQTVieTVSYjhUalE5aHFvMUNMYUFBamgxS3VqNFFHSm5oVEVhYUk?oc=5",
+   "published": "2026-12-18T11:15Z"
+  },
+  {
+   "id": "54b1def4916a",
+   "cat": "mco",
+   "title": "Holiday rush will bring 3.3M travelers to Orlando International Airport, officials say",
+   "source": "Orlando Sentinel",
+   "source_site": "https://www.orlandosentinel.com",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT241SkhHQTdvcEEzN2dJMW14UWtQSDZRZjdKZTlzMEc5X3FYWFM3bG83dGtaWnplMkhUbk9TR3k2czJjS1d1NUp0WGl1TDRWTG5VTEF6VG1vSWdrZER6WXlnb3VubDFkSUUzNVJvY3RmZW5zbi1YY1F5Tm0xSmUzcVB2ZUZKWGFSQm40T1FaRGNsT0lxUk4xaE1YVEN2QUMxalQtWDlWRlQzdjJTb2NDazF2OHh2VnNqTW5nZklxT2NzVnRHcC1VQw?oc=5",
+   "published": "2026-12-18T11:02Z"
+  },
+  {
+   "id": "ef384443daa8",
+   "cat": "mco",
+   "title": "Maxwell: Granny pod. Food truck. Bus stop. What would you do with MCO’s old trams?",
+   "source": "Orlando Sentinel",
+   "source_site": "https://www.orlandosentinel.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zcGNoOVlhU2t4VWh0THFVTUUxdWFEclJrZERxLWxkR1ZEdUxjb3hFbmJEVWFjTDhpbk9JcHRCakRNLTRhTC1IU2lIa0xQdHA4TGN1ODNrSy14dU0xaEtSYUZreDMwWEoyTTF4OGlIaW5oUm8?oc=5",
+   "published": "2026-12-18T11:02Z"
+  },
+  {
+   "id": "92a2516eec4f",
+   "cat": "hospitality",
+   "title": "Visiting Orlando in 2027? What the Latest Tourism Data Reveals",
+   "source": "FTN news",
+   "source_site": "https://ftnnews.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUGVQdkxMT05PT0lEOERsVVQ1dlZWOGlLZFdxamQzZm5BZ0pxb2tpU05CbzRjc1ltZkZPRTA1SkU0WXV1b1JELUpSWnlRazY1NmkzanlocXJwUXc4YVYyUDU0dEF6WTE1WUd4WF9yVk5maGV3Z2N4MFlHMVlySE9FWkp5Ni1sTWxtSGVsbThYV2RVUG1ZNUg0NXZKS0JvQkdh?oc=5",
+   "published": "2026-12-18T09:36Z"
+  },
+  {
+   "id": "cdf8d21ccbb1",
+   "cat": "theme-parks",
+   "title": "Sphere to develop new venue at Universal Orlando Resort theme park",
+   "source": "Headliner Magazine",
+   "source_site": "https://headlinerhub.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORjJEeEhoRGZBX3huZ2dEaFF4OV8zcEEzZDJudE41c196SUJhc3NjdWMwZjA0QUkwZGhpOVNBQ2RjNTB2S3k3NWpjS0d4YU5XT3dta0MyZzk1c2ZHUU9lQi12WjlkTTJ4eGUtdGROUkI2NUlsYy1WYnJCbVRYUkxaS2xzRTcwMFJtaU9VYjkwM3NxaUNGMHdCdUpBMm0?oc=5",
+   "published": "2026-12-18T09:24Z"
+  },
+  {
    "id": "c9cdd187071b",
    "cat": "theme-parks",
    "title": "New Fab Five and Walt Disney World Jackets Debut at Disney's Hollywood Studios",
@@ -70,6 +133,15 @@
    "published": "2026-12-18T01:29Z"
   },
   {
+   "id": "c6eb13171394",
+   "cat": "theme-parks",
+   "title": "Disney’s Blizzard Beach Closure Extended Through Saturday at Walt Disney World",
+   "source": "WDW News Today",
+   "source_site": "https://wdwnt.com",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQTBzQTlDVFRtWnM4RDgyMy1qWDhNT191UVhGZm1RRG4tNGVJUjctUy16WGQxeTZKbVIxcUotR0FDeU5JUExpYXphNXUxZTJBVkdwM1pqaDdCSFA0R0dEeWRZQUQ0TU5oemJVUmwzZ3JyQkdQMngyVjlPOVZOVE9BSUVYbWpiTUlVMmp2T0kxSUN2UUhVSS1aejVmVDVRaHVPS2pKT1JGRQ?oc=5",
+   "published": "2026-12-18T01:06Z"
+  },
+  {
    "id": "3ea24abc9f66",
    "cat": "theme-parks",
    "title": "Manatee rescued from GA now recovering at SeaWorld Orlando",
@@ -77,6 +149,24 @@
    "source_site": "https://www.fox35orlando.com",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWkR6dHFzUXlMLWZKQlZCQVZkUWVjaEhJZGs5TmVsOUhNUjZDZ0VtenZNRmREd2dJMUNfY1lOR0lFdjVtZHZwVVU2Y3ZRVkVfdVRlN0VRbXNaNE9UckViaHNRcUhmSVNuU0hjeFd3R2tRTmltUnlJaW9OZmlGbzAyY1ZYOVlrWFlIaTZGTGNpRTY1Y2s?oc=5",
    "published": "2026-12-18T00:50Z"
+  },
+  {
+   "id": "20faa1bbdff8",
+   "cat": "theme-parks",
+   "title": "Sphere planned for near Universal Epic Universe",
+   "source": "ABC Columbia",
+   "source_site": "https://www.abccolumbia.com",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDh0Z2ljd1lpb1JwTktMc3JSUU5DUzRjUGdubG5YT2RzU25KTlJhbjN4alVrMGd1QnFqM1AySWo3b1UzUEdIZWhoUDJiOUxpUmRwdFRfdFRfaGpEelVmUjIwM0FQa3otUmxqRTNJMnVnOEZJVm56eEIzYXBBcTNzYVBRTnNiRThBeGJ3UlhacmY?oc=5",
+   "published": "2026-12-18T00:25Z"
+  },
+  {
+   "id": "a2386cc2625a",
+   "cat": "development",
+   "title": "Stevens Construction names Steve Williams vice president of Orlando",
+   "source": "Priority Marketing",
+   "source_site": "https://prioritymarketing.com",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUnItOG5QNHVxZ1EwOEVBZmdFVkFKNG9pbFR2THVVZnUzb1lZNmNUZHcyTXV5dk83dlR2Z0I1eTI5cFNmWnZlbzRuRElYVWg0b3FNYTJXQ09iZUZ0UzU5dnpWWUgwNzhkZFNzbmdmT0JXWEJ4UGJsNjhfU1pOcGhabk9QbV9UU292Z3RPX1dXU096dl9ieWNaNm9kSlc5YkE?oc=5",
+   "published": "2026-12-18T00:04Z"
   },
   {
    "id": "2db166ae3c62",
@@ -88,13 +178,13 @@
    "published": "2026-12-17T23:29Z"
   },
   {
-   "id": "20faa1bbdff8",
-   "cat": "theme-parks",
-   "title": "Sphere planned for near Universal Epic Universe",
-   "source": "ABC Columbia",
-   "source_site": "https://www.abccolumbia.com",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDh0Z2ljd1lpb1JwTktMc3JSUU5DUzRjUGdubG5YT2RzU25KTlJhbjN4alVrMGd1QnFqM1AySWo3b1UzUEdIZWhoUDJiOUxpUmRwdFRfdFRfaGpEelVmUjIwM0FQa3otUmxqRTNJMnVnOEZJVm56eEIzYXBBcTNzYVBRTnNiRThBeGJ3UlhacmY?oc=5",
-   "published": "2026-12-17T23:19Z"
+   "id": "0a437234d29e",
+   "cat": "orlando",
+   "title": "Tesla Robotaxi ‘Hub’ heads to Orlando, smack dab in the middle of tourism",
+   "source": "Teslarati",
+   "source_site": "https://www.teslarati.com",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNi1QajFjd2ZPc2xZbF80LVRDTEJLMkp4dFBCMm5XRWtqYm5Ia2tDNWY0U1RMZWFUazYyYlhPRVNhOUNuQ2pIOHpub1dhMkFnOXNiQXY2R1ZVZkdObGdvZFFEMnBPNmM2cVhYX3hQdGdibk9DQzd4bXlBeHdSM1o3TXpYbUJ2cWlPMnh5eA?oc=5",
+   "published": "2026-12-17T22:52Z"
   },
   {
    "id": "ab52261e8990",
@@ -106,6 +196,24 @@
    "published": "2026-12-17T22:35Z"
   },
   {
+   "id": "5efecd442ec8",
+   "cat": "theme-parks",
+   "title": "Photos: \"Avengers: Doomsday\" Takes Over Disney Springs AMC",
+   "source": "LaughingPlace.com",
+   "source_site": "https://www.laughingplace.com",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQS1EWVN1Vkk3VzdnaFFrRFZyMmVuLVBSeVJCOHM4NVJfOHVsZ1F5X3VRbXRSdkNfVE9pQjBBM3pMVnF4Q2ZyRHRaekZJcUNHZVk5ZDl1SGVjUzZpOC1ZOWY5MkxQRmc1TGVNZjRJV0hkUzczVFI1dU1qTlBoLW56QkVkMlJaODhQekx2dzM1RWw?oc=5",
+   "published": "2026-12-17T21:54Z"
+  },
+  {
+   "id": "3bb89470074c",
+   "cat": "mco",
+   "title": "Orlando International Airport Advances Eight-Gate Expansion",
+   "source": "Aviation Pros",
+   "source_site": "https://www.aviationpros.com",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOalJSanJ6aDM4emlqY2hrcEROUklYQnk4Z3VSeGhUOFk3NHNmeXgwUWZBN2RmcHU1bHJnbmRNVTdVX080Zi10Q3IwckV2UllLWGN3ZTVCeHlVQzN3d09SNURCX2xCZFkwbWM2cy1QX3VKLTQ3OFp4b2JlWW5Od1F2VmxtNFJ1QUcxQkZMSFNWYkJHOGxJd3p4VDVwUmd4MnhTOEQzWGNHZ0llVzJ2aGpLNFFubHlMbTVBUlYxN25fc0JBd3dybi05RFFwT00yYUJzTVhXNFREUnJraVEyRU1hS2hycmtBQ0ZH?oc=5",
+   "published": "2026-12-17T21:40Z"
+  },
+  {
    "id": "b1d198bfebca",
    "cat": "theme-parks",
    "title": "Orlando Competes to Bring Iconic Sphere Entertainment Venue to Universal Epic Universe",
@@ -115,15 +223,6 @@
    "published": "2026-12-17T21:38Z"
   },
   {
-   "id": "a5728cd367c9",
-   "cat": "theme-parks",
-   "title": "Plans Unveiled for Huge New Florida Sphere to Be Built Next to Universal Orlando’s Epic Universe",
-   "source": "People.com",
-   "source_site": "https://people.com",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjcwbHF2anFQdGdYbzE5WmNLOVZhUHhrWllUQlN4ZGNpUXcteGYtQ1EtSWE1QU5lNGNGenhVRjRlclM4RmZaNENRWEhWRmVLVmF3Zmh3bENseGpHdzRORnhBbm1jWVJxcWtqUEdXUEQ0LUVXcHF4ay1hNjFmQzRocFduTlhCbzRtRFRlOVk5S0NldDc5b3ZHaTc2b0xpS3Y3UGVJ?oc=5",
-   "published": "2026-12-17T21:17Z"
-  },
-  {
    "id": "b46e783cea06",
    "cat": "mco",
    "title": "Why MCO’s Busiest Holiday Day on January 3 Won’t Automatically Pack Disney Parks",
@@ -131,15 +230,6 @@
    "source_site": "https://insidethemagic.net",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQX2RSc2d2U1pfMXByY2J2TXFFeVVCWnpwN2lBbThIUnNhUUlHdzBrR1QtT0pfc19zQS1ObHJoTzNZZ2hvZWJVZlJ4bDRyZ3lrc3N2UjFrNEZLZnZYczdMU3pKODVLVWtpRnZpX3lfNjktekJRMVQ1SS1MNUNXc1RVLTNncFR5RGpMUGtoSDBmMkZEckpFNlRTbkhSUHE1N3I3Mmc1WWo2MXJXUDlEeVhIQXhKWUxJZkxTQXZLV052OV95MzhVV2lVMkpFUFZNcG9ZdFliUkVhQ1JYRXk3end6ZFlWaGFVNFhPRlVJ?oc=5",
    "published": "2026-12-17T21:16Z"
-  },
-  {
-   "id": "cfc2baa43459",
-   "cat": "theme-parks",
-   "title": "Universal Orlando Refurbishment Schedule Updated With New 2027 Dates",
-   "source": "wdwmagic",
-   "source_site": "https://www.wdwmagic.com",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUm4wSGdxdU1kR0VkWkl4UGkyOGVMMXliUzd0VWx3MmxpWTE4aFZoVk54eFZKTzNpSXdSc3NocndCVUhZS21SMGg1bnlMOEJyOXNPM2I0SXBiRTRlQ1g1TWxxWUtJLWdJLTI5RUF2aExSaFJxbGNaMXY0MzlMSW1aemU5VWZoYkl5Y0piN2pIZjZMNHRpbDR6SVFTR3J4a3BUVk5KZjcySmZ4aUFjdjdlSmZUN0xCY2hiaUdzVVhVcmVEVi1BU0FLZDhrcW1HSTNzMVlyV3dMLXo4a2E1ZGxQRW54S3JQZw?oc=5",
-   "published": "2026-12-17T20:42Z"
   },
   {
    "id": "1ef8bb779bce",
@@ -169,15 +259,6 @@
    "published": "2026-12-17T20:26Z"
   },
   {
-   "id": "0a437234d29e",
-   "cat": "orlando",
-   "title": "Tesla Robotaxi ‘Hub’ heads to Orlando, smack dab in the middle of tourism",
-   "source": "Teslarati",
-   "source_site": "https://www.teslarati.com",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNi1QajFjd2ZPc2xZbF80LVRDTEJLMkp4dFBCMm5XRWtqYm5Ia2tDNWY0U1RMZWFUazYyYlhPRVNhOUNuQ2pIOHpub1dhMkFnOXNiQXY2R1ZVZkdObGdvZFFEMnBPNmM2cVhYX3hQdGdibk9DQzd4bXlBeHdSM1o3TXpYbUJ2cWlPMnh5eA?oc=5",
-   "published": "2026-12-17T19:50Z"
-  },
-  {
    "id": "1424eb553aec",
    "cat": "mco",
    "title": "Orlando International Airport Expects Over 3.3 Million Passengers During 2026 Holidays",
@@ -194,24 +275,6 @@
    "source_site": "https://www.openpr.com",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbVk4NTJsOGplXzZ5Z1p6R3JadlVqeXRQdlBPOU1oclY4b2tnekZmZWFZNUVVaFNuUUp6TzNRNE5GM3A5NTByRGo2WVctTmk1ZDU2NmVyUkc2Xzd6OFk1ZmNHVnhabmlFajlHN19PdUUxNFZzcmNVQ1p4MFNqdzJveDFUdUhiRDRDbWdjZ3F3WFh5eUFz?oc=5",
    "published": "2026-12-17T19:24Z"
-  },
-  {
-   "id": "50ad0dc19842",
-   "cat": "mco",
-   "title": "Former Walt Disney World President Jeff Vahle Joins Orlando International Airport Board",
-   "source": "Disney Fanatic",
-   "source_site": "https://www.disneyfanatic.com",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTnVyNzhaVHQ3V05zME5PcGdMQU85SWotT2NVLVFralBDV1hmR2xkc1FWS0FxdV9qUjIwcUx6TEg0b3IxQzVEcXB5VFdaOFVfNDUxaHFpNVZtMDd6X09fU1NRVXhhRE05TlpEWmE0ekdvOVJ5bVM2MXJvMHIzc29OTFVpYm1fMFBOZ1YtTjZRVmxaWG1scFMtenJ0ZnZvU1ktWFd2TE5hTG54aHozakZHaHUzZVEtempGMGJJVHBtTQ?oc=5",
-   "published": "2026-12-17T19:06Z"
-  },
-  {
-   "id": "25cb1a0eac04",
-   "cat": "mco",
-   "title": "Orlando Airport Holiday Travel 2026: Busiest and Quietest Days to Fly at MCO",
-   "source": "wdwmagic",
-   "source_site": "https://www.wdwmagic.com",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ3JlZzNoVUJaTTVKVmEwcndZako0cllCM3ZIZjhPNHdzdGhyMU9hajl0ZGxxRXUxUXVlNk92N2ZGRXp3S1kwMXpheWNhXzI1akswczllYi1CNmNXX2NQWTVTaGlobGZ3UEE3SnhwM3h3UmFzZVh2TWJIWGJBbFlDdHhtVmU3RC1sQ0ZpdEFVQ1hMeGtLV1RfckdTbFE1NWFnNnRTbHR5V2FFQzBsMDI0ZWl2UHdJdE5FNjJtSWVhVVo2U1FEV0FaOHFkUW1zWUJBd2Fla3RTSWxCUUp4?oc=5",
-   "published": "2026-12-17T18:54Z"
   },
   {
    "id": "e254324d4020",
@@ -232,31 +295,13 @@
    "published": "2026-12-17T18:36Z"
   },
   {
-   "id": "ec0716061baf",
-   "cat": "theme-parks",
-   "title": "A new Sphere may be built next to Epic Universe in Orlando",
-   "source": "Boing Boing",
-   "source_site": "https://boingboing.net",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWDB3eVlRdUVtbFV5UFh4S19NNjRZc3VaVVVEWG44Rm8weUZYZEU4MmJBSjZvanhCY3BQeFI4ZFd3UUJNdDlua1Jfd0JRYTlaZnhsel9EMXBVOE5QVVBCSmtjRV83alExSzdGVDNEZHBkTUtoeUJxalZydjM1aWtoTmwxYUw4VnZ5dFhRdkF1aW9CRmxpMjlXTVdrTVgyTEVqMEHSAacBQVVfeXFMTTB2bUdYRlB5RHl4SkJCSzNHN0hVY1A4S0hLV3JOSzB3M1lfQ3lCZEdXSnF0R1NjdkJiMUQtT19Xd1lPcWFaOFFIb0h3OUlaSlM5X3VmbnZQeEtrdTYxLU91UU9YS0I0TkFZNllDbWVQVm5kT1BfeTdNNGQxZWNPX2NlaWZFSUVhY2NDOGZ0d1pjTWtCSVFySnBzUHFHalhTZ2xiaV9wbUE?oc=5",
-   "published": "2026-12-17T17:32Z"
-  },
-  {
    "id": "c82eadaf32df",
    "cat": "orlando",
    "title": "Contour Airlines launches nonstop Orlando service from Cape Girardeau, expanding regional travel opportunities",
    "source": "KBSI Fox 23 Cape Girardeau News | Paducah News",
    "source_site": "https://www.kbsi23.com",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQmUyYTh6a0RzX1ZkMlpYNkN2Sk8tUW9Lc29TcnU5NGNXNFNuVV9Nc1pyWE1zQVlNOVhSU2p0djBJdUcxcFE0TzRhbHFsZnp2a1FhcDd1bjVKbGNZaW8wUFNhRFFYN3ZxRXNpY2g2Y3lzRExrVDFxYXF1R2pTZ2dvempoZF9fc0pDQkJ3eXdPald0b0lIRFp5T2JXQU5iNW5aVi05cXBlR2JKRS00RVRVaXUtMTAzWTU4a3NRYWVValZ3QjJ0ejE2aE1Ia0V3T2gyaTJBMQ?oc=5",
-   "published": "2026-12-17T17:20Z"
-  },
-  {
-   "id": "0fdca950de51",
-   "cat": "theme-parks",
-   "title": "Universal Orlando Mardi Gras Parade",
-   "source": "wdwmagic",
-   "source_site": "https://www.wdwmagic.com",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWkZLOE5CeE5qUjZUbnVHQUpPc1IzOXk5Z2Z6MEdUM1FQXzhtVDVhZFR1Yl82SlA5Y2toSzNJcFZmUVB2SUNHZTJqckl3NGF1ZXdMWDczZXYzRTBBNERYbG5HZjdzeGVIejRPVnIzcFZBUWFrMWh4MVpndjVjVFAzM3lHRUxMSmtjOU9ycGVVclBYYlFJTXQ2UFBsbFpuVldjUDNmNmZ4NC1QYmVLbllNd1o2RlZyRDVmbWtCVHRn?oc=5",
-   "published": "2026-12-17T17:15Z"
+   "published": "2026-12-17T17:48Z"
   },
   {
    "id": "1450b18ef1c4",
@@ -268,15 +313,6 @@
    "published": "2026-12-17T16:54Z"
   },
   {
-   "id": "f6d65fa8cd11",
-   "cat": "mco",
-   "title": "Former Walt Disney World President Jeff Vahle Officially Joins Orlando International Airport Board",
-   "source": "WDW News Today",
-   "source_site": "https://wdwnt.com",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT0pqOUl1aUxTMlBpUkJqeU5GZ0JZRGFmTVdVS3FOR2ZMV2NDazRKQUZiZE05RXd1N1pTazNiNnBubU53cjlrS0VpMWYzaEhQQlNvenBtdjVWc1pTZnlpNWNwdWxiQXM4OGEybzNKdktDVWctN1U1REU0MDdUd0JHMGNVNm1XWWlhMVdxa2Y2N2laS2tSY0lQNUFHdklyUUFWdDNHSWJ2aW5qNDJTaEtvZnZjdVB1WWpDNDFEZFhDN2JMdUE?oc=5",
-   "published": "2026-12-17T16:51Z"
-  },
-  {
    "id": "16c55ceaa8b7",
    "cat": "development",
    "title": "Orlando Suburb Selling Land for Mixed-Use Project",
@@ -284,24 +320,6 @@
    "source_site": "https://www.connectcre.com",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYXE5N3I0aWpVZlRjbXVvX1BzcnhvNXFiSUJGZDQ4QWlEYkdnQ3FoQ2JyMkdxczJOSU4wZFlNWGtfSFVTUHFrSzhMQTJkSDY0TUFYNmY2NWZpWlFyLXFkeW5ka0U0bm1CcjlkUHRIdklYWGhYbVdXVmtlVXRXQnFNbW9sSTEyX094Zk1ONkpB?oc=5",
    "published": "2026-12-17T16:23Z"
-  },
-  {
-   "id": "f4e685d9a8fa",
-   "cat": "mco",
-   "title": "AllEars TV: The Orlando Airport (MCO) Has CHANGED — Everything You Need to Know",
-   "source": "AllEars.Net",
-   "source_site": "https://allears.net",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQW5YMW5oai02R0xMTlpFcmR2RzFpYVNmUGV1Q2RtY3FPTWFTaGdhWWhfRk04MjhwU1B2YlN6Y3kwTV9pRU1GWUtYTlZLSkdOTklMVXJQNVJiT0FjSzNXWWpFenYxXzFRTVBDbjlXNzVQSVpSdGxOeVZOOGxXblk2ZzJxVGtXRTB6OFRiQ0tQTVJ2OWU4UzF6Y0pxelFSaWh0QlE4SFNqRTNjQQ?oc=5",
-   "published": "2026-12-17T15:29Z"
-  },
-  {
-   "id": "496847992d82",
-   "cat": "mco",
-   "title": "Former Walt Disney World President Jeff Vahle Takes Seat on Orlando International Airport Board",
-   "source": "wdwmagic",
-   "source_site": "https://www.wdwmagic.com",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcmE1U2VvcGdYQWg3SHB3c05CTlpLaUZkejZRMDB0R0lpb1ZDZGFKLUxscWFoYkE1am1ZaWpZVlI3N0w1VXVZbWpLOUVVb0FZU25FRC16Ry1hekNyaTlzNnV6ZnJ4M3pudExvX1RaX3A2U3BaeXNpYl9aY0x2V2VqMV9JVkRPZmVabTBUXzB3ZkVWWE5CRmNKbzB3V3NQeHgzMFFmNFgtbDJMSFRReE5vMkhZTkRPck05NEJ6NHNwWTc2UFAyZVJHeHFsRzNCbHBTaGxaWXBweHhqRUpQYTM5ZHZLR1pxb2k1ekZUVTdiQzlkaksydzFYcA?oc=5",
-   "published": "2026-12-17T14:21Z"
   },
   {
    "id": "648c32583e75",
@@ -385,24 +403,6 @@
    "published": "2026-12-16T18:11Z"
   },
   {
-   "id": "0c955f9673a4",
-   "cat": "development",
-   "title": "Third Lake Development Lands Kissimmee Site for 246-Unit Multifamily Project",
-   "source": "Connect CRE",
-   "source_site": "https://www.connectcre.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNWw3U1FwT0JKSVdRYWZCY1R0ejFMeUxOdzEtQmdXT3dfanM3c1FjVDBfdGtWYUVwNm91aXZVNU1JNmVJVm5ZRUdIWWRhOU5ySlRVUy1tdE5vcGZXLUJkVVBDMGhLOXhna3lWX2x6OHJJVjRneFFIZ3RxT2FGS28xc1AwWjFGa0F6cnZWSE1EUDRtTGFRTDJiT1o2ZlRqbzBFU1l6bnR0cjExaUVjNW1ycWJ3?oc=5",
-   "published": "2026-12-16T16:35Z"
-  },
-  {
-   "id": "492e6b30eb49",
-   "cat": "dining",
-   "title": "Food Pictures of Toadstool Cafe in Universal Orlando",
-   "source": "AllEars.Net",
-   "source_site": "https://allears.net",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XR1RzYjY3MFAxblB1RGFlajBzUXBpZ3hnMWFHQXJfMEZfUmstLWdCZ2VjQ2ZaY2g4anF3NFNHUi1PSVdQNF9xNmwyZlNkOUNBeXVjVFdkbUNrenpERVJKSmwtVnJQMjVIeUE?oc=5",
-   "published": "2026-12-16T14:24Z"
-  },
-  {
    "id": "4c5ddc35bb3e",
    "cat": "development",
    "title": "Tampa developer pays $7.3M for Kissimmee land, plans 246-unit apartment community",
@@ -421,6 +421,15 @@
    "published": "2026-12-16T13:28Z"
   },
   {
+   "id": "97071a93e04f",
+   "cat": "development",
+   "title": "Sphere Entertainment and Universal Destinations & Experiences Announce Intent to Develop a Sphere Venue at Universal Orlando",
+   "source": "Sphere Entertainment Co.",
+   "source_site": "https://investor.sphereentertainmentco.com",
+   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNczlyeHBlZEZhNUtDN09iV1YwRHo0cFZQc281cGQwOHJJLWdwUGRRNktxX284SHRTTE56MzJHNW9kbm1IX3piZEFTbXdzazdna3cxXzYyYXk4cnF4UGwxZEJMT3FFYXkyUFFhS25qYjFDdTB6M1E1LXl6ODgwQTVaN1dGUThqZzFSbjR6bktBX1lkQ0FfNFRtX3BLUi1pYjdUNkItOWF2RFp5VVB4VkZOc0g1NFppaHNxOVZHUnMzX0h2ZjdxTDJOd1doa1RPTURxck8ybHVGZFdQT0lLMXRMT3Q0UFdZbWdHT1VFZWhHbHdSYUV6cmtqV1JrMTJTOEJVQkZpUGZoWUl0NzRmZ1h6akZ4Q0N5a29RT1M4S2JGV0huUGtPQU9yUDhZdm5fMmE3TlZGc2Uxbw?oc=5",
+   "published": "2026-12-16T13:01Z"
+  },
+  {
    "id": "781c71de7ef2",
    "cat": "development",
    "title": "AdventHealth buys majority stake in mixed-use building near Orlando campus",
@@ -430,12 +439,12 @@
    "published": "2026-12-16T11:00Z"
   },
   {
-   "id": "275f1e668f33",
+   "id": "624362a384c6",
    "cat": "lake-nona",
    "title": "Jacob Duffy, Lake Nona , Linebacker",
    "source": "247Sports",
    "source_site": "https://247sports.com",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95aC1wdVBIV0JRUDNCU2l1YmJIbDZjbWQ4ZUtFN3RyMVBFU3p5bzdwaGJ5Q21YS0FmY0RScGVvTTZVOHBCLWVFUDhXTWkxNkowNTh0T19GWTM4bUZ1SUE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xM0s4T2NPN3dMdHFKWWM5YjFLQk5nSEc0czd6V0FpLWtOeUVnd3pfZUJnMEhkS0g0em13ZFl2dkV2OTVvMTBzNHViS2dOZjJyYnZFQmJ6QXZjZXJwZnpz?oc=5",
    "published": "2026-12-16T08:00Z"
   },
   {
@@ -592,15 +601,6 @@
    "published": "2026-12-14T11:27Z"
   },
   {
-   "id": "3927f2c9cf63",
-   "cat": "orlando",
-   "title": "Orlando tourism leaders weigh industry's future amid workforce, economic challenges",
-   "source": "The Business Journals",
-   "source_site": "https://www.bizjournals.com",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWlhtNHlqaWZyVDYtQmR2OHJ2Q2tla2JKRkR1OVhPcTdRUnktRUZPazQwSTMta05ndVpOOVphMDRZZWwtdW5zdHZOTW5feF9vX2M3SUlPajR4T0JNM0lPc29xWnBITTVIS1lGc0h0TjNNZXhkYlY2RndHalNWMXRZMmhqQVV6dnpmcTBRbG5xTkloZmlMdk1HX3RPN0pmM3hmckpMY2Nmd0JzZw?oc=5",
-   "published": "2026-12-14T11:00Z"
-  },
-  {
    "id": "b198819b5537",
    "cat": "dining",
    "title": "SHAI Restaurant & Lounge Plans New Restaurant in Orlando’s Oak Ridge Area",
@@ -619,13 +619,22 @@
    "published": "2026-12-11T20:20Z"
   },
   {
-   "id": "a71cf5180777",
-   "cat": "development",
-   "title": "VanTrust Real Estate’s Sunbridge Acquisition to Bring One Million Square Feet of Industrial Space to Orlando Region",
-   "source": "Orlando Economic Partnership",
-   "source_site": "https://news.orlando.org",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZXE3a0VoSEJCbEhXdlR2UWRvbmJlM1BxX3RBWWpIVEZMdkszVHNFc2lYYkdnaEwyNzVHNEJCaTdDN09wWTZmSFJ4MkJZXy1FY2gybFYtYW5yZFJ5R3BaMXI1c0haOHgtM0RLX1VTZWtJNUVlZVhRZUdmS1A2ZmRtZjVpVHB5bHF6VlpWeG9OWm94RDRqVE11SjViRlJEUmo5UkFkb2tYSThzMHY4SEIyaUpQNTJoanE5bGdWZEpyY3ZrRXEtUjFOenA1MzRtbHVldDF3MHZUd2NPUVluSXc?oc=5",
-   "published": "2026-12-10T20:01Z"
+   "id": "b6b47a5b73c8",
+   "cat": "dining",
+   "title": "New Orlando restaurants: Mangosteen, Little Dutch Bakery, Yami Cafe and more",
+   "source": "Orlando Weekly",
+   "source_site": "https://www.orlandoweekly.com",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTWlYZ293VHhnTnlISG9hVmt5WXpsNGxNZmhzOGxHZkFnaW1uVFFVVi1fM004cW1CRmZNZGVVc1JWTkJ4dWJEZ3FYWC0yUXBEZ1hDWDdUbWxsc1VycTVLNmNqcnVxdTNSZHpwMmxQTDZ4YmVCMzA2Qm5RMjFfQzVqNGZKOUc0TWktZmRuaGVGZm11d2xjX1llelNGVXRjT0JXZnY5NGRCYW05c0RiZjJ2NGY3NTBGM1pqakR6RmFJZ1g?oc=5",
+   "published": "2026-12-10T19:43Z"
+  },
+  {
+   "id": "22a6dc8acce1",
+   "cat": "orlando",
+   "title": "VISIT ORLANDO SEES THE SUNNY SIDE: Canadians continue to visit",
+   "source": "Travel Industry Today",
+   "source_site": "https://travelindustrytoday.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaElIWDYtQjRpdFRIbnVsamkwVk94ZlN3ZVJUb1ZWdjE4eTlMVHJHYmVXRHFDZVZnb1JUU09sTzJ1TE9BVU1maE1uNjlxeElqZm1kM3FpOTJpRzhCX1M3Zk1vZE9tZlFMYVp1YVh5M001a3N2SkRpTWFna3pnMDBGVEtRWUlhWFd2UjhYT3NyY2xRZ2Z0cERDWVFn?oc=5",
+   "published": "2026-12-09T20:37Z"
   },
   {
    "id": "375deece91bc",
@@ -653,15 +662,6 @@
    "source_site": "https://www.fox.com",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNblVtSWg2S0ZSa2NaSWtiU3IwSXNhRnF1RGEwTm1RT2E5dGNSdUFualFVVjg4Zk85MVhsQVNmOGdrSERIb2RqUG01VVVtVVdidWpIdHdyaE1IOUlsblplUmFnRGNmY3pUMi1ZdUtzczA1SWRpTk9pRlJZMkdPYV9GVGlwdmJvQzhsQW9LbHkzYzVpUF9YTThyTG1R?oc=5",
    "published": "2026-12-06T08:00Z"
-  },
-  {
-   "id": "4f40d836a287",
-   "cat": "hospitality",
-   "title": "Orlando Health, AdventHealth partner on hotel conversion plan",
-   "source": "The Business Journals",
-   "source_site": "https://www.bizjournals.com",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOS16SkFMdllXNjdPQXlLRlhEOUZHY1R4V2hjM3lMZlJfTVdRLTUzTUZZSURkSUF5NTJBVUhzdEZIbW9yVWNOdjBNcDVoUG9IRG9zX1N5Wk9uWHMzYW9iWDRMdVNDNUJRcHdpSnljcU8wN0FMTlVQb19uZXZOckhiZHdDTHdoZHpXMVN4RXZ6N2hZZ3U3c3hUZkZWQ0RkNTkybEc3dFk0Zw?oc=5",
-   "published": "2026-12-04T08:00Z"
   }
  ]
 }
