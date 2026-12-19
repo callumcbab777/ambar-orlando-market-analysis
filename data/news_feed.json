@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T16:59Z",
+ "generated": "2026-12-19T21:13Z",
  "max_age_days": 21,
  "source": "Google News RSS search feeds (news.google.com/rss), one query per category; headlines and links are the publishers' own.",
  "categories": [
@@ -52,9 +52,36 @@
  "errors": [],
  "items": [
   {
+   "id": "21efeb59e04a",
+   "cat": "mco",
+   "title": "Jacobs Selected for Orlando Airport Expansion Program",
+   "source": "cedarnews.net",
+   "source_site": "https://cedarnews.net",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSDFXVTVIbFhObHM4MllWNzRBb1F2TlNCYXluM3B0blk3Vy1GUVVaN24zcnRhOWtjcU13dlhDNzdzY3ZqdnV0WXRUbDEyX0lucDBVUHk4MUtjQWJ3WVpmNnNadUd1VWNKVTJPZWJXNW1SRjdJb2xDU3RqaHJtS2JGOUNqZW1XbzhXZnUyLXdXdGhQV0M2?oc=5",
+   "published": "2026-12-19T20:38Z"
+  },
+  {
+   "id": "2f6eea219dd4",
+   "cat": "theme-parks",
+   "title": "Worn Words on Walt Disney World Pavement Accidentally Curse at Guests",
+   "source": "WDW News Today",
+   "source_site": "https://wdwnt.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbW0wQmxpd2owbkNQZ0ZQUXpGeGtZa2VZUjJETjh3MEZQSGlzSjY0MnlZdV84SWE0Qlh0bkJndzRBRm01SC1BN3JHZU5VbUpxOUhUc1dxT2xXcS1uelItU2RJTmlULUtmZjJGd0ozUW5ackhsREVfS3BGQnBKTkhBQzlpbVdXN3FrcUN3QXJhUDJfQUpSS2R2bDhiSWZEZ2RH?oc=5",
+   "published": "2026-12-19T17:45Z"
+  },
+  {
+   "id": "0dac1a795e8a",
+   "cat": "dining",
+   "title": "DFB Video: Latest News: A Major Construction Update, New Beignet Cafe is Open, Sphere Coming to Orlando & MORE!",
+   "source": "Disney Food Blog",
+   "source_site": "https://www.disneyfoodblog.com",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVzRNNVprdmIwdzZtN2RtdDRyWW5ZaHY5OGRXaVdiTEtNSXBNOVNqOWFKQUQ5UXlfT3BkQjFIQ05YWVNIUm1nLVQtNGZPcF9fMXJNQlB5Z2xLeHRjcEVrcGNNWDUxdWZhOHdkenJCU2ZYeGNKOFk0VFV1clo1Y2dIU3RGWDA4WTg1b1ptdGlnM0I1NWVfdFlCUDZBWTVvcGpwODY3VjlfN0FqRlhwSk1OSTZlZm1kSDJzWXYyclZLRmhpcUR3c1VMeG8xMnpVT0hIR29PbVVyYW40dU55Q2xfUQ?oc=5",
+   "published": "2026-12-19T17:06Z"
+  },
+  {
    "id": "c4d2b7f82e38",
    "cat": "mco",
-   "title": "Orlando Airport Approves New FAA Air Traffic Control Facility",
+   "title": "Orlando Airport Board Clears New Air Traffic Control Hub to Replace 1980s Tech",
    "source": "Hoodline",
    "source_site": "https://hoodline.com",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZC14Mno0WGZyN0xja0k1MnVfeEtFa0lDRV82eG5VRnl4WE8yVjlPYzdOT0JmaE0xQkNndmJycGxDMGhEaWV5Q1VyQkFHbG42aUZfSmtzZEZtRjg1X0puZjhwYmNuMjFsVnQtZ3hGNWxjOFRsZDB2ZHQ3bWJzdmxRcmxhN0pIdzhXTndOQ3pVQmNUVUVKWWI4TVN6dF9lQ2VfTTQxWDVVTTVRUUVV?oc=5",
@@ -268,33 +295,6 @@
    "published": "2026-12-18T14:18Z"
   },
   {
-   "id": "e58dfc5e7e3f",
-   "cat": "mco",
-   "title": "Ex-Disney World president Jeff Vahle joins Orlando airport board",
-   "source": "Pirates and Princesses",
-   "source_site": "https://piratesandprincesses.net",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVk9nOWJ3RWhKZ0wyMmloejJMU25ZTXVnYnR3Z0swa2oycGN2eVp3c1lBd1VNaG9XTnc3d01LY1NzaVFSN2Uwc01MUnlwMndYVUg1SXpSTnAwUVFSUlpvLUNidkVBa1JzcmJGNzlNWmxkYXZJQTJUSkVQLU1uNTZUVHktUDBfRV9PbDhEMUNtMnRyVmdlV0d5RnhReUdvUUU?oc=5",
-   "published": "2026-12-18T14:03Z"
-  },
-  {
-   "id": "1a32217fd5f6",
-   "cat": "dining",
-   "title": "Orlando International Airport welcomes 4 Rivers, Otto's High Dive, more new dining options ahead of holidays",
-   "source": "Orlando-News.com",
-   "source_site": "https://www.orlando-news.com",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYV9vLVpoZmsxeFU2WlRMM3ZkX1hfUU9yQlFDRmNPUlR4Qm5wRFlTOEI0dWh6MWhmM2hOVndLN0lhandfUm5SblJlTmcwcGdDYi1uXzdsQU9VaXo4T0o4dF9NeTltMW9lc1ZQWUphT2d0Wm1fTFQ0MWlleklSYWZxNVlJR09OampnU09UUXM5cF8wMnVaNlFCd2lKUXZ2RlIwRm1fdThZbHluNzJLLXFrYmVZdHRxb0xPZTVzcVhPUjZCTGtzY01wMjl4Y0RGeWg5M2FoRmtDWGRjVEZjRk9N?oc=5",
-   "published": "2026-12-18T12:55Z"
-  },
-  {
-   "id": "9f0d430d2625",
-   "cat": "theme-parks",
-   "title": "Students get backstage look at strategic alliances, brand partnerships at Walt Disney World",
-   "source": "Rapides Parish Journal",
-   "source_site": "https://rapidesparishjournal.com",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU19MSjFyTWhPeDJIQ1J4WmNPcUViVEIwV0R6UE5mMEs4dzZaeFZpNkp4XzQ1SUd0ZzJqNlVBQnRvaGxLdkt6S2xJNUgxRDZBQXFjOXBjODZWRzQtVGJTT05lY0ZPRlhsMHJEVWhSM214WEVSTk02UDcycE1DV3M2R1BRaGFRMV9RM29hN2sxOVdscmxQeFJMdmxTWVNxU0YtMFQzZkV6UDJlMGlJcExHbnlDUkxLQUpHVGJkaEZNelRSVndwMjlXZWRkWjgtVldU?oc=5",
-   "published": "2026-12-18T11:26Z"
-  },
-  {
    "id": "92a2516eec4f",
    "cat": "hospitality",
    "title": "Visiting Orlando in 2027? What the Latest Tourism Data Reveals",
@@ -311,15 +311,6 @@
    "source_site": "https://www.teslarati.com",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNi1QajFjd2ZPc2xZbF80LVRDTEJLMkp4dFBCMm5XRWtqYm5Ia2tDNWY0U1RMZWFUazYyYlhPRVNhOUNuQ2pIOHpub1dhMkFnOXNiQXY2R1ZVZkdObGdvZFFEMnBPNmM2cVhYX3hQdGdibk9DQzd4bXlBeHdSM1o3TXpYbUJ2cWlPMnh5eA?oc=5",
    "published": "2026-12-18T07:00Z"
-  },
-  {
-   "id": "edcee174ad7e",
-   "cat": "dining",
-   "title": "Universal Orlando Reveals 2027 Mardi Gras Dining Package Prices and Participating Restaurants",
-   "source": "disneydining.com",
-   "source_site": "https://www.disneydining.com",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSlZWUTd5ZWNiLUsydlBZaW9HS3FDQjZoN0s0VDE4RThHaXluZ1I4ZWhEaDZmZUlIZzVLYXV0OUJ2RWV5Q3gzUVhtRDVHN3R5RFpzRFZScFJxZFZKeTZ5NFhJdElxRExsTER2R1A4c1RrQ3BCVUxQOVY2d2RfTWRzbDVXaHFZR3MwcnBfeWExZFh5ZmJUeW55VkFFalRoSHlXTWJNWlJyTFRNcFpJaE44SFRjdVhxblh1Ry1iUUIydnpoTndIYk80?oc=5",
-   "published": "2026-12-17T20:42Z"
   },
   {
    "id": "e254324d4020",
@@ -484,6 +475,15 @@
    "published": "2026-12-16T08:00Z"
   },
   {
+   "id": "5c6bee7b4ce4",
+   "cat": "hospitality",
+   "title": "Fast & Furious: Hollywood Drift construction: From demolition to testing | Universal Orlando Resort",
+   "source": "Attractions Magazine",
+   "source_site": "https://attractionsmagazine.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd3hVUDFvYzZ0SUhkQTd5eUVZMnZaVV8xODMzN0FLeGM0MWlCYmw0MjNxbGQtYU95UWRzZDE0dzA3UkhiOWJCWnhoTjRucktJRjNFUXpxZ0JKVi1xZmpFd0hIdml0Qm5VR3JBZ0ZZVDFrVWxQTWYyamFGLXUwMUZHakU4THlOX2E2SDZIUGVIeVBLYXBpRGlwYXJybkFQSXFxR2dSRWtPcWRhbFpFdlhwNlRIUTJPcHda?oc=5",
+   "published": "2026-12-15T23:45Z"
+  },
+  {
    "id": "4eeb32054cde",
    "cat": "dining",
    "title": "Shy Tyger to Bring Southeast Asian Live-Fire Dining to Orlando",
@@ -646,6 +646,15 @@
    "published": "2026-12-10T08:00Z"
   },
   {
+   "id": "b6b47a5b73c8",
+   "cat": "dining",
+   "title": "New Orlando restaurants: Mangosteen, Little Dutch Bakery, Yami Cafe and more",
+   "source": "Orlando Weekly",
+   "source_site": "https://www.orlandoweekly.com",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTWlYZ293VHhnTnlISG9hVmt5WXpsNGxNZmhzOGxHZkFnaW1uVFFVVi1fM004cW1CRmZNZGVVc1JWTkJ4dWJEZ3FYWC0yUXBEZ1hDWDdUbWxsc1VycTVLNmNqcnVxdTNSZHpwMmxQTDZ4YmVCMzA2Qm5RMjFfQzVqNGZKOUc0TWktZmRuaGVGZm11d2xjX1llelNGVXRjT0JXZnY5NGRCYW05c0RiZjJ2NGY3NTBGM1pqakR6RmFJZ1g?oc=5",
+   "published": "2026-12-10T08:00Z"
+  },
+  {
    "id": "22a6dc8acce1",
    "cat": "orlando",
    "title": "VISIT ORLANDO SEES THE SUNNY SIDE: Canadians continue to visit",
@@ -653,15 +662,6 @@
    "source_site": "https://travelindustrytoday.com",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaElIWDYtQjRpdFRIbnVsamkwVk94ZlN3ZVJUb1ZWdjE4eTlMVHJHYmVXRHFDZVZnb1JUU09sTzJ1TE9BVU1maE1uNjlxeElqZm1kM3FpOTJpRzhCX1M3Zk1vZE9tZlFMYVp1YVh5M001a3N2SkRpTWFna3pnMDBGVEtRWUlhWFd2UjhYT3NyY2xRZ2Z0cERDWVFn?oc=5",
    "published": "2026-12-09T20:37Z"
-  },
-  {
-   "id": "375deece91bc",
-   "cat": "development",
-   "title": "Person rescued from burning condo in Orlando, firefighters say",
-   "source": "Yahoo",
-   "source_site": "https://www.yahoo.com",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRTc2dmtpcHp3alZuTnZmdi15TEFqalRRVWF4b29qV05MYS1NcjI2RWVYM1RTZTN2WnFPR3NXOElibHJnUHpiNXJhR2RING5udVl6OFFidmxnb2lXSXllUExEYVZiNUEtSmVwdDlDRm1OZVROSHlmSDh5bGRHMEpTUDVXTXZjZnN2UFFTS3V3?oc=5",
-   "published": "2026-12-09T13:12Z"
   },
   {
    "id": "f62704d71a37",
@@ -697,6 +697,15 @@
    "source": "FOX One",
    "source_site": "https://www.fox.com",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNblVtSWg2S0ZSa2NaSWtiU3IwSXNhRnF1RGEwTm1RT2E5dGNSdUFualFVVjg4Zk85MVhsQVNmOGdrSERIb2RqUG01VVVtVVdidWpIdHdyaE1IOUlsblplUmFnRGNmY3pUMi1ZdUtzczA1SWRpTk9pRlJZMkdPYV9GVGlwdmJvQzhsQW9LbHkzYzVpUF9YTThyTG1R?oc=5",
+   "published": "2026-12-06T08:00Z"
+  },
+  {
+   "id": "cbb5359b9c91",
+   "cat": "development",
+   "title": "Historic Central Florida flooding threatens to reshape residential real estate market",
+   "source": "The Business Journals",
+   "source_site": "https://www.bizjournals.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR1YxeURDNE40NUU3dXp3U2VPdHFIOFRGVExSdkpLY0xmQlF1aG9IMXRWZENIOWxrZ1V0WlctU3cxV1NrLS1QY0FHaUtZZkw5aDh2VGJyQW5XZHhpQnpJZ3NSMEtPYXZHZThETnFjdnBlT0FWWWpKWDBfMWRHMDhvUDlqbGJvemRjZTVIdHZUMjItWGxRczZDTmNrRHVBVWp5UHhlR1FMOHRrWk0?oc=5",
    "published": "2026-12-06T08:00Z"
   }
  ]
