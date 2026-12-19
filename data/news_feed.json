@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T11:58Z",
+ "generated": "2026-12-19T16:59Z",
  "max_age_days": 21,
  "source": "Google News RSS search feeds (news.google.com/rss), one query per category; headlines and links are the publishers' own.",
  "categories": [
@@ -51,6 +51,33 @@
  ],
  "errors": [],
  "items": [
+  {
+   "id": "c4d2b7f82e38",
+   "cat": "mco",
+   "title": "Orlando Airport Approves New FAA Air Traffic Control Facility",
+   "source": "Hoodline",
+   "source_site": "https://hoodline.com",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZC14Mno0WGZyN0xja0k1MnVfeEtFa0lDRV82eG5VRnl4WE8yVjlPYzdOT0JmaE0xQkNndmJycGxDMGhEaWV5Q1VyQkFHbG42aUZfSmtzZEZtRjg1X0puZjhwYmNuMjFsVnQtZ3hGNWxjOFRsZDB2ZHQ3bWJzdmxRcmxhN0pIdzhXTndOQ3pVQmNUVUVKWWI4TVN6dF9lQ2VfTTQxWDVVTTVRUUVV?oc=5",
+   "published": "2026-12-19T16:53Z"
+  },
+  {
+   "id": "67f20ad1955c",
+   "cat": "lake-nona",
+   "title": "Lazy Oak Park Groundbreaking in Lake Nona, Orlando",
+   "source": "Hoodline",
+   "source_site": "https://hoodline.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUDhWMXNmdEhaT0hGOVNzQ1BDNjdIUkc3TnJsbmdTU19wNHFfRVdyeDlaOFE2di1OSkw2STM5SFJCczIzWGJ0WHJ0cl9GZ2tvWHVtLW95X1lsbm1CS09zMTZxSzQxa3pDYlMyamN5X0F4Vm5RSFZfOElPZzI3RmZ3U3YzM3lKbFR5Yml5MmZjOGkyR0x5SG1XYjJvdFBJZw?oc=5",
+   "published": "2026-12-19T16:13Z"
+  },
+  {
+   "id": "47a7dce5b3ba",
+   "cat": "hospitality",
+   "title": "Minions Annual Passholder Button Coming Soon to Universal Orlando Resort",
+   "source": "WDW News Today",
+   "source_site": "https://wdwnt.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ1NhbW1yNDhTc3gyRmtEcEJSZzRjRVdteHFvQlNFeHpDTE1iZXVHUThBOV96S0JSel9BTXdPMEtiMnNaT2l4RWFQUHB1ZFNOWlhBYjk4Mm9VekJBNlgtX2xUSkRwSXBKcUlmRTJmMThTaGhnMXc4cHVjQjgtZXZoMHdRQW5pVXBvMUdiRFFQZy1LRVVhQmdWc0x1NzQ2WUhs?oc=5",
+   "published": "2026-12-19T14:30Z"
+  },
   {
    "id": "21a0b25166cb",
    "cat": "theme-parks",
@@ -115,6 +142,15 @@
    "published": "2026-12-18T21:57Z"
   },
   {
+   "id": "37eafa7477b1",
+   "cat": "theme-parks",
+   "title": "Universal Orlando Announces Massive ‘Sphere’ Concert Venue Located at Epic Universe",
+   "source": "Disney Tourist Blog",
+   "source_site": "https://www.disneytouristblog.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON1JTbjBEWUhlZUUyS3NCZHZJUVNNZlJzeGpmczh6WHhpR1V6N2lKSmZEbVA2RTZDMmQ0TzEyR3Q5R2VJeWJiSUtRSGxKbGI1TGtqdGdLY3VXNXA4NUtWSjU5aEhyeXZMcUJxYTU5Uy1VM3k0SGNLeFU4ajdadnRQS1cwX05wblMyRHBpMnlhNlZxQTVieTVSYjhUalE5aHFvMUNMYUFBamgxS3VqNFFHSm5oVEVhYUk?oc=5",
+   "published": "2026-12-18T21:40Z"
+  },
+  {
    "id": "adcadb58b28b",
    "cat": "mco",
    "title": "New air traffic control facility could be coming to Orlando International Airport",
@@ -140,6 +176,15 @@
    "source_site": "https://wdwnt.com",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTHRid05WZnI1TjVwbnFlbHBaU0NFZ05pLUdPeVVTU0pPWHl5d3FOS1VuOWRELVBndlVJZWtqQnhiUU0xRDJMbXBMQXptcjV0d0hkLUhVQkJGeDNjY2c3a3QxeGxpZHpUUXhXUTVYaGhiY1dEbmtyVHFnaGxfUm5VM1NtRXRxTHBySmc?oc=5",
    "published": "2026-12-18T20:15Z"
+  },
+  {
+   "id": "7a7312ddf19f",
+   "cat": "mco",
+   "title": "Flying to Disney World for the Holidays? Orlando Airport Expects 3.3 Million Travelers",
+   "source": "WDW Magazine",
+   "source_site": "https://www.wdw-magazine.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YU2laS1loV0txTEhTRWRPTk1OZGUtdHFrclZIQUxIdkhaem9nNTlYZktMSjA0YkcxaW1zNXBNcEJDV3lkekZyeThlVS1Ca21pWnp2XzQ4ZWVFS2VmS1p1ek1XdXE0STAxLTFCYTgtNjFUaE0?oc=5",
+   "published": "2026-12-18T19:20Z"
   },
   {
    "id": "cd1a2db84120",
@@ -232,24 +277,6 @@
    "published": "2026-12-18T14:03Z"
   },
   {
-   "id": "b081621e8899",
-   "cat": "mco",
-   "title": "Orlando International Airport Getting 'Modernized' Air Traffic Control Facility Through FAA Agreement",
-   "source": "WDW News Today",
-   "source_site": "https://wdwnt.com",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOc0x1LUFFWFdaUGNnV09HU1g4MkdETDhMNWdRcHQxczlMUVlPOUxYcnBZQi11ajNidHFFS2VjazlPVnVsUE13VXRDeF9fUmtDM25WbVNRa3FSc25kT3ZzX1FUT0RqcktsdDUwTnFFRnhXQnNzczlsMHVzb09PQnRqVmJRSHJNaHozaHpyX21XVVJSN1dmckxROTVGM2NkaG1rQUVHWDF3ZlNXYjJoaEFpa2M0Nndsc3g2ZDZSdU14cXJfVDJ0?oc=5",
-   "published": "2026-12-18T13:56Z"
-  },
-  {
-   "id": "4362a0304bfb",
-   "cat": "mco",
-   "title": "Orlando airport expects 3.3 million holiday travelers by Jan. 5",
-   "source": "Pirates and Princesses",
-   "source_site": "https://piratesandprincesses.net",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTml3QjlhcXNzellyemlWclhXYWxUMG9ReGlkUll4MktGcy1ESnRXakhoaXBWREY3WEc1a2lGRUV3cUdnWjkyX2dyRDRsS2F0ZGlBZV9xMHZwR3BKSmszV1FjVnlweGxWdnRGTC1ZRUZYVzByS2RobzE3UUZNZUpCNGd1UWZHSWFEZE5RZWpsRHFsZUlGQmh2NlpBZ2s?oc=5",
-   "published": "2026-12-18T13:03Z"
-  },
-  {
    "id": "1a32217fd5f6",
    "cat": "dining",
    "title": "Orlando International Airport welcomes 4 Rivers, Otto's High Dive, more new dining options ahead of holidays",
@@ -266,15 +293,6 @@
    "source_site": "https://rapidesparishjournal.com",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU19MSjFyTWhPeDJIQ1J4WmNPcUViVEIwV0R6UE5mMEs4dzZaeFZpNkp4XzQ1SUd0ZzJqNlVBQnRvaGxLdkt6S2xJNUgxRDZBQXFjOXBjODZWRzQtVGJTT05lY0ZPRlhsMHJEVWhSM214WEVSTk02UDcycE1DV3M2R1BRaGFRMV9RM29hN2sxOVdscmxQeFJMdmxTWVNxU0YtMFQzZkV6UDJlMGlJcExHbnlDUkxLQUpHVGJkaEZNelRSVndwMjlXZWRkWjgtVldU?oc=5",
    "published": "2026-12-18T11:26Z"
-  },
-  {
-   "id": "37eafa7477b1",
-   "cat": "theme-parks",
-   "title": "Universal Orlando Announces Massive ‘Sphere’ Concert Venue Located at Epic Universe",
-   "source": "Disney Tourist Blog",
-   "source_site": "https://www.disneytouristblog.com",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON1JTbjBEWUhlZUUyS3NCZHZJUVNNZlJzeGpmczh6WHhpR1V6N2lKSmZEbVA2RTZDMmQ0TzEyR3Q5R2VJeWJiSUtRSGxKbGI1TGtqdGdLY3VXNXA4NUtWSjU5aEhyeXZMcUJxYTU5Uy1VM3k0SGNLeFU4ajdadnRQS1cwX05wblMyRHBpMnlhNlZxQTVieTVSYjhUalE5aHFvMUNMYUFBamgxS3VqNFFHSm5oVEVhYUk?oc=5",
-   "published": "2026-12-18T11:15Z"
   },
   {
    "id": "92a2516eec4f",
@@ -302,15 +320,6 @@
    "source_site": "https://www.disneydining.com",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSlZWUTd5ZWNiLUsydlBZaW9HS3FDQjZoN0s0VDE4RThHaXluZ1I4ZWhEaDZmZUlIZzVLYXV0OUJ2RWV5Q3gzUVhtRDVHN3R5RFpzRFZScFJxZFZKeTZ5NFhJdElxRExsTER2R1A4c1RrQ3BCVUxQOVY2d2RfTWRzbDVXaHFZR3MwcnBfeWExZFh5ZmJUeW55VkFFalRoSHlXTWJNWlJyTFRNcFpJaE44SFRjdVhxblh1Ry1iUUIydnpoTndIYk80?oc=5",
    "published": "2026-12-17T20:42Z"
-  },
-  {
-   "id": "1e355c91bd05",
-   "cat": "development",
-   "title": "Orlando's Thomas Roofing & Repair Praised for Condo Roof Replacement and Clear Communication",
-   "source": "openPR.com",
-   "source_site": "https://www.openpr.com",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbVk4NTJsOGplXzZ5Z1p6R3JadlVqeXRQdlBPOU1oclY4b2tnekZmZWFZNUVVaFNuUUp6TzNRNE5GM3A5NTByRGo2WVctTmk1ZDU2NmVyUkc2Xzd6OFk1ZmNHVnhabmlFajlHN19PdUUxNFZzcmNVQ1p4MFNqdzJveDFUdUhiRDRDbWdjZ3F3WFh5eUFz?oc=5",
-   "published": "2026-12-17T19:24Z"
   },
   {
    "id": "e254324d4020",
@@ -358,15 +367,6 @@
    "published": "2026-12-17T15:58Z"
   },
   {
-   "id": "648c32583e75",
-   "cat": "dining",
-   "title": "Chick-fil-A adds 4 more Central Florida restaurants by spring 2027",
-   "source": "Pirates and Princesses",
-   "source_site": "https://piratesandprincesses.net",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcTloVlMtY05vQjhzclhlTHZzWWJ1Rk4ybDZxbV9RQ3l1clZFUnZJVjhtQ0V5TE5vcEhMM1FBYm12aEpSeEp5M0RucnU4R1pDS0ZIdEprVFVraTBmeWFTZkpRRWstZlgxZzRVUWZibHV2VjYydHBhU0dsbFVwWEdWYk0tMDhOUXVqanJtMno0d0FER2dndm5sZzlEU0RJUHVOT2c?oc=5",
-   "published": "2026-12-17T13:02Z"
-  },
-  {
    "id": "ad2c8cf4e104",
    "cat": "lake-nona",
    "title": "NOW OPEN: AdventHealth Lake Nona brings whole-person care with a focus on innovation",
@@ -374,15 +374,6 @@
    "source_site": "https://www.adventhealth.com",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVXhydlpST2tUZEUybk5uOEt0S1FyNUNuT0FGdEp2QjRkVzFfRTA2YnFXSDRzMU1CV1FOTVN1Z2xmaFBZYUZxVjNfb1pLTW5iZjUyaHRCM0tCMk5BODBSSnZwbjB1MU10TEFUWkVEeTZGYTBVYnlEN1U5Z052ODh6eXJqMWhGYnVSRHFqdWV3WnBJVVE1ZU1xOU1NREo3MlZlYXBxeFFzSGQ0TnozZVE?oc=5",
    "published": "2026-12-17T12:00Z"
-  },
-  {
-   "id": "a28ff37fc8da",
-   "cat": "hospitality",
-   "title": "Eric P. Nelson has been appointed as Assistant Director of Food and Beverage at JW Marriott Orlando Bonnet Creek Resort & Spa",
-   "source": "Hospitality Net",
-   "source_site": "https://www.hospitalitynet.org",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tWUxpT0lKR1ExTWc2X0VSRUF5c3QySmc3N3JueEZjRkNLLVI4TmNGblB3dXlWdzdRd09OYy16bklUV0ZLTDRzX0M4TjctRkstRTlNbjh4X2g5MnNrWkdiNXBvQnJwQlVKenVWeTZjMmZYTzQ?oc=5",
-   "published": "2026-12-17T10:29Z"
   },
   {
    "id": "fe106c9e500b",
@@ -403,15 +394,6 @@
    "published": "2026-12-17T01:54Z"
   },
   {
-   "id": "5c3f604bdc9c",
-   "cat": "lake-nona",
-   "title": "Lake Nona wins Tavistock Cup, now let the real games begin",
-   "source": "GolfWRX",
-   "source_site": "https://golfwrx.com",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeDg5ZmlLeWtTMGJSLTFiSUppekxHc0VqRTFTZHMyUE1FUzR1N0l1M2pXUFZmTERieEJ4OHFqa0FIcnJjb3FVenlNMUZTeUZkXzRGN2h5WHJYZ2RtSGVVNmZnNnk0ZXNvaVE3LVJTTHBpVWhUUndVbEwySnZzaEpWc19wWDVfc1ZETVRHRA?oc=5",
-   "published": "2026-12-16T23:32Z"
-  },
-  {
    "id": "0f6df60d6f42",
    "cat": "orlando",
    "title": "News | Orlando's latest attraction may be a shining Las Vegas-style Sphere",
@@ -430,6 +412,15 @@
    "published": "2026-12-16T21:13Z"
   },
   {
+   "id": "ee5e87da148f",
+   "cat": "marriott",
+   "title": "JW Marriott Orlando Names Eric Nelson Assistant F&B Director",
+   "source": "Food & Beverage Magazine",
+   "source_site": "https://www.fb101.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPanJMR19sUjNHbXA3T0UxUmVTa2RzOWdsWk15SmNpcVVMMTBBWktLMkhIMUgzWUx0eklmNF9wVUhIeWRFRjlaNVVWemxlT1RZRVBWRjZoMXg1dGhDMVJGaC1UakJDWWpPRzlJSUYtM0ZMcTZzaVdUelhLeVlRb2s4cUlySDRqQmctRUFVSF9nM0ZHcGFqRmpKcnB0cXV3Z1Rq?oc=5",
+   "published": "2026-12-16T18:24Z"
+  },
+  {
    "id": "d5efd4ead743",
    "cat": "hospitality",
    "title": "Sphere Entertainment, Universal plan Sphere venue at Universal Orlando Resort",
@@ -446,6 +437,15 @@
    "source_site": "https://allears.net",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XR1RzYjY3MFAxblB1RGFlajBzUXBpZ3hnMWFHQXJfMEZfUmstLWdCZ2VjQ2ZaY2g4anF3NFNHUi1PSVdQNF9xNmwyZlNkOUNBeXVjVFdkbUNrenpERVJKSmwtVnJQMjVIeUE?oc=5",
    "published": "2026-12-16T14:24Z"
+  },
+  {
+   "id": "4c5ddc35bb3e",
+   "cat": "development",
+   "title": "Tampa developer pays $7.3M for Kissimmee land, plans 246-unit apartment community",
+   "source": "The Business Journals",
+   "source_site": "https://www.bizjournals.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMUpZMjBpUnVpZW9DSW5SRUpuWjF6T2xLMTBVbF81aTN6Um1JcXk2R2E5TXBVbDloVVdqMWJaUHV4VUc0bXZ5MG1GVWJ3R0h3dk9aNEhQOXNVZ0I3a3pxS1V4RkFoN1JVN2pHaVpaQW5rVGdzS3pmeEVHaDRTWnAta3BYQnREZmt1Z3RmMnR3N1pPZTVQeFdyaDJOSkNSOWhZU2ttSG5iVEdhbVk?oc=5",
+   "published": "2026-12-16T14:00Z"
   },
   {
    "id": "3f6761bfaa98",
@@ -592,6 +592,33 @@
    "published": "2026-12-14T14:00Z"
   },
   {
+   "id": "3927f2c9cf63",
+   "cat": "orlando",
+   "title": "Orlando tourism leaders weigh industry's future amid workforce, economic challenges",
+   "source": "The Business Journals",
+   "source_site": "https://www.bizjournals.com",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWlhtNHlqaWZyVDYtQmR2OHJ2Q2tla2JKRkR1OVhPcTdRUnktRUZPazQwSTMta05ndVpOOVphMDRZZWwtdW5zdHZOTW5feF9vX2M3SUlPajR4T0JNM0lPc29xWnBITTVIS1lGc0h0TjNNZXhkYlY2RndHalNWMXRZMmhqQVV6dnpmcTBRbG5xTkloZmlMdk1HX3RPN0pmM3hmckpMY2Nmd0JzZw?oc=5",
+   "published": "2026-12-14T11:00Z"
+  },
+  {
+   "id": "9c5a4767b7a1",
+   "cat": "orlando",
+   "title": "Magical Dining raises nearly half a million dollars for charity, Visit Orlando says",
+   "source": "Florida Politics",
+   "source_site": "https://floridapolitics.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWGZiVzlBZjBBTHhsWGFaVkZKWWFyWkFuT3dlb1NhUjl1UHpqTVBCNmoxaG9YcWN5T2c5c1hxdGx5ZHNuM21zRk5LVkE2V0kwYnpqaVhuaURlOG5GclRPY2U0MFpsLWYzUUJXcUdFUmVSRndwMmJXd2hGNk9xeGRRbmlMRVBHQlU1VGhqV2xuNWFabGVHOW5ZQmFtcEdDdUFSMjNtWmlsSC1xLWp6MmNTQ29fSGpyemk5eTdZd28wQTB1YlRGc1E?oc=5",
+   "published": "2026-12-13T12:56Z"
+  },
+  {
+   "id": "b198819b5537",
+   "cat": "dining",
+   "title": "SHAI Restaurant & Lounge Plans New Restaurant in Orlando’s Oak Ridge Area",
+   "source": "Whatnow",
+   "source_site": "https://whatnow.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSEtkQ3lzZGRKdGRUdVpjQjBzbnFjRzIwUVduSDNySE8zVDFRelAtVkJuQzYtOXN6VkkyMVNPelVoOWpZNGVkVFIyN3JIaWNQYy1ITl9CdVphSEZmV3Z4b1lWZE5iNUpXZFRITks3TklXcFRGOVp4RHE1WW92dUdyeXducWluTkp5M0JjNFJYM183R3g3NHdrUmxyM0dReHBZNkZ6Zk1scDJoUFZ3SHhlQw?oc=5",
+   "published": "2026-12-11T08:00Z"
+  },
+  {
    "id": "2bc2a1dfe5d2",
    "cat": "orlando",
    "title": "Visit Orlando’s Magical Dining raises record $476,536 for local charities",
@@ -652,15 +679,6 @@
    "source": "Avi-Go",
    "source_site": "https://avi-go.com",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwemJsUVVUaXViZXkxcjFWbHdvd2VYcmhEaHJpMnU1dmZmaS12WjRFeFQ4TGJZWUtWS2UyZV9sWDAyX0FYdDlFWDBXdDVoaE8ySmREZ3NMdGc1eFBsek5GSUVETEtPZFlscWgzQTQ0QzlBZjg?oc=5",
-   "published": "2026-12-09T08:00Z"
-  },
-  {
-   "id": "20b2afda2882",
-   "cat": "orlando",
-   "title": "DoorDash, Wing to launch drone delivery service in 2027 in Orlando",
-   "source": "The Business Journals",
-   "source_site": "https://www.bizjournals.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTFZMRFZtVHFhTG10dEJod2Y1ZVFZVW9jMno2bWhDbHNrajdmOWZWOVl2dll0UjJTenpTYlZHTUlhaHlaanpXVGpLOG5UWUhsOS1RZm0zVHpvOTlteFphSmM1UzVSa1g3amVNc2lSMWNYRXNBa0FNc2NyZ2g2Y0VpYzExS0xCM2QtOEJ4NTUxYkgxbXpUTTM0WnhfOHA5clJoVUVacnlDNmI?oc=5",
    "published": "2026-12-09T08:00Z"
   },
   {
