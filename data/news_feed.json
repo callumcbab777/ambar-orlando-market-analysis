@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T05:04Z",
+ "generated": "2026-12-19T11:58Z",
  "max_age_days": 21,
  "source": "Google News RSS search feeds (news.google.com/rss), one query per category; headlines and links are the publishers' own.",
  "categories": [
@@ -49,10 +49,17 @@
    "query": "Orlando tourism OR \"Visit Orlando\" OR \"Central Florida\" tourism"
   }
  ],
- "errors": [
-  "events: HTTPError"
- ],
+ "errors": [],
  "items": [
+  {
+   "id": "21a0b25166cb",
+   "cat": "theme-parks",
+   "title": "When did Walt Disney World open near Orlando, Florida?",
+   "source": "Britannica",
+   "source_site": "https://www.britannica.com",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOExfM1NKajVYVU5PVzNXOXNna0tUZlFWVkpYRDR6Qmg2NVBER0QxV2pTUllSbHlfNFZYbkV5ZVZ2YjJPZUpaRnU1aXJvWlRkT3NqWlg5OHZMZGFHRjYzTXdPQmYyVWNILVliTUdwT2VhektVTjlYTXNPRDJqY2lXbUVwczVMbWtQTVNiSmxsYzFqOW8?oc=5",
+   "published": "2026-12-19T04:20Z"
+  },
   {
    "id": "4823a62f9aa5",
    "cat": "theme-parks",
@@ -144,6 +151,33 @@
    "published": "2026-12-18T18:30Z"
   },
   {
+   "id": "2cd35d7c6cfb",
+   "cat": "events",
+   "title": "Orlando Magic Create Holiday Memories for Underserved Children with Star Tree Holiday Party and Gift Delivery at Kia Center",
+   "source": "NBA.com",
+   "source_site": "https://orlandomagic.com",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQy1JY3lXLXNqSTBKVndpTGNqM1E4WEtSdHNfQnNrRGU0MmxiWDNJakFMM2JmWjdmVnQ0Sm5yLVlTeE5XbHpqQTJUTFdNZGR6eFFyZnVrRFJpSzBOMzRlb2p1RVVlLXd1eEgxV2tXVVAtYUc4WUJzVXFuekhNSmx5VFd2MTlrOVJXWjFIaGJla0hRYkRXTkFnMDdoVjRvbmJ0X1pfemdEUGdySlFoYzlMQXVaWExlM1YwMWEwUVo1cDlXeThBYWgzQWpRRzlxSElpdXRDX0RZLUdobklMTmJsWEwySU1QdmU3ZVBTc3VPeEVkREJQ?oc=5",
+   "published": "2026-12-18T18:00Z"
+  },
+  {
+   "id": "dd1a33036f92",
+   "cat": "events",
+   "title": "WWE® SATURDAY NIGHT'S MAIN EVENT SET FOR MARCH 6 AT KIA CENTER IN ORLANDO",
+   "source": "WWE",
+   "source_site": "https://corporate.wwe.com",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YeDZJREJ6S1N5MDBRYVhUY3dJMkM3Z1lsV09wVmVESm1QUUNVRGh1YndzYTN5MWk4VkI1RjVmOERZOFUwZmZHX3VRTW1SdFgwdjFMRHpsVi1pcHJFUUZYR3lwbVg?oc=5",
+   "published": "2026-12-18T17:00Z"
+  },
+  {
+   "id": "91ef9c776285",
+   "cat": "mco",
+   "title": "Orlando Airport Board Approves No-Cost Land Lease for New FAA Air Traffic Control Facility",
+   "source": "Avi-Go",
+   "source_site": "https://avi-go.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfVnRFLU80QWUwWW56MkhNellnZ0JGekl3MEhyZ21SWTU2S05XcUttZnJhd05abzl4Y0FkVnBGUG9aQlRMMVlmMzFLbUU0SUVaYWtFaVh2VWJUYnhnZ1d6cVFOWmt2aThjOTc4cWJRdEo4SUk?oc=5",
+   "published": "2026-12-18T16:56Z"
+  },
+  {
    "id": "da3309e1ab3d",
    "cat": "theme-parks",
    "title": "Walt Disney World Extends Park Hours in Early January 2027",
@@ -217,7 +251,7 @@
   },
   {
    "id": "1a32217fd5f6",
-   "cat": "mco",
+   "cat": "dining",
    "title": "Orlando International Airport welcomes 4 Rivers, Otto's High Dive, more new dining options ahead of holidays",
    "source": "Orlando-News.com",
    "source_site": "https://www.orlando-news.com",
@@ -261,13 +295,13 @@
    "published": "2026-12-18T07:00Z"
   },
   {
-   "id": "c9cdd187071b",
-   "cat": "theme-parks",
-   "title": "New Fab Five and Walt Disney World Jackets Debut at Disney's Hollywood Studios",
-   "source": "WDW News Today",
-   "source_site": "https://wdwnt.com",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUll6MGZCMUw2UGgwY0xWUXBhaWczSjNGSF9EMHg0cU1mVVl3a0JYRWNCREVYOGFsSUlBcEw0TGh1RHZ6UlhwOFIwSHJrTV9mWEdDTVVKNElWcUcyc0Z3TGZmbUEzd21XUVhlSHRnMDBQZWtQU1dLWEZkb1M4VkxSR1pZR21Rblc2VVNxUDNXSE9vZVA3Y0xLb3lxdG93ZFozM1MteW0zR0RWRFZRT1ZKN21qWXFmbkhRejg2Y3BfYU9BdXM2?oc=5",
-   "published": "2026-12-18T02:31Z"
+   "id": "edcee174ad7e",
+   "cat": "dining",
+   "title": "Universal Orlando Reveals 2027 Mardi Gras Dining Package Prices and Participating Restaurants",
+   "source": "disneydining.com",
+   "source_site": "https://www.disneydining.com",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSlZWUTd5ZWNiLUsydlBZaW9HS3FDQjZoN0s0VDE4RThHaXluZ1I4ZWhEaDZmZUlIZzVLYXV0OUJ2RWV5Q3gzUVhtRDVHN3R5RFpzRFZScFJxZFZKeTZ5NFhJdElxRExsTER2R1A4c1RrQ3BCVUxQOVY2d2RfTWRzbDVXaHFZR3MwcnBfeWExZFh5ZmJUeW55VkFFalRoSHlXTWJNWlJyTFRNcFpJaE44SFRjdVhxblh1Ry1iUUIydnpoTndIYk80?oc=5",
+   "published": "2026-12-17T20:42Z"
   },
   {
    "id": "1e355c91bd05",
@@ -286,6 +320,15 @@
    "source_site": "https://bungalower.com",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMVR1ajV1SXozbXNvMVE0SThTeWhWcnFPYV8wMGQxTFZ6eVdNYlVfbF9QYnBvSHd5U1lrYWx0U0phSWpHa2NSTTNiYWRpSW4yQkpPN2hHX25FVU5DTzczQm5TbTRmVk1JZ2dUTjNvZS1PX1pidl9fWmJmdmI1UWhSbG1NYmIyZW9COS12V0p2cTFlWEl3aU5XRGp1OC1peG9YRWE0dDRzV0pxTEo2bmxOaHZSNA?oc=5",
    "published": "2026-12-17T18:52Z"
+  },
+  {
+   "id": "ce61a14902f2",
+   "cat": "events",
+   "title": "UFC 337 Orlando: Strickland-Imavov Rematch at Kia Center",
+   "source": "Hoodline",
+   "source_site": "https://hoodline.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMHRTWjlyU0MtQ0szbTM2aENveE9YLWdaU3MybW5ZYV9zeXdtbnptRG94Si0wc1BjeG9hOUQ3T1lVNmJsNkdwUnFkSzMxT184eXBGUFh3eXl5a0Z4cVpBdlZLUmtpaExxb0JaZ2RyMHgtZDlXU3RGTUtUZDNLanByZklsdzRUYUd3ZlkzeGtLVG5mbFFJVjdDdmdVMGVrRUMyZ3hKemE4VUcyV1puVWc?oc=5",
+   "published": "2026-12-17T18:36Z"
   },
   {
    "id": "c82eadaf32df",
@@ -378,6 +421,15 @@
    "published": "2026-12-16T21:53Z"
   },
   {
+   "id": "1ae6e5dfedbb",
+   "cat": "events",
+   "title": "Saturday Night's Main Event set for March 6 at Kia Center in Orlando",
+   "source": "WWE",
+   "source_site": "https://www.wwe.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMmwxcDZfWnhzZ2o0S3puVVNEcFhNYzV3NXNramt4NVNpN3NVYW1aNWNFRmtYdjByTWN5amdxSUlWUDNuUnpTNWc0RXRDZktiR1Y0Sm1JblZjbm1xVUREOTFsbnRmaUZyNnkxdGdIbjRsbUJZUnJmQ0JKNlVwaWtWSGoxeExoMUpPZl8teTlkV05oOUk4VUl0d2I3eFU?oc=5",
+   "published": "2026-12-16T21:13Z"
+  },
+  {
    "id": "d5efd4ead743",
    "cat": "hospitality",
    "title": "Sphere Entertainment, Universal plan Sphere venue at Universal Orlando Resort",
@@ -396,13 +448,13 @@
    "published": "2026-12-16T14:24Z"
   },
   {
-   "id": "4c5ddc35bb3e",
-   "cat": "development",
-   "title": "Tampa developer pays $7.3M for Kissimmee land, plans 246-unit apartment community",
-   "source": "The Business Journals",
-   "source_site": "https://www.bizjournals.com",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMUpZMjBpUnVpZW9DSW5SRUpuWjF6T2xLMTBVbF81aTN6Um1JcXk2R2E5TXBVbDloVVdqMWJaUHV4VUc0bXZ5MG1GVWJ3R0h3dk9aNEhQOXNVZ0I3a3pxS1V4RkFoN1JVN2pHaVpaQW5rVGdzS3pmeEVHaDRTWnAta3BYQnREZmt1Z3RmMnR3N1pPZTVQeFdyaDJOSkNSOWhZU2ttSG5iVEdhbVk?oc=5",
-   "published": "2026-12-16T14:00Z"
+   "id": "3f6761bfaa98",
+   "cat": "events",
+   "title": "Orlando Magic, VIPRIPS Open Card Shop at Kia Center",
+   "source": "Hoodline",
+   "source_site": "https://hoodline.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOGN1dkVpNnZDZV9PN1NrY3FDUHVYR1ZCNFR6aXpGMnVjRHY4Qm15SDdrNTdhdE5PZVlnSm5JVlJGWmYxTXdzQ0tRU3Z5ekVNRk1MSnczYXJwWmctY3VxejNNR2d1MlhJdXE1SWd1WHZPeUxzQkMwM2d6TjZJSWhMUV9WZGNad3VtLWhYT29aWkxlY2d1ZjFyQnViWXQ2Tmo1Q1E?oc=5",
+   "published": "2026-12-16T13:28Z"
   },
   {
    "id": "97071a93e04f",
@@ -439,6 +491,33 @@
    "source_site": "https://whatnow.com",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmFvWlBnVGl3WGt2TjZ2R0xIYmVMa1BNbzc2eExzOGpjNnFRMVRuR1g1NWhCYWU1eHBzOHdvV2RMZWI5TFF4dzZBZG1xbml1czFMUGVEbjhXU1VqcHlwblAxS3BudnR3NVpITm1ya1dGRllqdjBaWWI0OVUzT1dNaHJvLUVGMHRicHFzM29hYzgtdGt3ZmZRMy1GOUNVaWlFSktBd1Zn?oc=5",
    "published": "2026-12-15T22:24Z"
+  },
+  {
+   "id": "8fb24ce23980",
+   "cat": "events",
+   "title": "WWE Saturday Night’s Main Event Is Coming to Orlando’s Kia Center on March 6, 2027",
+   "source": "The Main Street Mouse",
+   "source_site": "https://themainstreetmouse.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWXUxX2FjdUhzUXQ5Wm4wWGhYQUprbG4yX3ZhLThaTTh1YWFuRTNnM2tRMDkzS3RFVkVMU1RyeTRuM3F3dC14X0N1Nlc3NUxvV2dIRGgzYTJpMmRwN2RPMHViZzNrTm1Ed2dSMEZuQURDU1RuVHBOUmRJdW1FUTE3QlV6NW5UU2U0NldzQmlKOEVnZXZvc0FncFFZbGtqWEpMdGZDSFhB?oc=5",
+   "published": "2026-12-15T21:44Z"
+  },
+  {
+   "id": "7628826db052",
+   "cat": "events",
+   "title": "Orlando Magic partner with VIPRIPS to open sports card shop at Kia Center",
+   "source": "WFTV",
+   "source_site": "https://www.wftv.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN054eFhZMUF0MWtJSzE2UzYzZlVabnd4Q05Vcy1udWptRE9BVm13REFoRXFrZDNvVjh1QlVLVS1ram00Y0twRnZ1ZFEweVRGRnV0NXFMdGsyYW5MUllKUXVRcURDN2tycEt1U0NHSURsaVQ2aXk1MXd3eFF2WElDUFA2TnFhMUw2Y3ZQN28xUG5OMWh2elJPbEZ2U3BubTlQUml1bUpsSkJ3UWMxR1NiMzB1TS1kVFM5dElkYkNITE9DMzJQZ2fSAdoBQVVfeXFMTnlqbl9hbENHM3ZnXzFCYUpnRDkzaGdzSlFpY2d5cU5lTHhpa2dMUk9SLVlNYUJWcDh1dDFtWjhiNkhSNHJMRGlvVHZ4R2NDMEg0NWtWN0hpekJBNFZCbDR3aDFLZDNLNGFhWkI1QlBkRVF6MWJRcHRRUG4xRXFCUHRXbzZULWszMWdIbEQ1MFhpUkNEa2MwYzJmSUpzMEUyY2VWZVh0dTQ3dUc2UTk1SmEwSHVmM0thVVZ5MlFjem1uODVQZFRRZ01NQmdJcEFDdGFCMGtDTEtiTEE?oc=5",
+   "published": "2026-12-15T21:30Z"
+  },
+  {
+   "id": "fb9f42f9b4ea",
+   "cat": "events",
+   "title": "WWE Saturday Night’s Main Event coming to Orlando’s Kia Center in March 2027",
+   "source": "WFTV",
+   "source_site": "https://www.wftv.com",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVXk0SmNURlpsQ284c041MGROSFVGUHJaNkF4QXp2YWx6eklnSmVHajZTQmp4dWZiRTNNT2pRLUxXQ1JKZ2l5XzRkQkdIdkQ3Rkt1TkZlNlJ3eUhSRktzXzIyLTlPY3lJd08wVDlGZGRVeDZJc0NzUzhJd3RTbThHUXBMT3gzdWNCUkZoYVhEQ0toc05CVlJQdm0waGlqazltM2o1MU9ZSDJqZWZabzBLV3I2N21odnV1QmN1Z1o1Vld6LXhPcGo00gHbAUFVX3lxTFBpd2Zhb19HeXlWLTJldk9PXzRpcS1NbWMzcEI2VkRMd3ZwMTdvTm00VnBZQWIxSERONG5pZi1SUXVuTkFpZ2R2akZQYXVpVkl3bVdIRHdWYm5meFBLMGZNaE9ZcWJ3NTF4SElmU0NiT012N0laaVJ0OG92SnR3cW0wenhqSnc5MUV4WTYzVHE0V1IycEE1SVZnd3VaM2NHZ1Q2OTltRnI5YUpNMlhkV0Y3NFFGbnVzVkZMUDFDT0xwX3FXSl80dFNQMDI1RjBMbGxqUUphQ1ktT2FGQQ?oc=5",
+   "published": "2026-12-15T20:05Z"
   },
   {
    "id": "c2beb9c533e6",
@@ -513,22 +592,13 @@
    "published": "2026-12-14T14:00Z"
   },
   {
-   "id": "961ca7d0307e",
-   "cat": "lake-nona",
-   "title": "Opening of AdventHealth Lake Nona brings whole-person care with a focus on innovation",
-   "source": "AdventHealth",
-   "source_site": "https://www.adventhealth.com",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcGtBMG9ESk14dTk5STZJaXlSSnQ5eTVzdnczVnhraHppNnBieThKeEhZWVlINUFDWGlJSThVOTkzV2pidXA5clAtOXh6M2NsNm1zeVVzQ0pWbkhoQ0RSVno5NmJSWEdjOHdIejFZeUo2S2pveG5FYmVubTBGQ0ItV1ZQUmVPdl9BYkpGZmZHMnBYeG9xR0dHdE1QQk04RkJPVXZFWTdMd3gwdjJI?oc=5",
-   "published": "2026-12-14T12:00Z"
-  },
-  {
    "id": "2bc2a1dfe5d2",
    "cat": "orlando",
    "title": "Visit Orlando’s Magical Dining raises record $476,536 for local charities",
    "source": "Orlando Sentinel",
    "source_site": "https://www.orlandosentinel.com",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa2FUaWVKaXFTRUZWSzZVUE9NSlNBUnpMT1RwRFpTMzNyVVNhOTBndFJDYWlFVmVHd3lvZW93WXR4TXhna25henlJdUpSd19sZldrY1ptSDlpSjQ1clc5OGc3QWVfYzhLMW94cG5jM0lubTdIRVpsanp0Ym9SQnV0Q2V2VFREQ09HTkhGUlJJU09jVTNuSXFvUEZ1Rk5OZkJUMnFtekg2Mkx2Nk1yVjUtTkJJMlM?oc=5",
-   "published": "2026-12-11T20:20Z"
+   "published": "2026-12-11T08:00Z"
   },
   {
    "id": "45fc5fb776c6",
@@ -567,24 +637,6 @@
    "published": "2026-12-09T13:12Z"
   },
   {
-   "id": "79178512c9bc",
-   "cat": "dining",
-   "title": "Orlando Chinese restaurant closes 7th time this year over health issues",
-   "source": "WKMG",
-   "source_site": "https://www.clickorlando.com",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNlhhZXdkeDVYdzgtRVAxclh4QXd5WVRPS3E1bno4aGJoMWp1dDNjaXB3YmVzLTJyenV3dGNncXVJUkRRSUFienJtUVkxbk0zQmJWVUxJTkoxZ0VVWGhyMGRfU0l1YmJuVTAzOWZmd3JjT3Ytb1Qxb3dVR3hJUmREMU84aXRmOFZIcmVSeTd6ci1nTHU5SWY5MWx0bzUyQWNIRWFCMFAySk53QVQwaW1tMHgtaS1uSWdsQ2F6U1FTS1k?oc=5",
-   "published": "2026-12-09T08:00Z"
-  },
-  {
-   "id": "efc217a77065",
-   "cat": "dining",
-   "title": "Orlando hotel plans $11M upscale makeover, new restaurant by Michelin-recognized chef",
-   "source": "The Business Journals",
-   "source_site": "https://www.bizjournals.com",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbHZzSHg3WURvX1FlUVJrQWtyNHVIcmxrNFFxRG1nRTB6emtjOGh5N2Q5cWJ2NC1vd0pHZFh6N013OEtMcHMxZWNTM0JmYjI0Q2dua2l5bWtxM3FEMlFXRlJSSE5SQlNGV2RZS0hOY09pT05JZHZlOVFUZFJ1ZWFXd2hJdUMzWmlMalpELTlyN2hEVmNzNWZzWE9JT3N5Zmt6RDdhZQ?oc=5",
-   "published": "2026-12-09T08:00Z"
-  },
-  {
    "id": "f62704d71a37",
    "cat": "development",
    "title": "Firefighters evacuate residents after fire at Orlando condominium community",
@@ -610,6 +662,24 @@
    "source_site": "https://www.bizjournals.com",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTFZMRFZtVHFhTG10dEJod2Y1ZVFZVW9jMno2bWhDbHNrajdmOWZWOVl2dll0UjJTenpTYlZHTUlhaHlaanpXVGpLOG5UWUhsOS1RZm0zVHpvOTlteFphSmM1UzVSa1g3amVNc2lSMWNYRXNBa0FNc2NyZ2g2Y0VpYzExS0xCM2QtOEJ4NTUxYkgxbXpUTTM0WnhfOHA5clJoVUVacnlDNmI?oc=5",
    "published": "2026-12-09T08:00Z"
+  },
+  {
+   "id": "961947576c7f",
+   "cat": "development",
+   "title": "Florida Poly, Orlando Aviation Authority partner on research, workforce development",
+   "source": "wtsp.com",
+   "source_site": "https://www.wtsp.com",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNDNnTmFIaWJnNENkeFJwSW5GYUpWTlhYVVZEMlU2OWwycjFLR1J0aUNQWkdKbEV5aUdKYS0zeW16dHVlSE5VaDU4bENlbjNHa3d6cGE0TFJoY2JxSlNfVjA3Q1g0bUNmS0JJSV9PNlF2R0laekJkSTZYRWtndjIwYUNjaUpVSGF2N25WQ0dpeEVNYlNKQ0VpSElUSGQ0dHZiOEVnVjdBVTNadmpMWXNTNXpKdmFtRWc0VXdiV3d0SmszQzRQZUt3ejc5WlQ0bFJYcDVpaDE2clZtd3N1MlRreW92c2E?oc=5",
+   "published": "2026-12-07T08:00Z"
+  },
+  {
+   "id": "dc31dbe1eb68",
+   "cat": "events",
+   "title": "Watch Bowl games coming to Camping World Stadium - FOX LOCAL Orlando",
+   "source": "FOX One",
+   "source_site": "https://www.fox.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNblVtSWg2S0ZSa2NaSWtiU3IwSXNhRnF1RGEwTm1RT2E5dGNSdUFualFVVjg4Zk85MVhsQVNmOGdrSERIb2RqUG01VVVtVVdidWpIdHdyaE1IOUlsblplUmFnRGNmY3pUMi1ZdUtzczA1SWRpTk9pRlJZMkdPYV9GVGlwdmJvQzhsQW9LbHkzYzVpUF9YTThyTG1R?oc=5",
+   "published": "2026-12-06T08:00Z"
   }
  ]
 }
