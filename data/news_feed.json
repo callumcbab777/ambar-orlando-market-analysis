@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T04:54Z",
+ "generated": "2026-12-20T12:06Z",
  "max_age_days": 21,
  "source": "Google News RSS search feeds (news.google.com/rss), one query per category; headlines and links are the publishers' own.",
  "categories": [
@@ -49,7 +49,9 @@
    "query": "Orlando tourism OR \"Visit Orlando\" OR \"Central Florida\" tourism"
   }
  ],
- "errors": [],
+ "errors": [
+  "hospitality: HTTPError"
+ ],
  "items": [
   {
    "id": "320b56e09815",
@@ -79,15 +81,6 @@
    "published": "2026-12-19T20:38Z"
   },
   {
-   "id": "3af731251dbc",
-   "cat": "theme-parks",
-   "title": "Limited-Release 'Avengers: Doomsday' Medallions Arrive at Walt Disney World",
-   "source": "WDW News Today",
-   "source_site": "https://wdwnt.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWNZVWhsc3RSMEVNVmtqLUlnaUktck5yNFlGVnltZlJ6YjRWZGY0UWQtZEZvbU9XVzZtZXV6RW5TVTBaT1Vvd2hXX0VnRmppMFlRMVBTcG9YUkhtZjltQjlaYS1BV1R3TzhLcWhqWGVBZE9pQ0JpYkZqc3p5eURSRFN1Q1JsZFByelRlZWJBT2RjUk9NcndKN0pIYUJFbzRT?oc=5",
-   "published": "2026-12-19T19:30Z"
-  },
-  {
    "id": "0dac1a795e8a",
    "cat": "dining",
    "title": "DFB Video: Latest News: A Major Construction Update, New Beignet Cafe is Open, Sphere Coming to Orlando & MORE!",
@@ -115,13 +108,13 @@
    "published": "2026-12-19T16:13Z"
   },
   {
-   "id": "47a7dce5b3ba",
-   "cat": "hospitality",
-   "title": "Minions Annual Passholder Button Coming Soon to Universal Orlando Resort",
+   "id": "d30c1316400d",
+   "cat": "theme-parks",
+   "title": "BREAKING: Las Vegas-Style Sphere Coming to Universal Orlando Resort Next Door to Epic Universe",
    "source": "WDW News Today",
    "source_site": "https://wdwnt.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ1NhbW1yNDhTc3gyRmtEcEJSZzRjRVdteHFvQlNFeHpDTE1iZXVHUThBOV96S0JSel9BTXdPMEtiMnNaT2l4RWFQUHB1ZFNOWlhBYjk4Mm9VekJBNlgtX2xUSkRwSXBKcUlmRTJmMThTaGhnMXc4cHVjQjgtZXZoMHdRQW5pVXBvMUdiRFFQZy1LRVVhQmdWc0x1NzQ2WUhs?oc=5",
-   "published": "2026-12-19T14:30Z"
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGJvdkR6bFp2aXIxM01aSXVvXzNldDBPaHoyWVV1OWVyWmZSVm9YZ2FIUm9QcThEZXBsQ1VOdGZEWXk3N21uZWxxeWJiZFNPWTQ3ZlFYelNKMzZDYUFjTXBUT0xkV0dCdEVGWjY2OUVybTVONDVjU09WZWFpTXNoTjlZV0RWQ1Z3bkFhUnU3VEZ3UFpaNkJuZHQwS3M0ZFNoMXNYZXE3MjdWcXdaQzJDR3ZENU14ZWxZVkEzYw?oc=5",
+   "published": "2026-12-19T15:21Z"
   },
   {
    "id": "21a0b25166cb",
@@ -158,15 +151,6 @@
    "source_site": "https://www.wwe.com",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMmwxcDZfWnhzZ2o0S3puVVNEcFhNYzV3NXNramt4NVNpN3NVYW1aNWNFRmtYdjByTWN5amdxSUlWUDNuUnpTNWc0RXRDZktiR1Y0Sm1JblZjbm1xVUREOTFsbnRmaUZyNnkxdGdIbjRsbUJZUnJmQ0JKNlVwaWtWSGoxeExoMUpPZl8teTlkV05oOUk4VUl0d2I3eFU?oc=5",
    "published": "2026-12-18T23:15Z"
-  },
-  {
-   "id": "49ea4c41bbcb",
-   "cat": "theme-parks",
-   "title": "Universal Orlando Resort to bring back Mardi Gras celebration in 2027",
-   "source": "WFTV",
-   "source_site": "https://www.wftv.com",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR3I0NURZa0RYNW9OTUx5MGMtODF4LUNIbnNfRVZsT3JKREJWU0pkUXZpS1poY0FzUkRLcHE3REZNdEJDSDFZaU5TNHJlNmRyaXRxMXd1dV9NNHo5LWJrTkZlMEZmeWJpdGRtSkRFM1BQTFhoOGZyQVZNOW1ULVBlUUo3QWdOaC1OY0U2TEhITEdWYURDeExTT2Zlb2NEaEFkZUZ6Q0JjRXVYWkdGdFIydklraGxIVndkRlhOOW1hX1nSAdQBQVVfeXFMUFJGZ1ljN2xMVExDWVk1aTNqNzlLN1YxNDh6ODR6SXU0ZlpKb0pqS2tmRzVnR0owRk04NlV2UENTUU5KOV9jUWFidFBKZlUtRDRzYnRYLXQ1NUs0MDduNzFENDRWd25LT2hvWWNrOUpZQnVBb0JNT2Rtamp5eDV1Ny16VUNjdEE5aUU1R2xrZGJjMUlyY2dMM1Y3OEFBTURkdFRaaEd6QllKM0lWQ3d3TFotRWszLWhWbGhqdzRVVVJmWVJVdlVod0hnSzlmMElSZlRvNTI?oc=5",
-   "published": "2026-12-18T22:25Z"
   },
   {
    "id": "c1d243477d6e",
@@ -295,6 +279,15 @@
    "published": "2026-12-18T16:24Z"
   },
   {
+   "id": "5ff9d3363f6f",
+   "cat": "theme-parks",
+   "title": "NEW: Celestial Supernova Band Now Performing at Epic Universe",
+   "source": "BlogMickey.com",
+   "source_site": "https://blogmickey.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdFE0MDl3NVJjRHgxQnJTZ0xOOXdfV3ZUUmU2ZUcwcG1aSHB3RXB2SWR6aXV2Y1JqS1lNUldoVVcxTldZY2pxMFRZSzRxN1Q2dkNBZ094Mkx6WlBWelVtYmZLQXhUN3FzT2ZOb2ZqZFRMTk5RMThhYlhwU25VbFFYdXhnNC0tVi1zdHNzZmgtM2NKSjlqRnhB?oc=5",
+   "published": "2026-12-18T15:12Z"
+  },
+  {
    "id": "40cd54495964",
    "cat": "mco",
    "title": "FAA Plans Modernized Air Traffic Control Facility at Orlando Airport",
@@ -314,7 +307,7 @@
   },
   {
    "id": "92a2516eec4f",
-   "cat": "hospitality",
+   "cat": "orlando",
    "title": "Visiting Orlando in 2027? What the Latest Tourism Data Reveals",
    "source": "FTN news",
    "source_site": "https://ftnnews.com",
@@ -358,6 +351,15 @@
    "published": "2026-12-17T17:48Z"
   },
   {
+   "id": "1450b18ef1c4",
+   "cat": "events",
+   "title": "Kings of Leon Orlando tickets on sale at Kia Center",
+   "source": "TicketNews",
+   "source_site": "https://www.ticketnews.com",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMTdkZUkyWGZnTDU1Z2tFa3Rid2FNVDhJX1RGMXVLWXhzZU1ZVktyQU1Oc01QOU5uOFViRDZ0QXJRbXBFUTlRYjg1QnBQbWJ3c21SYjcxNmwtRmJfdGdISmsyZE1fMUpRUGNZZFd2eE1tZElNMURiU2JvR3JIUjdVcExlcktMbHYwMXBIOFJpSmc?oc=5",
+   "published": "2026-12-17T16:54Z"
+  },
+  {
    "id": "16c55ceaa8b7",
    "cat": "development",
    "title": "Orlando Suburb Selling Land for Mixed-Use Project",
@@ -365,15 +367,6 @@
    "source_site": "https://www.connectcre.com",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYXE5N3I0aWpVZlRjbXVvX1BzcnhvNXFiSUJGZDQ4QWlEYkdnQ3FoQ2JyMkdxczJOSU4wZFlNWGtfSFVTUHFrSzhMQTJkSDY0TUFYNmY2NWZpWlFyLXFkeW5ka0U0bm1CcjlkUHRIdklYWGhYbVdXVmtlVXRXQnFNbW9sSTEyX094Zk1ONkpB?oc=5",
    "published": "2026-12-17T16:23Z"
-  },
-  {
-   "id": "8ac34f73478c",
-   "cat": "hospitality",
-   "title": "The Sphere Is Coming to Universal Orlando Resort",
-   "source": "Nerdist",
-   "source_site": "https://nerdist.com",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84RkFCdTJxek05VEZvd2FoSmZUdXdfazRod0ZtdWRFUDV1ekdZdVBVZ2QwOGJJY1gzNDM4dENLU29IdTY3ZlRZSU1FdUxOZGNKOHg4b1FYNW11YmFMZXo2V0gtLUwyZG8zUzFQanBCSnBtYmRWcWEzTDlnLV9udw?oc=5",
-   "published": "2026-12-17T15:58Z"
   },
   {
    "id": "ad2c8cf4e104",
@@ -419,15 +412,6 @@
    "source_site": "https://www.fb101.com",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPanJMR19sUjNHbXA3T0UxUmVTa2RzOWdsWk15SmNpcVVMMTBBWktLMkhIMUgzWUx0eklmNF9wVUhIeWRFRjlaNVVWemxlT1RZRVBWRjZoMXg1dGhDMVJGaC1UakJDWWpPRzlJSUYtM0ZMcTZzaVdUelhLeVlRb2s4cUlySDRqQmctRUFVSF9nM0ZHcGFqRmpKcnB0cXV3Z1Rq?oc=5",
    "published": "2026-12-16T18:24Z"
-  },
-  {
-   "id": "d5efd4ead743",
-   "cat": "hospitality",
-   "title": "Sphere Entertainment, Universal plan Sphere venue at Universal Orlando Resort",
-   "source": "ABC7 WWSB",
-   "source_site": "https://www.mysuncoast.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY3RoUFMyUDAzOUdnQmpFYVFIckMyYldBMm93bll1Q2o3ejdBbkdFbDJ1NHNuTVNwaDBTSHQtTDJxUldDM2U0M2F3QnNQUGVpLUhHRzB2Vjg5SENBd3VrVUF6UTBuaUlzU01vVThjeEEwSnFVTEhvbG5MdlppWXA5NVk5R0hKYXBhU0dTeWszcl83Y0JYNmFjY2V3TnNOa2htWm5RVG5UVDVvVllCc2ZXZGJR0gHGAUFVX3lxTFB1WEx5b3lCNVhtXy1ZenJYMHVpeTUxQnVJRk1TQk1oYXkwYzVVTDlVMDE2bldzSl9KQlNQWDNZVnpDN2VsZWhWNWVtSDFjY193ellndWZaLXd6cDQ0RUp0dncxZ205Ym1hMDViRTJvbzJ1Q04xOUJkRmZvM1NVbVdaeHU4OWhNVk9oc0FsUUFGWkFFczJkc1lKWEVhU2p1aVhNa2pQY3lJWms4Nmd4bnpuSUZqLUc1d0FiNE5mazlJVmMyclREUQ?oc=5",
-   "published": "2026-12-16T18:11Z"
   },
   {
    "id": "492e6b30eb49",
@@ -484,15 +468,6 @@
    "published": "2026-12-16T08:00Z"
   },
   {
-   "id": "5c6bee7b4ce4",
-   "cat": "hospitality",
-   "title": "Fast & Furious: Hollywood Drift construction: From demolition to testing | Universal Orlando Resort",
-   "source": "Attractions Magazine",
-   "source_site": "https://attractionsmagazine.com",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd3hVUDFvYzZ0SUhkQTd5eUVZMnZaVV8xODMzN0FLeGM0MWlCYmw0MjNxbGQtYU95UWRzZDE0dzA3UkhiOWJCWnhoTjRucktJRjNFUXpxZ0JKVi1xZmpFd0hIdml0Qm5VR3JBZ0ZZVDFrVWxQTWYyamFGLXUwMUZHakU4THlOX2E2SDZIUGVIeVBLYXBpRGlwYXJybkFQSXFxR2dSRWtPcWRhbFpFdlhwNlRIUTJPcHda?oc=5",
-   "published": "2026-12-15T23:45Z"
-  },
-  {
    "id": "4eeb32054cde",
    "cat": "dining",
    "title": "Shy Tyger to Bring Southeast Asian Live-Fire Dining to Orlando",
@@ -547,15 +522,6 @@
    "published": "2026-12-15T16:06Z"
   },
   {
-   "id": "090ef5aabb78",
-   "cat": "hospitality",
-   "title": "Park Hours at Universal Orlando Resort",
-   "source": "AllEars.Net",
-   "source_site": "https://allears.net",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeVppMmNJUGhjV3FnNHpTV09hc1Z4ckdvOWNVbmJiOE0yV09rcWpUT3lFbVg4NHpNNkR6RTRpY093M25yOXJrOS1JaUxzV0Rfd0JZSks4cWI3UDRYM3lGQ2VEVmYzTFVQZ1pSek5VLTUtWTF6UlNDQzd6d1N0RVVEeVJPYTZfdHJfemZMOFc5cmpiSXVIMEJsd0NsNEJRU0lNRUZVLWFfMF9mZmNldHRUVHlsSUtvVy1MRnBYcEZZQUZxZw?oc=5",
-   "published": "2026-12-15T08:00Z"
-  },
-  {
    "id": "29b7d94e7d30",
    "cat": "development",
    "title": "WWE Eyes $100 Million Orlando Headquarters and NXT Center",
@@ -581,6 +547,15 @@
    "source_site": "https://www.orlandoweekly.com",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMnVDWjBaS3BoZGRZOExxYXpsMm12Z2k0M2xSV19pZ21lQkoyWmVaSWRMcjA2Q1lvMU9QSmtmbXhTNGowdlZvMTZidW9mS2pvaGhUdVNFYm10ZHVFcW85V1pMLXRIaEdfbXBDUW5zRWRwQ2d0M3p5M3VVS3k5alZJZW5RSGx4cVdwREpHcUpFdVpPVDlxS1lXV01wN0JNOXJETll6VUlVYW1mLXdTUHBCS3VVbmpvQU9SVmtBaXVIOGFZbUFKLUI3Y1B3?oc=5",
    "published": "2026-12-14T19:41Z"
+  },
+  {
+   "id": "ff3d597bda96",
+   "cat": "events",
+   "title": "Pablo Alborán Orlando tickets on sale at Kia Center",
+   "source": "TicketNews",
+   "source_site": "https://www.ticketnews.com",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS3hPNjd0UXA3UFZBSmVvaWJ1M0RuRkwySG1uelZzTUJsdHdUQ3JPU3hxaU9FY1FWdXlEaDlYUjB6dGRFcXZJWWRSQ3JORGx2UnhIakZvbWdNT0QzbXNQMmtvVEJ5N3QzYlhUREdQOU5jUnRZeDc5bE5lV3JOYlI5VWhPT0lFVGhLeHRlNTVhVmQ?oc=5",
+   "published": "2026-12-14T19:20Z"
   },
   {
    "id": "0cbfd5052e11",
@@ -646,15 +621,6 @@
    "published": "2026-12-11T08:00Z"
   },
   {
-   "id": "45fc5fb776c6",
-   "cat": "orlando",
-   "title": "Central Florida attractions draw nearly 89 million visitors",
-   "source": "The Business Journals",
-   "source_site": "https://www.bizjournals.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUVJfWTJxblhzU2pmR1oxN0ZYRGVWNGJvVjVGOEQ3a1BzMmw4OHdwZkVPSmxnN3FLM0lheC0xYUNCd3Bhdll6YnR6cFRiODViRUg5dDlIWlZNVWNBcGNQLUhoQl9vbnlZNnc3d2w2TDJEa0JrNU5oWWJJSHM3R1F1RXlwTXdjSFl0ZGQycW1iN3ZjRi1GcnRMdmZJazJhZHdQMXZ5LVZtX2U?oc=5",
-   "published": "2026-12-10T17:00Z"
-  },
-  {
    "id": "1de42008f620",
    "cat": "dining",
    "title": "Universal's Epic Universe Restaurants, Menus, and FOOD PHOTOS — Universal Orlando Resort",
@@ -691,15 +657,6 @@
    "published": "2026-12-09T08:00Z"
   },
   {
-   "id": "d0e09e5e4925",
-   "cat": "events",
-   "title": "Orlando Magic's Franz Wagner Named NBA Eastern Conference Player of the Week",
-   "source": "NBA.com",
-   "source_site": "https://orlandomagic.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbHdlMktlaGxzTmcydGoxRXhIQlRKNEZSVDUwa1ZnbTRvRVQ0d1NSd3IybGY3SUZrQnVRY3NFbXRnMHZBQzN6VzBENVJyclUxdXhuYlZrUDd1dTBFYjlwRmhfNHFGS19Bb2NueWFmSURQNEtLdGd1NW02Wk84a19VVnlaSEV0QTBWVDZORy1sQlJjQ3lzQzA5M2VIU1hBYTFzY3JlU2RvcEJFMHV0TXQ3RF9vVQ?oc=5",
-   "published": "2026-12-07T08:00Z"
-  },
-  {
    "id": "961947576c7f",
    "cat": "development",
    "title": "Florida Poly, Orlando Aviation Authority partner on research, workforce development",
@@ -707,24 +664,6 @@
    "source_site": "https://www.wtsp.com",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNDNnTmFIaWJnNENkeFJwSW5GYUpWTlhYVVZEMlU2OWwycjFLR1J0aUNQWkdKbEV5aUdKYS0zeW16dHVlSE5VaDU4bENlbjNHa3d6cGE0TFJoY2JxSlNfVjA3Q1g0bUNmS0JJSV9PNlF2R0laekJkSTZYRWtndjIwYUNjaUpVSGF2N25WQ0dpeEVNYlNKQ0VpSElUSGQ0dHZiOEVnVjdBVTNadmpMWXNTNXpKdmFtRWc0VXdiV3d0SmszQzRQZUt3ejc5WlQ0bFJYcDVpaDE2clZtd3N1MlRreW92c2E?oc=5",
    "published": "2026-12-07T08:00Z"
-  },
-  {
-   "id": "dc31dbe1eb68",
-   "cat": "events",
-   "title": "Watch Bowl games coming to Camping World Stadium - FOX LOCAL Orlando",
-   "source": "FOX One",
-   "source_site": "https://www.fox.com",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNblVtSWg2S0ZSa2NaSWtiU3IwSXNhRnF1RGEwTm1RT2E5dGNSdUFualFVVjg4Zk85MVhsQVNmOGdrSERIb2RqUG01VVVtVVdidWpIdHdyaE1IOUlsblplUmFnRGNmY3pUMi1ZdUtzczA1SWRpTk9pRlJZMkdPYV9GVGlwdmJvQzhsQW9LbHkzYzVpUF9YTThyTG1R?oc=5",
-   "published": "2026-12-06T08:00Z"
-  },
-  {
-   "id": "cbb5359b9c91",
-   "cat": "development",
-   "title": "Historic Central Florida flooding threatens to reshape residential real estate market",
-   "source": "The Business Journals",
-   "source_site": "https://www.bizjournals.com",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR1YxeURDNE40NUU3dXp3U2VPdHFIOFRGVExSdkpLY0xmQlF1aG9IMXRWZENIOWxrZ1V0WlctU3cxV1NrLS1QY0FHaUtZZkw5aDh2VGJyQW5XZHhpQnpJZ3NSMEtPYXZHZThETnFjdnBlT0FWWWpKWDBfMWRHMDhvUDlqbGJvemRjZTVIdHZUMjItWGxRczZDTmNrRHVBVWp5UHhlR1FMOHRrWk0?oc=5",
-   "published": "2026-12-06T08:00Z"
   }
  ]
 }
