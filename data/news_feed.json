@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T21:13Z",
+ "generated": "2026-12-20T04:54Z",
  "max_age_days": 21,
  "source": "Google News RSS search feeds (news.google.com/rss), one query per category; headlines and links are the publishers' own.",
  "categories": [
@@ -52,6 +52,24 @@
  "errors": [],
  "items": [
   {
+   "id": "320b56e09815",
+   "cat": "mco",
+   "title": "NEW JetBlue Flights Coming to Orlando Airport SOON",
+   "source": "Disney Food Blog",
+   "source_site": "https://www.disneyfoodblog.com",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY1c3cDNlU2FWazByVWRrZVhYNUk1RGF3dmlQN0psSk0yMlA4MjVjQ0MxUEsxMVlhR2ZCWWo5dmw2U1VTdUtxVXo3X2xyN0t3M0hFQmRnSEhNYzZ0Y2VMSEpBdThueU5HMGw4alMxOTFJNC1mVW9uWFV1cnBXSW82SzdaR0h3a0hidGZwTjVrYnlqTUg4aFVkNg?oc=5",
+   "published": "2026-12-19T21:52Z"
+  },
+  {
+   "id": "d15f1e61e720",
+   "cat": "theme-parks",
+   "title": "Where Will the Orlando Sphere Be Built Near Epic Universe?",
+   "source": "Orlando ParkStop",
+   "source_site": "https://orlandoparkstop.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQakVjRURPS2JMbGV2aFA4eFVEN1VYQmtzSlVyX3hFb0w4ZWtkSHMzaTlveVphZTZfUUV0ZDJOaW0wMnY0anF4Z0FrRWh3WWdQcThaX0VUQ21FY3c3V3JjVEdONml4a29hOWlCaTJJY2x5WFFyMFBETENXMUJCcFhnWDBoU1dYMGVkeWlNNElnVWV5dXpwWkZncUVDUVIyWFZNWnAwNzJ3R0puQXM?oc=5",
+   "published": "2026-12-19T21:07Z"
+  },
+  {
    "id": "21efeb59e04a",
    "cat": "mco",
    "title": "Jacobs Selected for Orlando Airport Expansion Program",
@@ -61,13 +79,13 @@
    "published": "2026-12-19T20:38Z"
   },
   {
-   "id": "2f6eea219dd4",
+   "id": "3af731251dbc",
    "cat": "theme-parks",
-   "title": "Worn Words on Walt Disney World Pavement Accidentally Curse at Guests",
+   "title": "Limited-Release 'Avengers: Doomsday' Medallions Arrive at Walt Disney World",
    "source": "WDW News Today",
    "source_site": "https://wdwnt.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbW0wQmxpd2owbkNQZ0ZQUXpGeGtZa2VZUjJETjh3MEZQSGlzSjY0MnlZdV84SWE0Qlh0bkJndzRBRm01SC1BN3JHZU5VbUpxOUhUc1dxT2xXcS1uelItU2RJTmlULUtmZjJGd0ozUW5ackhsREVfS3BGQnBKTkhBQzlpbVdXN3FrcUN3QXJhUDJfQUpSS2R2bDhiSWZEZ2RH?oc=5",
-   "published": "2026-12-19T17:45Z"
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWNZVWhsc3RSMEVNVmtqLUlnaUktck5yNFlGVnltZlJ6YjRWZGY0UWQtZEZvbU9XVzZtZXV6RW5TVTBaT1Vvd2hXX0VnRmppMFlRMVBTcG9YUkhtZjltQjlaYS1BV1R3TzhLcWhqWGVBZE9pQ0JpYkZqc3p5eURSRFN1Q1JsZFByelRlZWJBT2RjUk9NcndKN0pIYUJFbzRT?oc=5",
+   "published": "2026-12-19T19:30Z"
   },
   {
    "id": "0dac1a795e8a",
@@ -131,6 +149,15 @@
    "source_site": "https://deeparrival.com",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUzlzMTVacXRMMDVZVlgxMjhCV05WNmNIdm9JVlBIMk51TEJzVTJuTURnVEJRbWdwa1pscGRsbnZWOWMzZ1RXVFFHRzlHUkhKeTRKMTd3cDE2b3NLX1BLSTJiaHZNRFBBR0tMNkFzVEhwLTlFdXNuUkE0QW1IdXY5N0JSMXUtUEVSVlVNbFFtcVNhb1lRT3BtTg?oc=5",
    "published": "2026-12-18T23:55Z"
+  },
+  {
+   "id": "1ae6e5dfedbb",
+   "cat": "events",
+   "title": "Saturday Night's Main Event set for March 6 at Kia Center in Orlando",
+   "source": "WWE",
+   "source_site": "https://www.wwe.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMmwxcDZfWnhzZ2o0S3puVVNEcFhNYzV3NXNramt4NVNpN3NVYW1aNWNFRmtYdjByTWN5amdxSUlWUDNuUnpTNWc0RXRDZktiR1Y0Sm1JblZjbm1xVUREOTFsbnRmaUZyNnkxdGdIbjRsbUJZUnJmQ0JKNlVwaWtWSGoxeExoMUpPZl8teTlkV05oOUk4VUl0d2I3eFU?oc=5",
+   "published": "2026-12-18T23:15Z"
   },
   {
    "id": "49ea4c41bbcb",
@@ -268,15 +295,6 @@
    "published": "2026-12-18T16:24Z"
   },
   {
-   "id": "5ff9d3363f6f",
-   "cat": "theme-parks",
-   "title": "NEW: Celestial Supernova Band Now Performing at Epic Universe",
-   "source": "BlogMickey.com",
-   "source_site": "https://blogmickey.com",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdFE0MDl3NVJjRHgxQnJTZ0xOOXdfV3ZUUmU2ZUcwcG1aSHB3RXB2SWR6aXV2Y1JqS1lNUldoVVcxTldZY2pxMFRZSzRxN1Q2dkNBZ094Mkx6WlBWelVtYmZLQXhUN3FzT2ZOb2ZqZFRMTk5RMThhYlhwU25VbFFYdXhnNC0tVi1zdHNzZmgtM2NKSjlqRnhB?oc=5",
-   "published": "2026-12-18T15:12Z"
-  },
-  {
    "id": "40cd54495964",
    "cat": "mco",
    "title": "FAA Plans Modernized Air Traffic Control Facility at Orlando Airport",
@@ -286,13 +304,13 @@
    "published": "2026-12-18T15:01Z"
   },
   {
-   "id": "eba7a735a92a",
-   "cat": "mco",
-   "title": "Holiday travel rush underway at Orlando International Airport as millions prepare to fly",
-   "source": "WKMG",
-   "source_site": "https://www.clickorlando.com",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNGZSbWN1bUNGSE52UEp6MFRCMjE1b1ZuTnBnVDQ3N3dkamZfeUZrV3JxMXA5NnNNbzVFMGVWdEZpTlV3U3dGSEo5M0pVTnhSSWtsa2hZSUZMTnA5RlJtNEpMUlJPWWlqelB4Z0ZuNEVDSy02Zm5mMm51bTJZZHE0SGc5RFI0Zlg1X2dDOTlvVjRMMWs5YXdDVmxScllpTmpNMkx3eW5UNFI4eE5MN1JyZDN2bUVyWFFsWW1YWkxPNW44ekhVZmg3MzlvLTRad0h3X056MXEydw?oc=5",
-   "published": "2026-12-18T14:18Z"
+   "id": "1a32217fd5f6",
+   "cat": "dining",
+   "title": "Orlando International Airport welcomes 4 Rivers, Otto's High Dive, more new dining options ahead of holidays",
+   "source": "Orlando-News.com",
+   "source_site": "https://www.orlando-news.com",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYV9vLVpoZmsxeFU2WlRMM3ZkX1hfUU9yQlFDRmNPUlR4Qm5wRFlTOEI0dWh6MWhmM2hOVndLN0lhandfUm5SblJlTmcwcGdDYi1uXzdsQU9VaXo4T0o4dF9NeTltMW9lc1ZQWUphT2d0Wm1fTFQ0MWlleklSYWZxNVlJR09OampnU09UUXM5cF8wMnVaNlFCd2lKUXZ2RlIwRm1fdThZbHluNzJLLXFrYmVZdHRxb0xPZTVzcVhPUjZCTGtzY01wMjl4Y0RGeWg5M2FoRmtDWGRjVEZjRk9N?oc=5",
+   "published": "2026-12-18T12:55Z"
   },
   {
    "id": "92a2516eec4f",
@@ -392,15 +410,6 @@
    "source_site": "https://www.costar.com",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa3VrWDc3SlRlVkxrZlF5dnJqb1FxeDN0SEdiX00xc1ZfYVhRVUN3N2dVQzF0QmNvY2hPRm9jeUZhU1dNb0RVSjVpTHZvMlFDTDBxN1Y2UUpFd2NSa2VXQmN4TUJLcG92MUJtUjdYRTVnOWRaRWlvaFpOdERQS1ZCSUJaSHBNdnRLR05ySE5XVEZkM1hxMmxNbDAzMHZ4Tl9aZUsxVkdjZ25UUUtv?oc=5",
    "published": "2026-12-16T21:53Z"
-  },
-  {
-   "id": "1ae6e5dfedbb",
-   "cat": "events",
-   "title": "Saturday Night's Main Event set for March 6 at Kia Center in Orlando",
-   "source": "WWE",
-   "source_site": "https://www.wwe.com",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMmwxcDZfWnhzZ2o0S3puVVNEcFhNYzV3NXNramt4NVNpN3NVYW1aNWNFRmtYdjByTWN5amdxSUlWUDNuUnpTNWc0RXRDZktiR1Y0Sm1JblZjbm1xVUREOTFsbnRmaUZyNnkxdGdIbjRsbUJZUnJmQ0JKNlVwaWtWSGoxeExoMUpPZl8teTlkV05oOUk4VUl0d2I3eFU?oc=5",
-   "published": "2026-12-16T21:13Z"
   },
   {
    "id": "ee5e87da148f",
@@ -592,6 +601,15 @@
    "published": "2026-12-14T14:00Z"
   },
   {
+   "id": "961ca7d0307e",
+   "cat": "lake-nona",
+   "title": "Opening of AdventHealth Lake Nona brings whole-person care with a focus on innovation",
+   "source": "AdventHealth",
+   "source_site": "https://www.adventhealth.com",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcGtBMG9ESk14dTk5STZJaXlSSnQ5eTVzdnczVnhraHppNnBieThKeEhZWVlINUFDWGlJSThVOTkzV2pidXA5clAtOXh6M2NsNm1zeVVzQ0pWbkhoQ0RSVno5NmJSWEdjOHdIejFZeUo2S2pveG5FYmVubTBGQ0ItV1ZQUmVPdl9BYkpGZmZHMnBYeG9xR0dHdE1QQk04RkJPVXZFWTdMd3gwdjJI?oc=5",
+   "published": "2026-12-14T12:00Z"
+  },
+  {
    "id": "3927f2c9cf63",
    "cat": "orlando",
    "title": "Orlando tourism leaders weigh industry's future amid workforce, economic challenges",
@@ -646,15 +664,6 @@
    "published": "2026-12-10T08:00Z"
   },
   {
-   "id": "b6b47a5b73c8",
-   "cat": "dining",
-   "title": "New Orlando restaurants: Mangosteen, Little Dutch Bakery, Yami Cafe and more",
-   "source": "Orlando Weekly",
-   "source_site": "https://www.orlandoweekly.com",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTWlYZ293VHhnTnlISG9hVmt5WXpsNGxNZmhzOGxHZkFnaW1uVFFVVi1fM004cW1CRmZNZGVVc1JWTkJ4dWJEZ3FYWC0yUXBEZ1hDWDdUbWxsc1VycTVLNmNqcnVxdTNSZHpwMmxQTDZ4YmVCMzA2Qm5RMjFfQzVqNGZKOUc0TWktZmRuaGVGZm11d2xjX1llelNGVXRjT0JXZnY5NGRCYW05c0RiZjJ2NGY3NTBGM1pqakR6RmFJZ1g?oc=5",
-   "published": "2026-12-10T08:00Z"
-  },
-  {
    "id": "22a6dc8acce1",
    "cat": "orlando",
    "title": "VISIT ORLANDO SEES THE SUNNY SIDE: Canadians continue to visit",
@@ -680,6 +689,15 @@
    "source_site": "https://avi-go.com",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwemJsUVVUaXViZXkxcjFWbHdvd2VYcmhEaHJpMnU1dmZmaS12WjRFeFQ4TGJZWUtWS2UyZV9sWDAyX0FYdDlFWDBXdDVoaE8ySmREZ3NMdGc1eFBsek5GSUVETEtPZFlscWgzQTQ0QzlBZjg?oc=5",
    "published": "2026-12-09T08:00Z"
+  },
+  {
+   "id": "d0e09e5e4925",
+   "cat": "events",
+   "title": "Orlando Magic's Franz Wagner Named NBA Eastern Conference Player of the Week",
+   "source": "NBA.com",
+   "source_site": "https://orlandomagic.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbHdlMktlaGxzTmcydGoxRXhIQlRKNEZSVDUwa1ZnbTRvRVQ0d1NSd3IybGY3SUZrQnVRY3NFbXRnMHZBQzN6VzBENVJyclUxdXhuYlZrUDd1dTBFYjlwRmhfNHFGS19Bb2NueWFmSURQNEtLdGd1NW02Wk84a19VVnlaSEV0QTBWVDZORy1sQlJjQ3lzQzA5M2VIU1hBYTFzY3JlU2RvcEJFMHV0TXQ3RF9vVQ?oc=5",
+   "published": "2026-12-07T08:00Z"
   },
   {
    "id": "961947576c7f",
