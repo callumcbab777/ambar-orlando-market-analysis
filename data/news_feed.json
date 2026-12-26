@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T05:47Z",
+ "generated": "2026-12-26T12:56Z",
  "max_age_days": 21,
  "source": "Google News RSS search feeds (news.google.com/rss), one query per category; headlines and links are the publishers' own.",
  "categories": [
@@ -51,6 +51,15 @@
  ],
  "errors": [],
  "items": [
+  {
+   "id": "6dd5927e28db",
+   "cat": "theme-parks",
+   "title": "Universal Adding New Guest Restraints to Stardust Racers Roller Coaster at Epic Universe",
+   "source": "Disney Tourist Blog",
+   "source_site": "https://www.disneytouristblog.com",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdmZLMEtlZ25NSWJiNTk5eTUzSXU2UXFqazZXaU95ekpzV0FtTG1MRHRpZkVSLVVOS1lzSVlCYzVMMGNMVFdLUVl6NXVhTlMxRHdnQ1gyeVFob1F6WDRwVHFLSFI3QlRWb2tZd1lva2hsSEdiRE5VeDJGaFoyUTY3aXROZ2ZleE5XbGtHclE0NExRX0tObGVNTEYyQXctWlZMWGVjalAzUEdSZ2NMemhweF96V0J1ek10WGc4THY5c28?oc=5",
+   "published": "2026-12-26T06:24Z"
+  },
   {
    "id": "cbf33f40b433",
    "cat": "events",
@@ -124,22 +133,13 @@
    "published": "2026-12-25T20:24Z"
   },
   {
-   "id": "ec4131920fc2",
-   "cat": "dining",
-   "title": "‘We got to take care of our own:’ Orlando restaurant owner gives away hundreds of free meals on Christmas",
-   "source": "WKMG",
-   "source_site": "https://www.clickorlando.com",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTVhCRGdlWmxKbnhNVXN1bk03Q2Y4dlg3WGVSN3QtbzE1RmVFdzQ0M1JiVGxYVjNsUDUzdDJWOUczR3Q3UFByQ1poRGp0Z3FmZFJhZHVmUFhITk5NblhfLWFUYWZrVEctVlkwem1XaWI3a29SWi13UWRBVmpoUGtKNGFDY0ZfeVhreXV4LTN3bDQ0d25oUDN6VnFqV2NkT3N0eEFmLU5rZzJ3Z3gwVFBVTlJpQXRqNjNWbFBiYndmaWlHR25CUDlkZnZMSEZMbDdOSlI5RDRURDFYM2duUGlIRXRpTU5EQXNiemc?oc=5",
-   "published": "2026-12-25T19:50Z"
-  },
-  {
-   "id": "6dd5927e28db",
+   "id": "5b5a18af18ce",
    "cat": "theme-parks",
-   "title": "Universal Adding New Guest Restraints to Stardust Racers Roller Coaster at Epic Universe",
-   "source": "Disney Tourist Blog",
-   "source_site": "https://www.disneytouristblog.com",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdmZLMEtlZ25NSWJiNTk5eTUzSXU2UXFqazZXaU95ekpzV0FtTG1MRHRpZkVSLVVOS1lzSVlCYzVMMGNMVFdLUVl6NXVhTlMxRHdnQ1gyeVFob1F6WDRwVHFLSFI3QlRWb2tZd1lva2hsSEdiRE5VeDJGaFoyUTY3aXROZ2ZleE5XbGtHclE0NExRX0tObGVNTEYyQXctWlZMWGVjalAzUEdSZ2NMemhweF96V0J1ek10WGc4THY5c28?oc=5",
-   "published": "2026-12-25T18:53Z"
+   "title": "Bundle Up for Rope Drop: Frost Advisory Hits Walt Disney World Area",
+   "source": "WDWMagic",
+   "source_site": "https://www.wdwmagic.com",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc2EyUGlQS21hd2diQjl3VF9IbnpzanVHNUlCT0pwYWlRaHZxVFlMRFZMM2diOHJ1ckVJdlN0ZVF4MFVVdVF0bTkzd0JjWXhJcjgyUlpkMDg5M0pEQTkyMVJqcmNaOFpKNUxMOW4xR1I3NTd6MWpTUlV1RnhhNW9Ha0I1NVFmbTBlYmRVMjNDNXNHTUc4eEY0MHhJNDBiM1BTb3p2dVVvQW1URGFYUVduQ254ZG8zVkxwbFUzejlGT2RzM01yRFJCN1hRNkxYcWV0R3IyUklyS3o3RE0?oc=5",
+   "published": "2026-12-25T19:52Z"
   },
   {
    "id": "a6fbf3dde1ed",
@@ -149,15 +149,6 @@
    "source_site": "https://wdwnt.com",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNkxfSE9Da25Ec1dwZWdXMDhBNnB5aEZXb3lmUlhNQzlPRDE3R092SzFwdGVaTUV2ZHBoQkpwWVFsdm5ReDdjbmNRMTgwMnk4T2hwNlEzN1k2ZWl5QktSdmJVQ2pRQVdPZXlfV3lfNUxtdjVCbFBrU3RfNlVaZjJnZlU4cDlVSmphOGtLUUlVcTM2c3Z5RWJrZ3R4OW43OVpmVWc?oc=5",
    "published": "2026-12-25T17:05Z"
-  },
-  {
-   "id": "4ed58cc5cac2",
-   "cat": "theme-parks",
-   "title": "'Dumbo' 85th Anniversary Collection Arrives at Walt Disney World",
-   "source": "WDW News Today",
-   "source_site": "https://wdwnt.com",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWUtwS0c4VGdBcG10VFZqYkNIX2p6Wm1FN0szZ0pyQkZNSXpJN0dkRzI1aTExRXdjLUFTREpsMTVBTFJ5dnd2YjRGdEo2Szg1dWdsMmNva3pZWlZubDhYaUJHblJvNG00eHI0d0JHanI3dWJIMlBxNjRFT0hnOF9ITTdTN2NLS0tGZmp2RHpHWmRSeW8?oc=5",
-   "published": "2026-12-25T14:30Z"
   },
   {
    "id": "0cb02feaab64",
@@ -295,6 +286,15 @@
    "published": "2026-12-24T18:22Z"
   },
   {
+   "id": "6e223bd2e50b",
+   "cat": "dining",
+   "title": "The BOATHOUSE at Disney Springs is the Highest-Grossing Independent Restaurant in 2026 With $55.5 Million in Earnings",
+   "source": "WDW News Today",
+   "source_site": "https://wdwnt.com",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLUdIdTVHLTNyMkVGVWpzTVFHajVBMUNESm1TTXAtUG1jSTBlUzV4enNCMjZBNjlkT3hSa0M4MnhJR296bU54OTlJWE1iRUlja1B0cGc0M041RnZQc2l3dzNiWEV4X05VempDMWpSb3RGUzRMOGROVXVydHF6Rzgya2VYWE85dzVVcXIyZE5LcjFERlJHZDk0UTRNSng1X3dhQ0xyd1E0UVNFWTVzdlpzVWxGUnJJQUYxVFhIMUFBNDktck5qWkpINGp0c2phdFhnQzhpUi1MYW1ycFE?oc=5",
+   "published": "2026-12-24T18:03Z"
+  },
+  {
    "id": "b8aba3236549",
    "cat": "lake-nona",
    "title": "AdventHealth Lake Nona Hospital brings emergency care, childbirth, surgery, and advanced treatments to Orlando",
@@ -383,15 +383,6 @@
    "source_site": "https://www.wesh.com",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd0ZFRUVBamFXM2ZLTGVBdnJlcFdGNlo0Y3Itak5aN1prMzlQOVEwN1pfYmZBNkRyY1U3RmtlWjVINkEwVmVIUGpvbW5tcVJNX1ZkOXAyaExpQXhBVVdWaUs5eW13QWpkWlNEbi1tVmRvNEoyY0hjenlMbmoxdjlkTEFSbGFZczVnWDI3a200V2V2alU?oc=5",
    "published": "2026-12-23T14:44Z"
-  },
-  {
-   "id": "3096e3e02c4d",
-   "cat": "hospitality",
-   "title": "Nickelodeon Hotel Orlando Slips to 2028: What Can You Book Now?",
-   "source": "https://deeparrival.com/",
-   "source_site": "https://deeparrival.com",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOejEzZTFTdF9DN3lhcnNvU1VtTEJPRXhRMXlPWmR1bFhJTmJ3SzZjXzRUWi1YUkZDRW9EVkdlVnZ0bE9EVHZHbXFOSXJ6R1k2Mktia3pqREI4UWk1eXhMdXhNU0syaVNKQWlaZlBZR2YzQVd2aVd3Nzh3QWZYMWpjQXA3QlREN2hwemc?oc=5",
-   "published": "2026-12-23T13:57Z"
   },
   {
    "id": "fd5d394cddf6",
@@ -637,13 +628,13 @@
    "published": "2026-12-17T08:00Z"
   },
   {
-   "id": "d5efd4ead743",
-   "cat": "hospitality",
-   "title": "Sphere Entertainment, Universal plan Sphere venue at Universal Orlando Resort",
-   "source": "ABC7 WWSB",
-   "source_site": "https://www.mysuncoast.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY3RoUFMyUDAzOUdnQmpFYVFIckMyYldBMm93bll1Q2o3ejdBbkdFbDJ1NHNuTVNwaDBTSHQtTDJxUldDM2U0M2F3QnNQUGVpLUhHRzB2Vjg5SENBd3VrVUF6UTBuaUlzU01vVThjeEEwSnFVTEhvbG5MdlppWXA5NVk5R0hKYXBhU0dTeWszcl83Y0JYNmFjY2V3TnNOa2htWm5RVG5UVDVvVllCc2ZXZGJR0gHGAUFVX3lxTFB1WEx5b3lCNVhtXy1ZenJYMHVpeTUxQnVJRk1TQk1oYXkwYzVVTDlVMDE2bldzSl9KQlNQWDNZVnpDN2VsZWhWNWVtSDFjY193ellndWZaLXd6cDQ0RUp0dncxZ205Ym1hMDViRTJvbzJ1Q04xOUJkRmZvM1NVbVdaeHU4OWhNVk9oc0FsUUFGWkFFczJkc1lKWEVhU2p1aVhNa2pQY3lJWms4Nmd4bnpuSUZqLUc1d0FiNE5mazlJVmMyclREUQ?oc=5",
-   "published": "2026-12-16T18:11Z"
+   "id": "4c5ddc35bb3e",
+   "cat": "development",
+   "title": "Tampa developer pays $7.3M for Kissimmee land, plans 246-unit apartment community",
+   "source": "The Business Journals",
+   "source_site": "https://www.bizjournals.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMUpZMjBpUnVpZW9DSW5SRUpuWjF6T2xLMTBVbF81aTN6Um1JcXk2R2E5TXBVbDloVVdqMWJaUHV4VUc0bXZ5MG1GVWJ3R0h3dk9aNEhQOXNVZ0I3a3pxS1V4RkFoN1JVN2pHaVpaQW5rVGdzS3pmeEVHaDRTWnAta3BYQnREZmt1Z3RmMnR3N1pPZTVQeFdyaDJOSkNSOWhZU2ttSG5iVEdhbVk?oc=5",
+   "published": "2026-12-16T14:00Z"
   },
   {
    "id": "3f6761bfaa98",
@@ -661,6 +652,15 @@
    "source": "Sphere Entertainment Co.",
    "source_site": "https://investor.sphereentertainmentco.com",
    "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNczlyeHBlZEZhNUtDN09iV1YwRHo0cFZQc281cGQwOHJJLWdwUGRRNktxX284SHRTTE56MzJHNW9kbm1IX3piZEFTbXdzazdna3cxXzYyYXk4cnF4UGwxZEJMT3FFYXkyUFFhS25qYjFDdTB6M1E1LXl6ODgwQTVaN1dGUThqZzFSbjR6bktBX1lkQ0FfNFRtX3BLUi1pYjdUNkItOWF2RFp5VVB4VkZOc0g1NFppaHNxOVZHUnMzX0h2ZjdxTDJOd1doa1RPTURxck8ybHVGZFdQT0lLMXRMT3Q0UFdZbWdHT1VFZWhHbHdSYUV6cmtqV1JrMTJTOEJVQkZpUGZoWUl0NzRmZ1h6akZ4Q0N5a29RT1M4S2JGV0huUGtPQU9yUDhZdm5fMmE3TlZGc2Uxbw?oc=5",
+   "published": "2026-12-16T08:00Z"
+  },
+  {
+   "id": "0f6df60d6f42",
+   "cat": "orlando",
+   "title": "News | Orlando's latest attraction may be a shining Las Vegas-style Sphere",
+   "source": "CoStar",
+   "source_site": "https://www.costar.com",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa3VrWDc3SlRlVkxrZlF5dnJqb1FxeDN0SEdiX00xc1ZfYVhRVUN3N2dVQzF0QmNvY2hPRm9jeUZhU1dNb0RVSjVpTHZvMlFDTDBxN1Y2UUpFd2NSa2VXQmN4TUJLcG92MUJtUjdYRTVnOWRaRWlvaFpOdERQS1ZCSUJaSHBNdnRLR05ySE5XVEZkM1hxMmxNbDAzMHZ4Tl9aZUsxVkdjZ25UUUtv?oc=5",
    "published": "2026-12-16T08:00Z"
   },
   {
