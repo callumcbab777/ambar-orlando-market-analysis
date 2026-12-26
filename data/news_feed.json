@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T12:56Z",
+ "generated": "2026-12-26T21:45Z",
  "max_age_days": 21,
  "source": "Google News RSS search feeds (news.google.com/rss), one query per category; headlines and links are the publishers' own.",
  "categories": [
@@ -51,6 +51,33 @@
  ],
  "errors": [],
  "items": [
+  {
+   "id": "3ef29585d072",
+   "cat": "theme-parks",
+   "title": "Disney Mom Faces Backlash for Visiting Walt Disney World Without Her Kids",
+   "source": "WDW News Today",
+   "source_site": "https://wdwnt.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbXB3LWpsV0RoZkZMRlZnaDZydVFjdWlLWVFaeWdZQ0htQy1fR2E2M3dvaXRGTUZNaWFweVdBYzd2MFNuM1VjX1BBdU5CSnYzVl9ubmhnaTVtUHlsS01hcWFpVUI3WjhvSlB0TG8yODY4QkZ2WXBGODBZbHRVVWJGLW5LZUVENHlZQzJpT256Q0RlQUtiNzRCWFh2VXJTVEc5d1E?oc=5",
+   "published": "2026-12-26T18:00Z"
+  },
+  {
+   "id": "c977d9ca905e",
+   "cat": "theme-parks",
+   "title": "A New Lug Store Could Be Coming to Disney Springs in 2027",
+   "source": "Disney Food Blog",
+   "source_site": "https://www.disneyfoodblog.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZkVpVEF4TjN4VXo4Zm1fYVVlMHpTYnYxeGE3Nk45djVJWm16Uk9HeGFReXRIbkxOS25CTmJLZDk1bFdCeExIcEo0WjRESFJkNlY0d3NzYk9HRW1jZS11VU5tZ3JPNnJ1ZHVnLW14RWtQX3VKNW1TY2lHREs3eWN3UW0zWGJqaTVFRXNRYVJpcWJTODhmalROcXR2RXkwYTYwZEE?oc=5",
+   "published": "2026-12-26T15:32Z"
+  },
+  {
+   "id": "4596f00fe0ef",
+   "cat": "mco",
+   "title": "Orlando Airport Opens Second Sensory Room in Terminal C Just Before Holiday Rush",
+   "source": "Hoodline",
+   "source_site": "https://hoodline.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSC1oV3R2VjFhR3pXTXJGYmNvOHAwdVdQMk8xNDBjZVQ2SGV5aElyQURCVzd6djdsQ25GRmVmVHY4WDIxTnFKQ2RraXNJcmoyaENYbUR3VzdCM29SSkU1UXpkWlhjaWI4SGp5ZnREUGJEeWs4dWxRZGRFc3Z6Q1FPQmhDUS1HeDJiNl9TNzRFV0FMNlRrdjdRSy12SzZnSHFNUVlYTVRydDIyZkxCelRN?oc=5",
+   "published": "2026-12-26T14:53Z"
+  },
   {
    "id": "6dd5927e28db",
    "cat": "theme-parks",
@@ -136,19 +163,37 @@
    "id": "5b5a18af18ce",
    "cat": "theme-parks",
    "title": "Bundle Up for Rope Drop: Frost Advisory Hits Walt Disney World Area",
-   "source": "WDWMagic",
+   "source": "wdwmagic",
    "source_site": "https://www.wdwmagic.com",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc2EyUGlQS21hd2diQjl3VF9IbnpzanVHNUlCT0pwYWlRaHZxVFlMRFZMM2diOHJ1ckVJdlN0ZVF4MFVVdVF0bTkzd0JjWXhJcjgyUlpkMDg5M0pEQTkyMVJqcmNaOFpKNUxMOW4xR1I3NTd6MWpTUlV1RnhhNW9Ha0I1NVFmbTBlYmRVMjNDNXNHTUc4eEY0MHhJNDBiM1BTb3p2dVVvQW1URGFYUVduQ254ZG8zVkxwbFUzejlGT2RzM01yRFJCN1hRNkxYcWV0R3IyUklyS3o3RE0?oc=5",
    "published": "2026-12-25T19:52Z"
   },
   {
-   "id": "a6fbf3dde1ed",
+   "id": "ec4131920fc2",
+   "cat": "dining",
+   "title": "‘We got to take care of our own:’ Orlando restaurant owner gives away hundreds of free meals on Christmas",
+   "source": "WKMG",
+   "source_site": "https://www.clickorlando.com",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTVhCRGdlWmxKbnhNVXN1bk03Q2Y4dlg3WGVSN3QtbzE1RmVFdzQ0M1JiVGxYVjNsUDUzdDJWOUczR3Q3UFByQ1poRGp0Z3FmZFJhZHVmUFhITk5NblhfLWFUYWZrVEctVlkwem1XaWI3a29SWi13UWRBVmpoUGtKNGFDY0ZfeVhreXV4LTN3bDQ0d25oUDN6VnFqV2NkT3N0eEFmLU5rZzJ3Z3gwVFBVTlJpQXRqNjNWbFBiYndmaWlHR25CUDlkZnZMSEZMbDdOSlI5RDRURDFYM2duUGlIRXRpTU5EQXNiemc?oc=5",
+   "published": "2026-12-25T19:50Z"
+  },
+  {
+   "id": "fc2cf75be953",
+   "cat": "marriott",
+   "title": "Walt Disney World Dolphin Resort Fact Sheet",
+   "source": "AllEars.Net",
+   "source_site": "https://allears.net",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOXhZZzZEVHJKczFSeDdDck5XSk9XQWRYT21SOXAyYW1QUGhrdDJ0dnBILXQ1S2FTWk1naDR0blZld3VBbHowZGxyaktncEZOOURRWUFjLVFiZW9aN3ZmMTBKdWhwMnMyemJlb1JUWWpELTRQdHdIeDVBZTVYUk1iUmxJYWI4RlNleGlOQTRESlBSMVNEM2VaNzVUY2VmdHBRNzBWWG9R?oc=5",
+   "published": "2026-12-25T18:18Z"
+  },
+  {
+   "id": "898a8cc45345",
    "cat": "theme-parks",
-   "title": "Guests Will Get to Try BLORT When Monstropolis Opens at Walt Disney World",
+   "title": "Cinderella Urupocha-Chan Plush Now Available at Walt Disney World",
    "source": "WDW News Today",
    "source_site": "https://wdwnt.com",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNkxfSE9Da25Ec1dwZWdXMDhBNnB5aEZXb3lmUlhNQzlPRDE3R092SzFwdGVaTUV2ZHBoQkpwWVFsdm5ReDdjbmNRMTgwMnk4T2hwNlEzN1k2ZWl5QktSdmJVQ2pRQVdPZXlfV3lfNUxtdjVCbFBrU3RfNlVaZjJnZlU4cDlVSmphOGtLUUlVcTM2c3Z5RWJrZ3R4OW43OVpmVWc?oc=5",
-   "published": "2026-12-25T17:05Z"
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY1ItRFJCbFVRRXFDWE9tOTJYTldGcmZIc3cwa2djWTJMUjFXWC1wOVJ1X04tMGtCanNqMXlpbkhUV2JueXdhYkR3dzhDQmQ4d1Bqc3djelpLNW5qZkk3cUNWZGktY0NCNUpvTzROMmRfb1ljZUhhemJwV3U1NnEzcnRoank?oc=5",
+   "published": "2026-12-25T15:45Z"
   },
   {
    "id": "0cb02feaab64",
@@ -232,15 +277,6 @@
    "published": "2026-12-24T21:19Z"
   },
   {
-   "id": "19da75468f22",
-   "cat": "theme-parks",
-   "title": "Pink Gingham Minnie Mouse Plush Ear Headband Arrives at Walt Disney World",
-   "source": "WDW News Today",
-   "source_site": "https://wdwnt.com",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWnlWUlR0OThFZk1HZXRETEM5eXRESjNqTjk3NnVsbE1TRmU2NGtiSm9BaE9ZTFBtTFZwVVVVWjdzLWFnRXhvUzQ4eWpKMVhvN3drQ09tQXp1SGhUdlIyaW5PbHZoa0V6cXNvT1hVdnN1eGhOX3h4cTUzaUsxNUlnNG5RUFdYRG5ReHNickJ1VQ?oc=5",
-   "published": "2026-12-24T19:45Z"
-  },
-  {
    "id": "9de0c370712a",
    "cat": "mco",
    "title": "Gate Link tram resumes service after power outage at Orlando International Airport",
@@ -250,15 +286,6 @@
    "published": "2026-12-24T19:24Z"
   },
   {
-   "id": "65ef5baa0184",
-   "cat": "mco",
-   "title": "Select Trams Lose Power at Orlando International Airport on Christmas Eve – WDWNT",
-   "source": "cedarnews.net",
-   "source_site": "https://cedarnews.net",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWpwTXdMcnZ6MWZITnF2dTdleTk0WFpoaVdpbzRuT3ZwTGgxZG50VHZIcEg1eHpMb1NZM2UtMTBLWjdOMGpjc1lSRUZyQ3ZoeHZNS3RLY1lqaHg5TFBETFllRTIxaEc3cEstMTZfYk5SX3Rfd1pWODVqRVJYLTlEeTRYeWF0ejE5Ynk2dGhUcFRYMDRDc3V1d2lB?oc=5",
-   "published": "2026-12-24T19:22Z"
-  },
-  {
    "id": "56b7cec2a5fa",
    "cat": "mco",
    "title": "Select Trams Lose Power at Orlando International Airport on Christmas Eve",
@@ -266,24 +293,6 @@
    "source_site": "https://wdwnt.com",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVXdmOUNXZTBUWFhMaHJqOEQ5cG1WTmRlQmpaSVFqQnRpSEhKQUZKaThrc2R2REg2NnNRRWFmUTJ0ZVVUbUF1OFl2STNUd1N6U2hubUNRcXdaZHZrNXBNTV9LTHpFQzVuRW5GRmZUcG5KM2tYTnRKSjBwY0lTSFU0TGxFcTdVTVRNcW85eENCWWxJY2xpdkRTMzM1dVVuXy1fdFE?oc=5",
    "published": "2026-12-24T19:15Z"
-  },
-  {
-   "id": "520bcfc20610",
-   "cat": "dining",
-   "title": "Orlando Restaurant Group Teases Mysterious New Concept on Instagram",
-   "source": "Bungalower",
-   "source_site": "https://bungalower.com",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTGt4MV9mRGhhZzRuSEdhTUM2WU1lTHJlZDdSc1BDZnZlWHY4T200WHBmUWtKdTY4Q2NReGFGQmx4TjJ0MDJJNEZYMGFQSVc3c1RETVo5U0tnNHVsS3RfOGlJQm42RHA5RFQwNjhvMjBhYmo1UHkyQ2syTkRmVFNsa3pZT1o4VWRsQ2RnV1poZ2w1LTdmenYxOW8xeEdBVG9SYXhFSA?oc=5",
-   "published": "2026-12-24T19:12Z"
-  },
-  {
-   "id": "c7057d70a93a",
-   "cat": "theme-parks",
-   "title": "Walt Disney World Launches Pink Bookshelf & Park Icons Collection of Drinkware, Stationary, and More",
-   "source": "WDW News Today",
-   "source_site": "https://wdwnt.com",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObkZ5aTNlNHVWcmZ2VnNfTnVpSkhjckU4cUJ4VE9XMEpmUS1tZkczUjB0VWZnMUUwT0tYajNHalFsZVJDQUVCS0ZGR0sybkxsVDZpMldlZFpIU0Yxdzk3bUd2NGFReTZzX2FxbmZJWkNnbnIxTVExVXJxTXMwSUM2MVR4RGZ3THA4MndCaEY2YUJ5cWt3TTZNd2JsSlNWMzlSdkNmNTRMYmhBeHhianM5TjhET29MTktYVXJkYVhPTWc?oc=5",
-   "published": "2026-12-24T18:22Z"
   },
   {
    "id": "6e223bd2e50b",
@@ -385,13 +394,13 @@
    "published": "2026-12-23T14:44Z"
   },
   {
-   "id": "fd5d394cddf6",
-   "cat": "lake-nona",
-   "title": "Construction Begins on $14 Million Lazy Oak Park in Lake Nona, Orlando",
-   "source": "Florida YIMBY",
-   "source_site": "https://floridayimby.com",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUkkyQS1fS010SEUxUHlLWmFpMThpZm9jLWhpMXBTU1RWUWpRUGhzS3JlR3EyVWRGQnQtWjlXSEJfQnUzLUR4NEpDeEk2aU8wY1IzRzRETTFzVnVlcHNfMGhWUmNWdmxpNlhkcy1XVFgzUmNUV1JPalNwOHJqSHI3anZweWc3RllOLTVxdWFqLWp0TGFjTTVJZi14RUNLelJ6LUZzS1hzV3Babk0?oc=5",
-   "published": "2026-12-23T12:30Z"
+   "id": "3096e3e02c4d",
+   "cat": "hospitality",
+   "title": "Nickelodeon Hotel Orlando Slips to 2028: What Can You Book Now?",
+   "source": "https://deeparrival.com/",
+   "source_site": "https://deeparrival.com",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOejEzZTFTdF9DN3lhcnNvU1VtTEJPRXhRMXlPWmR1bFhJTmJ3SzZjXzRUWi1YUkZDRW9EVkdlVnZ0bE9EVHZHbXFOSXJ6R1k2Mktia3pqREI4UWk1eXhMdXhNU0syaVNKQWlaZlBZR2YzQVd2aVd3Nzh3QWZYMWpjQXA3QlREN2hwemc?oc=5",
+   "published": "2026-12-23T13:57Z"
   },
   {
    "id": "5c3f604bdc9c",
@@ -475,15 +484,6 @@
    "published": "2026-12-22T12:39Z"
   },
   {
-   "id": "1ae6e5dfedbb",
-   "cat": "events",
-   "title": "Saturday Night's Main Event set for March 6 at Kia Center in Orlando",
-   "source": "WWE",
-   "source_site": "https://www.wwe.com",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMmwxcDZfWnhzZ2o0S3puVVNEcFhNYzV3NXNramt4NVNpN3NVYW1aNWNFRmtYdjByTWN5amdxSUlWUDNuUnpTNWc0RXRDZktiR1Y0Sm1JblZjbm1xVUREOTFsbnRmaUZyNnkxdGdIbjRsbUJZUnJmQ0JKNlVwaWtWSGoxeExoMUpPZl8teTlkV05oOUk4VUl0d2I3eFU?oc=5",
-   "published": "2026-12-22T11:11Z"
-  },
-  {
    "id": "5f073592bb43",
    "cat": "development",
    "title": "Orlando Pirates star hosts youth development tournament in Vaal",
@@ -491,6 +491,15 @@
    "source_site": "https://www.citizen.co.za",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVEFoQllvQzlTaWhYMUpCWHMxanRDbW9adnhRQkhYTnp2RXFGbnVLTFJUN0hNcjk1UmVFMThaZkt1SjNyU18ybE5kWVRDaUVnemJQbElGU1kxa01yZ2o1UEVoOXc0R1c5Y25tM0RyclRXWjdSRDJYai1JMjI4c2lmT2YwLWlPWjJBQXc4dTFuRW5XME5tOThZRDdWeGREOEFyX3YxTW9FODlfM29uVlNUSGY1QlRtVk1aZFBfSHRxMGhMbFRxaEgzTjJBbnluUQ?oc=5",
    "published": "2026-12-22T03:55Z"
+  },
+  {
+   "id": "6b55900c847d",
+   "cat": "lake-nona",
+   "title": "AdventHealth Lake Nona performs first robotic surgery on opening day",
+   "source": "WFTV",
+   "source_site": "https://www.wftv.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYTBlM2JHUVpDWFc0MXVuZ0lUYnMwMXJJQWxHQUxjVTZsTFJtVHgxYm1RR2djaWpwVHFfNmx0anNIcFV4RUk2dGl5b3BvLUI1eXJnRFZmeGFEbHVIdDZvYkhrenlWMTFVa3pZMTYwZzU1VTRTamNUZENVMTNfd1JTR3VrUWNremV3WmlpaWVOUmNOYlp3QzV0eWItTTJqZUxlcFdKU2gteGVFNzhBcHpKY1BLNi02cmZsTTd6bTItdEhTNW_SAdcBQVVfeXFMT2E4RUJMTjZlalAwVDBvM19rdG01d1R1M0NmXzZBY2s0clVLRGxta2N3ZDVOVWE5akhwOGR3LTU1ZVV1UUZBa09TSGFleVRyamhDbEZyenpiejZJZHNiTEFnTFh3eFFhNHNlZUxyeWgwZVBxcmFRY01SRXdRSms2RzhVWE8tbkZpeS11QjRvZmdaUEFNbE5UckRybXZ3ODREMy00NDJpV19nR2RHTU9KVTVvVlI1bElMcGlMenNhVm44aUt3azAxNGtYN2lDQ3lkZHNRZ1F3YnM?oc=5",
+   "published": "2026-12-21T21:12Z"
   },
   {
    "id": "1450b18ef1c4",
@@ -538,15 +547,6 @@
    "published": "2026-12-19T14:30Z"
   },
   {
-   "id": "2cd35d7c6cfb",
-   "cat": "events",
-   "title": "Orlando Magic Create Holiday Memories for Underserved Children with Star Tree Holiday Party and Gift Delivery at Kia Center",
-   "source": "NBA.com",
-   "source_site": "https://orlandomagic.com",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQy1JY3lXLXNqSTBKVndpTGNqM1E4WEtSdHNfQnNrRGU0MmxiWDNJakFMM2JmWjdmVnQ0Sm5yLVlTeE5XbHpqQTJUTFdNZGR6eFFyZnVrRFJpSzBOMzRlb2p1RVVlLXd1eEgxV2tXVVAtYUc4WUJzVXFuekhNSmx5VFd2MTlrOVJXWjFIaGJla0hRYkRXTkFnMDdoVjRvbmJ0X1pfemdEUGdySlFoYzlMQXVaWExlM1YwMWEwUVo1cDlXeThBYWgzQWpRRzlxSElpdXRDX0RZLUdobklMTmJsWEwySU1QdmU3ZVBTc3VPeEVkREJQ?oc=5",
-   "published": "2026-12-19T02:26Z"
-  },
-  {
    "id": "92a2516eec4f",
    "cat": "hospitality",
    "title": "Visiting Orlando in 2027? What the Latest Tourism Data Reveals",
@@ -554,6 +554,15 @@
    "source_site": "https://ftnnews.com",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUGVQdkxMT05PT0lEOERsVVQ1dlZWOGlLZFdxamQzZm5BZ0pxb2tpU05CbzRjc1ltZkZPRTA1SkU0WXV1b1JELUpSWnlRazY1NmkzanlocXJwUXc4YVYyUDU0dEF6WTE1WUd4WF9yVk5maGV3Z2N4MFlHMVlySE9FWkp5Ni1sTWxtSGVsbThYV2RVUG1ZNUg0NXZKS0JvQkdh?oc=5",
    "published": "2026-12-18T09:36Z"
+  },
+  {
+   "id": "2cd35d7c6cfb",
+   "cat": "events",
+   "title": "Orlando Magic Create Holiday Memories for Underserved Children with Star Tree Holiday Party and Gift Delivery at Kia Center",
+   "source": "NBA.com",
+   "source_site": "https://orlandomagic.com",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQy1JY3lXLXNqSTBKVndpTGNqM1E4WEtSdHNfQnNrRGU0MmxiWDNJakFMM2JmWjdmVnQ0Sm5yLVlTeE5XbHpqQTJUTFdNZGR6eFFyZnVrRFJpSzBOMzRlb2p1RVVlLXd1eEgxV2tXVVAtYUc4WUJzVXFuekhNSmx5VFd2MTlrOVJXWjFIaGJla0hRYkRXTkFnMDdoVjRvbmJ0X1pfemdEUGdySlFoYzlMQXVaWExlM1YwMWEwUVo1cDlXeThBYWgzQWpRRzlxSElpdXRDX0RZLUdobklMTmJsWEwySU1QdmU3ZVBTc3VPeEVkREJQ?oc=5",
+   "published": "2026-12-18T08:00Z"
   },
   {
    "id": "a2386cc2625a",
@@ -655,13 +664,13 @@
    "published": "2026-12-16T08:00Z"
   },
   {
-   "id": "0f6df60d6f42",
-   "cat": "orlando",
-   "title": "News | Orlando's latest attraction may be a shining Las Vegas-style Sphere",
-   "source": "CoStar",
-   "source_site": "https://www.costar.com",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa3VrWDc3SlRlVkxrZlF5dnJqb1FxeDN0SEdiX00xc1ZfYVhRVUN3N2dVQzF0QmNvY2hPRm9jeUZhU1dNb0RVSjVpTHZvMlFDTDBxN1Y2UUpFd2NSa2VXQmN4TUJLcG92MUJtUjdYRTVnOWRaRWlvaFpOdERQS1ZCSUJaSHBNdnRLR05ySE5XVEZkM1hxMmxNbDAzMHZ4Tl9aZUsxVkdjZ25UUUtv?oc=5",
-   "published": "2026-12-16T08:00Z"
+   "id": "7628826db052",
+   "cat": "events",
+   "title": "Orlando Magic partner with VIPRIPS to open sports card shop at Kia Center",
+   "source": "WFTV",
+   "source_site": "https://www.wftv.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN054eFhZMUF0MWtJSzE2UzYzZlVabnd4Q05Vcy1udWptRE9BVm13REFoRXFrZDNvVjh1QlVLVS1ram00Y0twRnZ1ZFEweVRGRnV0NXFMdGsyYW5MUllKUXVRcURDN2tycEt1U0NHSURsaVQ2aXk1MXd3eFF2WElDUFA2TnFhMUw2Y3ZQN28xUG5OMWh2elJPbEZ2U3BubTlQUml1bUpsSkJ3UWMxR1NiMzB1TS1kVFM5dElkYkNITE9DMzJQZ2fSAdoBQVVfeXFMTnlqbl9hbENHM3ZnXzFCYUpnRDkzaGdzSlFpY2d5cU5lTHhpa2dMUk9SLVlNYUJWcDh1dDFtWjhiNkhSNHJMRGlvVHZ4R2NDMEg0NWtWN0hpekJBNFZCbDR3aDFLZDNLNGFhWkI1QlBkRVF6MWJRcHRRUG4xRXFCUHRXbzZULWszMWdIbEQ1MFhpUkNEa2MwYzJmSUpzMEUyY2VWZVh0dTQ3dUc2UTk1SmEwSHVmM0thVVZ5MlFjem1uODVQZFRRZ01NQmdJcEFDdGFCMGtDTEtiTEE?oc=5",
+   "published": "2026-12-15T21:30Z"
   },
   {
    "id": "4eeb32054cde",
