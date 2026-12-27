@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T21:45Z",
+ "generated": "2026-12-27T05:38Z",
  "max_age_days": 21,
  "source": "Google News RSS search feeds (news.google.com/rss), one query per category; headlines and links are the publishers' own.",
  "categories": [
@@ -51,6 +51,15 @@
  ],
  "errors": [],
  "items": [
+  {
+   "id": "590fc208a211",
+   "cat": "theme-parks",
+   "title": "Ghirardelli Exterior Reconstruction Continues Ahead of Spring 2027 Reopening at Disney Springs",
+   "source": "WDW News Today",
+   "source_site": "https://wdwnt.com",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUFM1VDR6clZpRzBuUm50SG5nQkRMV0I5dk9SRDdsQXpTbkE4UEc4cWlVZzRwOUotMGE4RmFYcjRzTjBTNW5EOHM1bWRhcGRHWVZaY013T0l0dGZpOG81YzllNVMwdnFvVXBUUGppTVBZeFVGdWM0TXVZVGhTYm8xUlU3S2dTRnFsSE1pNWFtcXhrczVGbWs4bjJET0IxSDFOMGdhWndLbUx6MDlMTkNJejhmWF9EZS0wWFFac05B?oc=5",
+   "published": "2026-12-27T01:05Z"
+  },
   {
    "id": "3ef29585d072",
    "cat": "theme-parks",
@@ -250,15 +259,6 @@
    "published": "2026-12-25T00:08Z"
   },
   {
-   "id": "8bdd7c7929c4",
-   "cat": "theme-parks",
-   "title": "One Big Reason (& One Totally Ridiculous Reason) You Need To Make A Trip To Universal Orlando Soon",
-   "source": "Cinemablend",
-   "source_site": "https://www.cinemablend.com",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSkl1bThLaHNBVVpEX2V4LXN6OWVXNGFPN0FOenN5MTJid08wc2ZjNFZfN2NMRm95MW9sZzd1S3ZJVXBfZWlJc0xCU09halFiVzM5YkpBbDVMS1JSd3dPaHV6OWVwcUZKYzNzX0lEc2NCWmhSd1NvNy1HSW5vajFYOURpNWNDMHlsNk02eHI3WHJOVVNrVXpIRVdnOEhtUktsTHJ5anp0MENvZWZSMHlaQl9WMEhSMFJJbkNvTENn?oc=5",
-   "published": "2026-12-24T23:35Z"
-  },
-  {
    "id": "fe1af0af9828",
    "cat": "lake-nona",
    "title": "Epoch Residential Plans Apartments Near Lake Nona",
@@ -403,15 +403,6 @@
    "published": "2026-12-23T13:57Z"
   },
   {
-   "id": "5c3f604bdc9c",
-   "cat": "lake-nona",
-   "title": "Lake Nona wins Tavistock Cup, now let the real games begin",
-   "source": "GolfWRX",
-   "source_site": "https://golfwrx.com",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeDg5ZmlLeWtTMGJSLTFiSUppekxHc0VqRTFTZHMyUE1FUzR1N0l1M2pXUFZmTERieEJ4OHFqa0FIcnJjb3FVenlNMUZTeUZkXzRGN2h5WHJYZ2RtSGVVNmZnNnk0ZXNvaVE3LVJTTHBpVWhUUndVbEwySnZzaEpWc19wWDVfc1ZETVRHRA?oc=5",
-   "published": "2026-12-23T10:53Z"
-  },
-  {
    "id": "8d602c6733cc",
    "cat": "dining",
    "title": "Riff Raff Cocktail Bar Opens in Orlando's Milk District",
@@ -518,6 +509,15 @@
    "source_site": "https://www.breakingbelizenews.com",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSldVOTZRUVdHQ2NWRWpxWEdZMnJEWGExUEJCdkVWeFE1VWpLMmF0WDNVMmYtVkd4UmZKQ1dZWGF0UGJ3RU5IZ1laU3FOS3Y0cWpBNjJIRVRMSjlnYVl4OEEzdUJBcHo4ZzZ1bGxHYWlnX2VCUElMLW1PbXpRRXFJUW5lWUtKaVRQYkVud1hMYjdPVEFlZkJFcC14Zl92WVE3cG4xenhnaVFqWmhYbnZVWWw2ZVNaY1JHVk9GRmg5MGF4Y1RTekFLa0NvZGZ3NzJMTnc?oc=5",
    "published": "2026-12-21T15:59Z"
+  },
+  {
+   "id": "8f75d5ba7f92",
+   "cat": "lake-nona",
+   "title": "Taebor Williams: 2029 ATH, Lake Nona",
+   "source": "On3",
+   "source_site": "https://www.on3.com",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhU3REZG9pRkpka3JzNEdhU1F6cUNoX3hlZnU0VXBZdWYyNFowSzlYRWNpNnBiOGJHem5wQUdJY0J6R1Jtb0NwNEMwYkRFYmJ1UEdMejliV2lkdFdVeWh3?oc=5",
+   "published": "2026-12-21T14:34Z"
   },
   {
    "id": "e56115c9d4d1",
@@ -655,6 +655,15 @@
    "published": "2026-12-16T13:28Z"
   },
   {
+   "id": "781c71de7ef2",
+   "cat": "development",
+   "title": "AdventHealth buys majority stake in mixed-use building near Orlando campus",
+   "source": "The Business Journals",
+   "source_site": "https://www.bizjournals.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeWt4SmxoU1R4N2R1YXZjX09sZ1ZfZk1rS0pZdUlaT3pRNE15S1kzU3BvR1VVd1JvTWRDUHVqbnRKS3N0bzVMa3NvSkxVWnhIWWtTdGQ4SFRiX3RlR0w3YndvXzJWbXZOSkhGOGo3Y3hlWTg5QVhaNGVFNTFvajhBYU40X1U4UkVWMXRVV0s3VkVwTnRnaVo1OTFBS2xoVkpjYms5NjFqVmg?oc=5",
+   "published": "2026-12-16T11:00Z"
+  },
+  {
    "id": "97071a93e04f",
    "cat": "development",
    "title": "Sphere Entertainment and Universal Destinations & Experiences Announce Intent to Develop a Sphere Venue at Universal Orlando",
@@ -662,15 +671,6 @@
    "source_site": "https://investor.sphereentertainmentco.com",
    "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNczlyeHBlZEZhNUtDN09iV1YwRHo0cFZQc281cGQwOHJJLWdwUGRRNktxX284SHRTTE56MzJHNW9kbm1IX3piZEFTbXdzazdna3cxXzYyYXk4cnF4UGwxZEJMT3FFYXkyUFFhS25qYjFDdTB6M1E1LXl6ODgwQTVaN1dGUThqZzFSbjR6bktBX1lkQ0FfNFRtX3BLUi1pYjdUNkItOWF2RFp5VVB4VkZOc0g1NFppaHNxOVZHUnMzX0h2ZjdxTDJOd1doa1RPTURxck8ybHVGZFdQT0lLMXRMT3Q0UFdZbWdHT1VFZWhHbHdSYUV6cmtqV1JrMTJTOEJVQkZpUGZoWUl0NzRmZ1h6akZ4Q0N5a29RT1M4S2JGV0huUGtPQU9yUDhZdm5fMmE3TlZGc2Uxbw?oc=5",
    "published": "2026-12-16T08:00Z"
-  },
-  {
-   "id": "7628826db052",
-   "cat": "events",
-   "title": "Orlando Magic partner with VIPRIPS to open sports card shop at Kia Center",
-   "source": "WFTV",
-   "source_site": "https://www.wftv.com",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN054eFhZMUF0MWtJSzE2UzYzZlVabnd4Q05Vcy1udWptRE9BVm13REFoRXFrZDNvVjh1QlVLVS1ram00Y0twRnZ1ZFEweVRGRnV0NXFMdGsyYW5MUllKUXVRcURDN2tycEt1U0NHSURsaVQ2aXk1MXd3eFF2WElDUFA2TnFhMUw2Y3ZQN28xUG5OMWh2elJPbEZ2U3BubTlQUml1bUpsSkJ3UWMxR1NiMzB1TS1kVFM5dElkYkNITE9DMzJQZ2fSAdoBQVVfeXFMTnlqbl9hbENHM3ZnXzFCYUpnRDkzaGdzSlFpY2d5cU5lTHhpa2dMUk9SLVlNYUJWcDh1dDFtWjhiNkhSNHJMRGlvVHZ4R2NDMEg0NWtWN0hpekJBNFZCbDR3aDFLZDNLNGFhWkI1QlBkRVF6MWJRcHRRUG4xRXFCUHRXbzZULWszMWdIbEQ1MFhpUkNEa2MwYzJmSUpzMEUyY2VWZVh0dTQ3dUc2UTk1SmEwSHVmM0thVVZ5MlFjem1uODVQZFRRZ01NQmdJcEFDdGFCMGtDTEtiTEE?oc=5",
-   "published": "2026-12-15T21:30Z"
   },
   {
    "id": "4eeb32054cde",
@@ -688,6 +688,15 @@
    "source": "Attractions Magazine",
    "source_site": "https://attractionsmagazine.com",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd3hVUDFvYzZ0SUhkQTd5eUVZMnZaVV8xODMzN0FLeGM0MWlCYmw0MjNxbGQtYU95UWRzZDE0dzA3UkhiOWJCWnhoTjRucktJRjNFUXpxZ0JKVi1xZmpFd0hIdml0Qm5VR3JBZ0ZZVDFrVWxQTWYyamFGLXUwMUZHakU4THlOX2E2SDZIUGVIeVBLYXBpRGlwYXJybkFQSXFxR2dSRWtPcWRhbFpFdlhwNlRIUTJPcHda?oc=5",
+   "published": "2026-12-15T08:00Z"
+  },
+  {
+   "id": "7628826db052",
+   "cat": "events",
+   "title": "Orlando Magic partner with VIPRIPS to open sports card shop at Kia Center",
+   "source": "WFTV",
+   "source_site": "https://www.wftv.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN054eFhZMUF0MWtJSzE2UzYzZlVabnd4Q05Vcy1udWptRE9BVm13REFoRXFrZDNvVjh1QlVLVS1ram00Y0twRnZ1ZFEweVRGRnV0NXFMdGsyYW5MUllKUXVRcURDN2tycEt1U0NHSURsaVQ2aXk1MXd3eFF2WElDUFA2TnFhMUw2Y3ZQN28xUG5OMWh2elJPbEZ2U3BubTlQUml1bUpsSkJ3UWMxR1NiMzB1TS1kVFM5dElkYkNITE9DMzJQZ2fSAdoBQVVfeXFMTnlqbl9hbENHM3ZnXzFCYUpnRDkzaGdzSlFpY2d5cU5lTHhpa2dMUk9SLVlNYUJWcDh1dDFtWjhiNkhSNHJMRGlvVHZ4R2NDMEg0NWtWN0hpekJBNFZCbDR3aDFLZDNLNGFhWkI1QlBkRVF6MWJRcHRRUG4xRXFCUHRXbzZULWszMWdIbEQ1MFhpUkNEa2MwYzJmSUpzMEUyY2VWZVh0dTQ3dUc2UTk1SmEwSHVmM0thVVZ5MlFjem1uODVQZFRRZ01NQmdJcEFDdGFCMGtDTEtiTEE?oc=5",
    "published": "2026-12-15T08:00Z"
   },
   {
