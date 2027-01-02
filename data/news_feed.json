@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T06:01Z",
+ "generated": "2027-01-02T13:36Z",
  "max_age_days": 21,
  "source": "Google News RSS search feeds (news.google.com/rss), one query per category; headlines and links are the publishers' own.",
  "categories": [
@@ -49,19 +49,25 @@
    "query": "Orlando tourism OR \"Visit Orlando\" OR \"Central Florida\" tourism"
   }
  ],
- "errors": [
-  "lake-nona: HTTPError",
-  "events: HTTPError"
- ],
+ "errors": [],
  "items": [
   {
-   "id": "6d9eaee8a63a",
-   "cat": "mco",
-   "title": "Orlando International Airport Handled 57.7 Million Passenger Movements",
-   "source": "NewsBreak: Local News & Alerts",
-   "source_site": "https://www.newsbreak.com",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRlVhb1IyV0pQS0dwUXdLX0lMbnBwajlva05IRTNucHdKSHpsY2JNOEFJaVlpUnVvemxDRS0xblkyMHQxdjFTUjJVMnM3Z0hfSkNIbkNSdVdIeFY4a19Qa3NQYTFIWklHOHJwQ2d1YXNXZTVGS2hWY2xjU1RxUDZlMS1HQktFeTJxX0Rmd1ZyTTRBQWdVSXRZaVdIbVdTNkd4THZYMUx6TEd6ZE53dGs3SVVwNVJpSlhqRWpWV2h6TTB3SWtsQ1VSNlJWQkdLM2U2Q0kyWg?oc=5",
-   "published": "2027-01-01T21:52Z"
+   "id": "867b893276ee",
+   "cat": "theme-parks",
+   "title": "Longtime Disney Springs Store is Closing Permanently Ahead of Favorite Location Expanding",
+   "source": "Mickey Visit",
+   "source_site": "https://mickeyvisit.com",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOVFQV2Voc3N5a09TallVaVd2Y19jN2thNFFyUGFrYnRiVEZLLTZSbFRzM0JWbTJHeWMxSkpiMk5ObGk5b0ZVb1JlMXJyWHA2dGo3Qnd0eXJJc3BybzUxdGRWQUcyRDNTQWhuYnNtdHhSSnlvSUxUMmVwRTB6a0NrdDFCMUg?oc=5",
+   "published": "2027-01-02T05:05Z"
+  },
+  {
+   "id": "bcd3ccc83195",
+   "cat": "theme-parks",
+   "title": "New Home Decor Including Wearable Throw, Lunch Tote and More Now Available at Walt Disney World Resort",
+   "source": "WDW News Today",
+   "source_site": "https://wdwnt.com",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZi0yZHdtRXpsVWZfdUtubXczU1lteFlrOHBZNFBaR2szZ1g3WGVwZGs4a0tPbVJSbFoxLWliZjR1dnkwbnJSU2VtVkV0YUtqalNnZ2Jmcm9xRkJVNTVfVHlZVFRoLVZXNy1KVHlEUDZiT2wyUVljc1Fpc1pOQ0FwaXJkdUQzQ2JMRnBSNHBua25zZ2Vwd3BGc25NOHF0VmM4dGw5MEwxS3dNUnNLWU5mbXZxa1NiRFJqZnVLbDAyNkxYN1AzLUZZ?oc=5",
+   "published": "2027-01-02T02:32Z"
   },
   {
    "id": "4043b4d6f861",
@@ -73,6 +79,24 @@
    "published": "2027-01-01T21:08Z"
   },
   {
+   "id": "30e483b2a900",
+   "cat": "theme-parks",
+   "title": "Another Disney Springs Store Reportedly Set to Close Permanently After 10 Years",
+   "source": "Yahoo",
+   "source_site": "https://travel.yahoo.com",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbzY0UFBNbGgtdzdaNTlOREJpZTNnSVdsOWdmVGFlZ1dnSWJINmp5RFlDV2dZTWlWMVNla3ZWNWVCYzdRbHMxMDNLTnZsOWpfLTA1WEpMZjRFVzVYaU5rSERjeFktZG43YXhkeGlmYTRYNGNZcE1fUmI3dnlSNkh0RmgxN0xMX1RVUzhDd3hDcm1XT3RXTVdTTA?oc=5",
+   "published": "2027-01-01T21:02Z"
+  },
+  {
+   "id": "d064927940b4",
+   "cat": "mco",
+   "title": "Orlando International Airport Handled 57.7 Million Passenger Movements",
+   "source": "West Orlando News",
+   "source_site": "https://westorlandonews.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQi1UZDVjMll0eUFRVnBRekFoYzJHb2NTeHR1cWxJUGJiMmExNnFlbzI1VHVlSFNWT21XdElZYnVyVVRWb244MHBVWEJrWWw1OTNHMmR4dU1zTE5VTFE4Y0I0WndDV19aeURabjFEMVUwUG04elZydklUMjYzdnc4REl5LW9weVo1aU1uckhveThuRERFRXJWU2l4R2lyLWZt?oc=5",
+   "published": "2027-01-01T20:57Z"
+  },
+  {
    "id": "6f4d3d77ce05",
    "cat": "orlando",
    "title": "Orlando’s Food-Service Workforce Is 163,000 Strong. Here Is What It Earns.",
@@ -80,15 +104,6 @@
    "source_site": "https://westorlandonews.com",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTHBKT2ttS0c2Q3ZBRWcyenk1Wl9wajNRb1k4ZGJfT2h0Uk9GMjlKTVpmaUE2RkFkVEw4aXAyQzNVam5Zb0FESHRIN3k2dExUenFndVRhU3kzMjU1S3VxaXBPQjdQTFI0YlRkeGZXM1BBUHBrSDR1VGI2M1ZHbzlwWDR4TlRxb1ViT18tSlgxSVZra0RTa1ZoSHNxWWJsbXlM?oc=5",
    "published": "2027-01-01T20:47Z"
-  },
-  {
-   "id": "a2b566a18d0f",
-   "cat": "theme-parks",
-   "title": "Epic Universe Pass Member Reservations Remain Available Through 2027 After Early January Sellouts",
-   "source": "WDW News Today",
-   "source_site": "https://wdwnt.com",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLXU0MTVkUW5IeVlKNVZOTjUxaEl1RWFmNmtLLXc1RkF1WE91Z056WEdaUXNSYnh3dnlXNF9NRDYxWFlWRmVQRUxzM3c1NFVfdG9QQ01tUkoyNE5PRmktTno5UjE1bzlXbjBCR192OWRQdE9jLXF1SExLcnpGTm1PWE14RGFJX2J2by1oTk91dTdfVDhNbGl1SVA3UG44Nmp2LVU0WXNLOVBKaW9XMkllOHJNbHV3cmF4M2JMT055Q3FxUQ?oc=5",
-   "published": "2027-01-01T19:47Z"
   },
   {
    "id": "c50391533363",
@@ -136,6 +151,15 @@
    "published": "2027-01-01T15:00Z"
   },
   {
+   "id": "65688cc46062",
+   "cat": "lake-nona",
+   "title": "Lake Nona junior Alexandra Snyder is Orlando area Girls Golfer of the Year",
+   "source": "Orlando Sentinel",
+   "source_site": "https://www.orlandosentinel.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOGRvNElWSm01ek0xeEJDUzI1dG1FS1ZfamRweVo1LTBGY1FDeGVla0ZpZ1FXNlRSVVFXQ090enFlenRlcVZ1VGttMDFET3dSOUE3VmE0YWVfVTBRS3hlRHFLVk12eEd5MHoxTmE0d1UtX0I4YmxyMlN3UF9td3JlUnFfQUw2VDFBZXFabHB0OFlpYmZVQmpXWmlXSmVGY2FFbnNvUXBfem1hVXJHVWxlcmdXd3M4dlNxRWc?oc=5",
+   "published": "2027-01-01T14:01Z"
+  },
+  {
    "id": "0c6e9e16a76c",
    "cat": "theme-parks",
    "title": "Six Ravens Adds Chorizo Breakfast Coffyn at Disney Springs for January",
@@ -154,6 +178,15 @@
    "published": "2027-01-01T13:44Z"
   },
   {
+   "id": "d2a65d7cbd5d",
+   "cat": "lake-nona",
+   "title": "Crime scene units deployed during Lake Nona investigation",
+   "source": "Yahoo",
+   "source_site": "https://www.yahoo.com",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeWg4NzNYaGlkeXVMUExBMEx5YUVOWUJnZExCcXJjczdZNDB3SnZaRTRCeURzMUxZRzU3WngtUkJ2YXRNQjFTOHNYdFN5UTRucUpRS0RyYWQyQnI5bV9VQlo1YjJ0aUFDX1BJY1dVRkw4VFRXMUpaV2RrRkVYTlp4UEl2QlJwMnRUaVE?oc=5",
+   "published": "2027-01-01T12:13Z"
+  },
+  {
    "id": "a802281f9a1f",
    "cat": "theme-parks",
    "title": "First 2027 Easter Merchandise Spotted at Walt Disney World",
@@ -163,24 +196,6 @@
    "published": "2027-01-01T01:42Z"
   },
   {
-   "id": "6dd5927e28db",
-   "cat": "theme-parks",
-   "title": "Universal Adding New Guest Restraints to Stardust Racers Roller Coaster at Epic Universe",
-   "source": "Disney Tourist Blog",
-   "source_site": "https://www.disneytouristblog.com",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdmZLMEtlZ25NSWJiNTk5eTUzSXU2UXFqazZXaU95ekpzV0FtTG1MRHRpZkVSLVVOS1lzSVlCYzVMMGNMVFdLUVl6NXVhTlMxRHdnQ1gyeVFob1F6WDRwVHFLSFI3QlRWb2tZd1lva2hsSEdiRE5VeDJGaFoyUTY3aXROZ2ZleE5XbGtHclE0NExRX0tObGVNTEYyQXctWlZMWGVjalAzUEdSZ2NMemhweF96V0J1ek10WGc4THY5c28?oc=5",
-   "published": "2026-12-31T22:45Z"
-  },
-  {
-   "id": "f8a6973940e1",
-   "cat": "theme-parks",
-   "title": "Top 5 Luxury Experiences at Walt Disney World Without a Park Ticket",
-   "source": "Pursuitist",
-   "source_site": "https://pursuitist.com",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSVM3c1l5eThfWTRteERraWNqVllXT3VXNVpnYmtZSU9RQnpFRml3OGYzNU9DaWtqajc1a3ZHQWp2VEY4ZDB2TWpFVEZfeVo3Z0JReTFJaDB0QkdVbXhTd3FFc1JEN0xySlVhVklGbGRTRmQtaFZQM3FQOVd4RG9SQw?oc=5",
-   "published": "2026-12-31T22:17Z"
-  },
-  {
    "id": "f50f7772a135",
    "cat": "mco",
    "title": "Allergic reaction on JetBlue flight arriving at Orlando airport, Orlando FL",
@@ -188,6 +203,15 @@
    "source_site": "https://www.newsbreak.com",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbTQxcWVZZFRLem9GOC1iYjFaQURHNlpaVDU5WFREV2Z3Y1VCSmNmR1p6eXlsamM1dGI1aEhrZUFNZlNSOHh4RVpSZWxuOEZTNmJhZmpMOEdYN3lMUk9tcThpQTFmdFVTX0JnUUJsVkRtbDJud2V3MzFLaW9idVBqUkdwTURKRHdvOURHM2hMNGdNU3lDVEVwc2EzR3pndVZ6dUdJUHQ2MG83RW14ZkxtTXExRktxV3Y2YTRHMUd3V3YzQjJ6Z285aWlVM3k?oc=5",
    "published": "2026-12-31T19:34Z"
+  },
+  {
+   "id": "bff5f08b18b1",
+   "cat": "hospitality",
+   "title": "Rosen Hotels & Resorts - Independent Orlando Hotel Group",
+   "source": "yespress.io",
+   "source_site": "https://yespress.io",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaM1VDY2I1bEg4R2VOWDZOa294SEVPVGtYM1VxeXpWUF9INXNxVjJTMVQ4RS1lZ1ZQX3RxUWFRaXA0RzhtekxBcndoUUxWQmJHc2p4Z0JPSQ?oc=5",
+   "published": "2026-12-31T18:57Z"
   },
   {
    "id": "fc2cf75be953",
@@ -208,13 +232,13 @@
    "published": "2026-12-31T17:11Z"
   },
   {
-   "id": "5e89c30d6ed8",
+   "id": "670efdcc7afa",
    "cat": "hospitality",
    "title": "Orlando’s $203 Average Hotel Rate Tells Only Half the Story",
-   "source": "NewsBreak: Local News & Alerts",
-   "source_site": "https://www.newsbreak.com",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOTlHdS1YS2tpN3Z6aVJGX0NyVW1BTUF3ajBBdVNlWnI1Y0JVc2dzYnNhWjlwbDIxQWVMZDFMN2g5WXhBV0FfaHhNcXdaTnNGY2pLcXp1U21ZODVFWmNpVDVpeUROU2N3SVE3eFFqaVdvdlNiMVhybzJyYXFFMTgwOUxzTHhiRXRIcEFoVkVjOFVxM1RzZEhBVE82UGk2Um1lYVBVbFZHejlKYlh0ZVpTcmh3bEdnRWxubEtjaUZtUFhyVjdP?oc=5",
-   "published": "2026-12-31T16:31Z"
+   "source": "West Orlando News",
+   "source_site": "https://westorlandonews.com",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOS1GZzNuNjlBTjBfZFdVTVVUQnVXQk0xU0hLZkdCb2VmOHlVaExtdjcyVHZ3dUlLVHZUOUhQRkwxcjBjZXhvZXlfTzlqdmVXYVAxTlVJMV9fbWtRWG1SMzJSa0tFRTNPbnRMWjJUR1FMOU1KNlMxX1NJVTB6MDdDcExKdTl4Rm9RTmp5dElzYw?oc=5",
+   "published": "2026-12-31T16:26Z"
   },
   {
    "id": "cd58552e72ab",
@@ -244,6 +268,24 @@
    "published": "2026-12-31T14:23Z"
   },
   {
+   "id": "5c3f604bdc9c",
+   "cat": "lake-nona",
+   "title": "Lake Nona wins Tavistock Cup, now let the real games begin",
+   "source": "GolfWRX",
+   "source_site": "https://golfwrx.com",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeDg5ZmlLeWtTMGJSLTFiSUppekxHc0VqRTFTZHMyUE1FUzR1N0l1M2pXUFZmTERieEJ4OHFqa0FIcnJjb3FVenlNMUZTeUZkXzRGN2h5WHJYZ2RtSGVVNmZnNnk0ZXNvaVE3LVJTTHBpVWhUUndVbEwySnZzaEpWc19wWDVfc1ZETVRHRA?oc=5",
+   "published": "2026-12-31T13:14Z"
+  },
+  {
+   "id": "944036d50a4c",
+   "cat": "hospitality",
+   "title": "Loews Hotels at Universal Orlando Resort",
+   "source": "yespress.io",
+   "source_site": "https://yespress.io",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qYWVZOUpkQ3ZrM0ROazdCcTFGd1BJaTlNVmhHTXlzTjg5ZUYwY2w5dkVnMWI5V0RiZ01tSUNiRUF0ekE0MzFqN1ZuMnVmNHBhUU9saWtyanB0M1NzNzBlX0xtWVZjR1RacjYtbw?oc=5",
+   "published": "2026-12-31T08:00Z"
+  },
+  {
    "id": "29b7d94e7d30",
    "cat": "development",
    "title": "WWE Eyes $100 Million Orlando Headquarters and NXT Center",
@@ -251,6 +293,15 @@
    "source_site": "https://ngscsports.com",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLTRHQ0pUTkp3X1FZdUtfb1dGUTQyY01DU0N3ZF9VdU9wSjFUWHlWdVU2TVBzazUzNVpzbkI4VGwwVHJtV1NoM3VTWlVnZzJTc2ZBejJ1T2o3cFY1MmN3QkRYaHV2OXdJWnpuZ1huQW9xQS03dTE4VkZJWFRpcUY3ZlJXZnp0OGc?oc=5",
    "published": "2026-12-31T08:00Z"
+  },
+  {
+   "id": "8d324a905d2b",
+   "cat": "events",
+   "title": "Cam Reimold heading off to Orlando to play in Blue and Grey High School All American Bowl",
+   "source": "recordargusnews.com",
+   "source_site": "https://www.recordargusnews.com",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcFh0akwxTGczR3g4cjdweXh5YzkwSlZkTTNRV09wcmwxankzVmRtdkdVZl83TGhiS0djcEVEbjYwNUtEZEZzNDVBX2QweUM4ZzczR2EyMDQwWC1ubHNOUjZuSzljc1VvNmRVMm94dW1sNU5JcHNMMXU0MlJKU2VXbEpaS3ZWTHpWNzE2ZTZib3V5bEd1UGZ4aHl1RnFPZmhmMDB1QS1yVVkyTTZtdmVrTXNEX3hoNkdmbXVFejNlR0o5T0xuZVM0MEFHcEFGY0pFN2NxdVlsdUZ5OXNHUlMzR241M010Sjd6dTFOWk1XTDJhTEd5?oc=5",
+   "published": "2026-12-31T05:00Z"
   },
   {
    "id": "7bf611961aca",
@@ -334,6 +385,15 @@
    "published": "2026-12-30T17:07Z"
   },
   {
+   "id": "4cb22049a7ec",
+   "cat": "events",
+   "title": "2026 Pop-Tarts Bowl: Everything to know about the game in Orlando",
+   "source": "WESH",
+   "source_site": "https://www.wesh.com",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWklhYTkzVXhZXzQxZmlJOXJWRGlKSUEzV0RrVWVLYy05NEJpTm1YMGowV1NSQ19JSE9QT3Y4YUVRZ2UwcWtROVY2a2pPV09RTGlSWUhPUGpfNzJ4aFdJT0hkQjhNWVM4QmhrcnZxRGlWODNtalM4dGU0YXBPWWtkUUFCT0YwQQ?oc=5",
+   "published": "2026-12-30T16:12Z"
+  },
+  {
    "id": "88a2888588c3",
    "cat": "mco",
    "title": "Orlando airport taps firm for $682M expansion, adding at least 7 gates",
@@ -341,6 +401,15 @@
    "source_site": "https://www.bizjournals.com",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFNaOVlFaFhZcHdrMzY0SEx6SjZSM1Y3QkFVUm1PSl9yRUY5Nk0tWVB6c0h4ZkEtWjhyeHE5d21FcjJaQWdvQS1tR1prX3pORUJDUE9GOVZvUV91dkZzNGFDTEFYY2NVeWRmMHJCaFdtcUhyUUg1MWlHTWhxTW5VYy1TQThUbnhWT1dYdHowb1RnTU42cFRmMkxSY09Ic1p6Q010VnU1VU4?oc=5",
    "published": "2026-12-30T11:00Z"
+  },
+  {
+   "id": "556727e2dad6",
+   "cat": "events",
+   "title": "Pop Tarts Bowl turns victory into sweet celebration on the field",
+   "source": "USA Today",
+   "source_site": "https://www.usatoday.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX3V5X0hKT3JFMEY0ZnhvcGgtNkhQandUNmNHeFdiMlRsVVAtaXZNWGhLa1FZNHZKUndfNm93dFZOaDRVbzU1bld2UnZWdEMwRFdoTlNTT1lzSVpuWGUxZGlBRUlYMVRhSFZPVXE0ZFFYekx0S2NsalllNXBlYXBPNFJNbzJVSEJCRHFnQ05NcWlocTFpeGFxcDVEVk5yXzUwNGhjU3p5Zjg?oc=5",
+   "published": "2026-12-30T02:59Z"
   },
   {
    "id": "e6e389afdf44",
@@ -359,6 +428,24 @@
    "source_site": "https://www.newsbreak.com",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZkZHcWdIZFNNLXJVS3RxcHAyNm1XbG5aVDNWdnNzMU5OcjF3OWFFdW9kUjhLY1pRQWkxSWZoV3ZmVlFleVE4b0w3NHhucHdiamQ4ZlFXb1VRVDFERXhEN3dkVUhxd0ZGMlZtZGdrYUJDcE1tWEcxSFBSV01xSjVSUkFBWXhtWU42ZkRhTWNQTkljSFMwXzNOa3BnMzdvNGUyalp1WEZTdXFfZVdJYnB3X1RTVHBBeG1raVQ4c2lCb21aZlowT0VkYmhRVQ?oc=5",
    "published": "2026-12-29T23:11Z"
+  },
+  {
+   "id": "1450b18ef1c4",
+   "cat": "events",
+   "title": "Kings of Leon Orlando tickets on sale at Kia Center",
+   "source": "TicketNews",
+   "source_site": "https://www.ticketnews.com",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMTdkZUkyWGZnTDU1Z2tFa3Rid2FNVDhJX1RGMXVLWXhzZU1ZVktyQU1Oc01QOU5uOFViRDZ0QXJRbXBFUTlRYjg1QnBQbWJ3c21SYjcxNmwtRmJfdGdISmsyZE1fMUpRUGNZZFd2eE1tZElNMURiU2JvR3JIUjdVcExlcktMbHYwMXBIOFJpSmc?oc=5",
+   "published": "2026-12-29T22:06Z"
+  },
+  {
+   "id": "482b90e607a7",
+   "cat": "lake-nona",
+   "title": "Josiah Hall Recruiting Profile: 2029 ATH, Lake Nona",
+   "source": "On3",
+   "source_site": "https://www.on3.com",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93UFRVWGlIODZzTnhTbWdTR0xVRW15QWRaYngtcnVLOXplNldjRUtROUVRVW93RjZYR01DcVAxRmpLMEY1el9kMmZONWg5V3hlcEhVVXVyb3BUdw?oc=5",
+   "published": "2026-12-29T20:00Z"
   },
   {
    "id": "61107973bcf6",
@@ -415,6 +502,15 @@
    "published": "2026-12-28T20:32Z"
   },
   {
+   "id": "439eb890ae79",
+   "cat": "lake-nona",
+   "title": "Elijah Nickerson: 2028 QB, Lake Nona",
+   "source": "On3",
+   "source_site": "https://www.on3.com",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16UkxCa0g4TGtReVpycWl0STJ3SEc3M0YtMkwwNXltMVFkSm9YZ2l6Ri1rU2NkakhoRVNLNFMwdXRWZFJ5bGU5NkRRUUlpbDZVUzVLX0JiYjZORlg2M1p2Yw?oc=5",
+   "published": "2026-12-28T19:49Z"
+  },
+  {
    "id": "9521576eb6a3",
    "cat": "development",
    "title": "3 international retail brands plan Orlando debuts at The Florida Mall",
@@ -431,6 +527,15 @@
    "source_site": "https://www.orlandosentinel.com",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTGlfR2xmQ3Eyb1l3OTU1cE40dWpMR2RGbHZWa0t1cHI5TWU2RGNiMWl1S2NJVlluVWRfbEhzaXVaM1FxSGVJZUVkQURCaHJqcUhibVN1UklYcVZCU0xUY3AtdndFemNBcUV4ZDE5RC1TblpJZElxVldaMGstWG5scmNHR3pYbFRvcXVqbVUtV3BNRWlSZnpjRFFXSFFNRkhqdVlIWDFEZGZpUHR4QlJRS05QMmtldw?oc=5",
    "published": "2026-12-27T10:31Z"
+  },
+  {
+   "id": "cbf33f40b433",
+   "cat": "events",
+   "title": "UFC Returns to Orlando's Kia Center After Four Years",
+   "source": "Seoul Economic Daily",
+   "source_site": "https://en.sedaily.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUXpkV0p2VUc5WHJvWlVjQ2l4NkQ0bHFJS1VYUEhoX0Qxa1ZISUl6WFNjd05lWU1ZOS1XR0JVdE1YZVBwaXZYOUd3VDNvb3dlYlUxRGt2U2pGQ3pBMlBXTzdLMHV1THd2WHNvTDFBa01kX0E1azNQbDN5SkYzVGVwUDhLcDljUUlrMVNvUXhqWkIwcExJbDNF?oc=5",
+   "published": "2026-12-26T02:00Z"
   },
   {
    "id": "865a535745db",
@@ -451,13 +556,40 @@
    "published": "2026-12-25T22:55Z"
   },
   {
-   "id": "9616e05dd6f1",
+   "id": "38b68f1464c8",
    "cat": "dining",
-   "title": "A tough year at the table — Looking back at Orlando restaurants in 2026",
-   "source": "Orlando Sentinel",
-   "source_site": "https://www.orlandosentinel.com",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObTc5WldoR3NLenMtcjRSbUNOcW0xLWhoSElUd0YyaE4xdlRVay1UcmZkZTRaLXF5aFVmdHc4TnppT2tJVmdyRFFxSGxzRFpPMnhKdTJXc29SUzhGa3J3aHByWkdSSVRTdFVYS1c0X1ltN0F3dURrWFkxSU1YRDV0MDJKYV9GRzV1VFp2d3VoQzNpOV9fdllNcFZrVlN6SU9DRE5lMUwxQy1sYlJOZ1E?oc=5",
-   "published": "2026-12-25T11:01Z"
+   "title": "Orlando restaurant owner serves free Christmas meals to hundreds in need",
+   "source": "WKMG",
+   "source_site": "https://www.clickorlando.com",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLW1VU0lVa0twaU9rSklqQU5hbkFFc0R6SERzNHRpQnFUTVF3N0xOaEM3d0FpRG5RMk9uMFNPR3JhU2hvTjlhMnpRMjJoQ05DYS1MMUFUTllHckxzQU5TMGotM0tFM3YwMV9CMy1Sb3lTYk52TWozYzdvXzlqRVd4MmtDVzRwMzIxaERtUnhURV9OaG9IaW1IRVNveF9rMUtNVm9IM1o3TXRUTEdLVGhEUnQ4QmlmaFFGcUNia1ZpTnZLdw?oc=5",
+   "published": "2026-12-25T21:05Z"
+  },
+  {
+   "id": "546de0fea9a1",
+   "cat": "lake-nona",
+   "title": "Patient transported to AdventHealth Lake Nona, Orlando FL",
+   "source": "NewsBreak: Local News & Alerts",
+   "source_site": "https://www.newsbreak.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOGpoUkFPT0tlSldSSnlZZlV0YXkzdExYUEt4NHNTT2lwZlA1MmhlWFVVckJ2anpDd1YxY2NfaHphVm5wVmFIUlJja2xiZ0x4dkp3cU9tMnJ5QkVocVkyd2ZZRFNiemNOUlA0cnctNnJvSGtxSWZtTmI1dHBuR1U0ZW5COU5LcktGOWlnSHpIaXlpMlNpd0lsVXRENjBETWd6bmZ4dXJiSWxXMm10bEFiaUp1anc?oc=5",
+   "published": "2026-12-25T10:31Z"
+  },
+  {
+   "id": "fe1af0af9828",
+   "cat": "lake-nona",
+   "title": "Epoch Residential Plans Apartments Near Lake Nona",
+   "source": "Hoodline",
+   "source_site": "https://hoodline.com",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLTMtQTQyVTE3QllwU0l1UnhCWlpQdVpqeEJ5eF9Bdzl3MXJGel96ZlY4d0ZhY1hodml2ek5GRF83VWs5b0xhNHA3RTRCTmxuZG1pZ2ZYSWtZdXBnY3VpTGpVSFRja3F1NHlXMUhfT2JiX2xUTXYtbWN0Sk5iclpOX2YzOVlxZw?oc=5",
+   "published": "2026-12-24T22:29Z"
+  },
+  {
+   "id": "b8aba3236549",
+   "cat": "lake-nona",
+   "title": "AdventHealth Lake Nona Hospital brings emergency care, childbirth, surgery, and advanced treatments to Orlando",
+   "source": "Building Design + Construction",
+   "source_site": "https://www.bdcnetwork.com",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNSlVUYmx2YUZGeUo2a3h1dGptbjZqdDNUeDJQRmVGWkQzMFhjdmtwdnNhZjc0VWNoNktZQzdWS2x4S1U3Q0R1VDdobzFOWTYwZlk2em1MQlVWWFVnbFY2c0RnZXlhZnR1NmI0bVFhNnNaQ0dZM0d5S0Y5R1pKd05iQ1lyaXIxWmtoTW80X3RaWnVCaUlMZWRyU3U4OHRRdHpyZXdfNHNoRVNiMVNUd2xJQVI1N0FBRWtoNHFGQWxxU2hyNnNuZVVwYXNEVTlDUUxlTXVLN0VpTHNscGtZMXpqSWpBVnJIaGRFTzhUbk5xMkMxejI2NEFBTGk4bnRKclc1eThBVlppYWp6cUg0c2pFbERpZ2MwY2tUdTFEQmR2Vy1zNDVZ?oc=5",
+   "published": "2026-12-24T16:30Z"
   },
   {
    "id": "6e223bd2e50b",
@@ -469,6 +601,24 @@
    "published": "2026-12-24T08:00Z"
   },
   {
+   "id": "a4b8d4c50ab1",
+   "cat": "lake-nona",
+   "title": "Lake Nona home becomes viral Christmas spectacle with up to 50,000 lights",
+   "source": "WESH",
+   "source_site": "https://www.wesh.com",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS25jV21sMVhISkk4cmVlT2JxYkdEMGd6N1czanRTeV9tXzBzZnBTbUdoM2hFTXdQZUxMTjRvXzhCUXpnbnVpajJrYWVnR2FKSzlZdl82YzRaXzJfOFYwVENBOWJOeURjOVBDSzFFLUN0VFJDZEdJdlF6cHpoREFyejRPajQxQndrQ1ZBcWduSQ?oc=5",
+   "published": "2026-12-24T08:00Z"
+  },
+  {
+   "id": "0dd58b1a10de",
+   "cat": "lake-nona",
+   "title": "Viral Lake Nona homeowner’s Christmas lights display takes 500 hours, at least to create",
+   "source": "WKMG",
+   "source_site": "https://www.clickorlando.com",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORklodzh6T2wzeWVhQ01ZTllIbEdsdEkxTnNpdGhuMTQ1RkFrQ2JzYVVZVnBzTHlLalVFS295ZUFJV05KS0Q3bXIyUkphSEVxVFZSMG9KRkppUE5BZ3BfS1BiQlc2WDJGRDd2RTh1c1d1ZnpYbE1UVDVPMTMwbThQUVVESDh1U21CSl91RTFpRmRMcm4zQkh4aFNiM3BfOC1hTjFGc0gzQS1VUVEwZXhwWVVDd0diSDFaRFZxaWhrNnV1bjRuSmlBTHNqUTE4NkVXUW5UWQ?oc=5",
+   "published": "2026-12-24T03:47Z"
+  },
+  {
    "id": "3096e3e02c4d",
    "cat": "hospitality",
    "title": "Nickelodeon Hotel Orlando Slips to 2028: What Can You Book Now?",
@@ -476,6 +626,24 @@
    "source_site": "https://deeparrival.com",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOejEzZTFTdF9DN3lhcnNvU1VtTEJPRXhRMXlPWmR1bFhJTmJ3SzZjXzRUWi1YUkZDRW9EVkdlVnZ0bE9EVHZHbXFOSXJ6R1k2Mktia3pqREI4UWk1eXhMdXhNU0syaVNKQWlaZlBZR2YzQVd2aVd3Nzh3QWZYMWpjQXA3QlREN2hwemc?oc=5",
    "published": "2026-12-23T13:57Z"
+  },
+  {
+   "id": "71a2c690a541",
+   "cat": "events",
+   "title": "Orlando set to host two college football bowl games",
+   "source": "WESH",
+   "source_site": "https://www.wesh.com",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd0ZFRUVBamFXM2ZLTGVBdnJlcFdGNlo0Y3Itak5aN1prMzlQOVEwN1pfYmZBNkRyY1U3RmtlWjVINkEwVmVIUGpvbW5tcVJNX1ZkOXAyaExpQXhBVVdWaUs5eW13QWpkWlNEbi1tVmRvNEoyY0hjenlMbmoxdjlkTEFSbGFZczVnWDI3a200V2V2alU?oc=5",
+   "published": "2026-12-23T08:00Z"
+  },
+  {
+   "id": "ee9c46f80f5e",
+   "cat": "events",
+   "title": "The biggest concerts coming to Orlando in 2027",
+   "source": "Orlando Weekly",
+   "source_site": "https://www.orlandoweekly.com",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdTZJYlNDMlNxYjJEQ0JDNGlySXZHSU96WWh6MUdwaUplTk9lVnE5cDlWSGlxMGxtazFlSmN4cDRqM0J1VVhjcEZhT054UmRVQjhrbGQ3ZmxWbDBHejF6c3RqaEtlVER2UGZvMVI5bnBQWVprRVFvZU95d2RIWVBaY3RVM29BR3g2ZU0w?oc=5",
+   "published": "2026-12-23T08:00Z"
   },
   {
    "id": "334df6fecb32",
@@ -487,21 +655,21 @@
    "published": "2026-12-22T16:23Z"
   },
   {
+   "id": "44c708d6aa46",
+   "cat": "events",
+   "title": "AKC brings National Championship back to Orlando Dec. 12-13 at Orange County Convention Center",
+   "source": "KTUL",
+   "source_site": "https://ktul.com",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTDR0bEo4dGlJNllZR1lqNURjVWRWbmREcG5lODBVbEtTT0Q4MVR5RjJEWHZNNkN4X2ZaNEZpZGNxc0FUVUtLRnFfVl85bGlxNnl4T29Idy10LU1NRjdMeGt6TkloQ2NSTWZUdkZsVTB5cnRsLUJ2YTNRS2VMX1Zqamo5S0d1SThaYlNoVTdEbVp6V2hrTHhrYWExTTVSVGJzWlptU1Y2SVh3c2Q2cGZ6SGRBT0RETEZJS2hYZFhBcTJ0VVVWSWU5M21Ba3Z3Tk5HdEYyVjRnSHNNbjBxUTg1STVR?oc=5",
+   "published": "2026-12-22T15:57Z"
+  },
+  {
    "id": "30e3cba9e38a",
    "cat": "dining",
    "title": "The 25 most tragic Orlando restaurant and bar closures of 2026",
    "source": "Orlando Weekly",
    "source_site": "https://www.orlandoweekly.com",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbDlzeVdqdDkwSk9wY1BWNlkzMnQxY2NlWklPT0RkYkRRM2NkZnREbDBXOHd6czE0TWdlSm5jeHFXa0xLbVBvM3NzNGdpVzJCQmxYU3B1alZtX1JCVVU5SlpqUFIxdlB3WVJlT1VISWtfaVdQdHc3SnV0eVZ6SGNOeDhJNnd2NnFZOXJyR1lLRjc0UzBuN0stZFQzNmNHbHNYTGlVX2hrTQ?oc=5",
-   "published": "2026-12-22T08:00Z"
-  },
-  {
-   "id": "8d602c6733cc",
-   "cat": "dining",
-   "title": "Riff Raff Cocktail Bar Opens in Orlando's Milk District",
-   "source": "Hoodline",
-   "source_site": "https://hoodline.com",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQm5zVmEzSlE3UUhXcENpQkVYcm51amYxQUI2MExNUUtMRmtSWG9UZG1wREcyeFRiSEhaVTVZa2Yzdm5WbDVPOGoxb2VHSjVWU3BRWTdfYUFzU2VXbUR0VkkybDVkNVFwdnFPNnQ3LWlqYlVtajRaODVyam8yaUFSWkx6anFwQjNna1pEc3oweW1ucHJ3ZWRVcURidTlybUZ5TnREY3hQSVpMQQ?oc=5",
    "published": "2026-12-22T08:00Z"
   },
   {
@@ -514,6 +682,15 @@
    "published": "2026-12-22T08:00Z"
   },
   {
+   "id": "8d602c6733cc",
+   "cat": "dining",
+   "title": "Riff Raff Cocktail Bar Opens in Orlando's Milk District",
+   "source": "Hoodline",
+   "source_site": "https://hoodline.com",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQm5zVmEzSlE3UUhXcENpQkVYcm51amYxQUI2MExNUUtMRmtSWG9UZG1wREcyeFRiSEhaVTVZa2Yzdm5WbDVPOGoxb2VHSjVWU3BRWTdfYUFzU2VXbUR0VkkybDVkNVFwdnFPNnQ3LWlqYlVtajRaODVyam8yaUFSWkx6anFwQjNna1pEc3oweW1ucHJ3ZWRVcURidTlybUZ5TnREY3hQSVpMQQ?oc=5",
+   "published": "2026-12-22T08:00Z"
+  },
+  {
    "id": "cd5784766389",
    "cat": "hospitality",
    "title": "Rosen Hotels Orlando Rebuild 2,300 Rooms: Which Are Done First?",
@@ -523,21 +700,12 @@
    "published": "2026-12-22T08:00Z"
   },
   {
-   "id": "3a0f322e6fc9",
-   "cat": "hospitality",
-   "title": "Conrad Orlando - Luxury Inland Beach Resort",
-   "source": "yespress.io",
-   "source_site": "https://yespress.io",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9IRVdKcm9uM2s4cmNTekF3NkNQWG53d284NGg2TnMyWmZjTEt2Z2dWV0R5ZmZJemZwUmxrSGgzRklZZlFMeFhoSTdn?oc=5",
-   "published": "2026-12-22T08:00Z"
-  },
-  {
-   "id": "be645e065ac7",
-   "cat": "hospitality",
-   "title": "Rosen Centre - Orlando Convention Hotel",
-   "source": "yespress.io",
-   "source_site": "https://yespress.io",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB2NS1wbXZkUzF6bjlpOThhd3cyR0RQZFRnN0h2bEZuclBtcEdQMUY0NzRTbktGV0tYY3VOOWEwZUJzR1MwVkpB?oc=5",
+   "id": "f89de9127146",
+   "cat": "events",
+   "title": "Ethos Citrus Bowl set for 2027: Everything to know about the game in Orlando",
+   "source": "WESH",
+   "source_site": "https://www.wesh.com",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VLWsxMW5qbUhMSUJGVlpXQmJpRjljVzBCVWFDLXFSdkE0QWtiMFBDZkxmX3BSUHFhNTlFX1dUNFppa3JBdjd5SThfd1NGVG1xcGZuVEZCOFVoeEYxaFhHZ1lpOTR6UzRqdG1KT1VGLVNYSmNDcGQ0?oc=5",
    "published": "2026-12-22T08:00Z"
   },
   {
@@ -565,16 +733,7 @@
    "source": "cedarnews.net",
    "source_site": "https://cedarnews.net",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNVRtOWhFOWxGUmRfVmY2NlFpaUxkQlROTXZ0SWE0N3lyald1a3NQM0ZIdFNLQ3BOTTJkM04yd2hFZktlRkl2eF9pdUFtckhvQ3BLOFVLT0k1YjhnbEZ5cHY4eU5IUmNtN1M1V2g1RDFRZUNKajhBYlNQemxmaGdvRGdkTlRNVFktSWd1VGZjWFluS19uZ2VKWWpn?oc=5",
-   "published": "2026-12-21T12:30Z"
-  },
-  {
-   "id": "0dac1a795e8a",
-   "cat": "dining",
-   "title": "DFB Video: Latest News: A Major Construction Update, New Beignet Cafe is Open, Sphere Coming to Orlando & MORE!",
-   "source": "Disney Food Blog",
-   "source_site": "https://www.disneyfoodblog.com",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVzRNNVprdmIwdzZtN2RtdDRyWW5ZaHY5OGRXaVdiTEtNSXBNOVNqOWFKQUQ5UXlfT3BkQjFIQ05YWVNIUm1nLVQtNGZPcF9fMXJNQlB5Z2xLeHRjcEVrcGNNWDUxdWZhOHdkenJCU2ZYeGNKOFk0VFV1clo1Y2dIU3RGWDA4WTg1b1ptdGlnM0I1NWVfdFlCUDZBWTVvcGpwODY3VjlfN0FqRlhwSk1OSTZlZm1kSDJzWXYyclZLRmhpcUR3c1VMeG8xMnpVT0hIR29PbVVyYW40dU55Q2xfUQ?oc=5",
-   "published": "2026-12-19T08:00Z"
+   "published": "2026-12-21T08:00Z"
   }
  ]
 }
